@@ -374,22 +374,6 @@
     </item>
     <item>
       <title>England: Kane and Bellingham air strong views in World Cup review</title>
-      <description>England players spoke frankly in a squad meeting with Thomas Tuchel about their World Cup semi-final defeat by Argentina, with Harry Kane and Jude Bellingham especially forthright. The squad now feel they can move on, as shown by their recent results. Music: “Hop” by Monplaisir (CC0).</description>
-      <itunes:summary>England players spoke frankly in a squad meeting with Thomas Tuchel about their World Cup semi-final defeat by Argentina, with Harry Kane and Jude Bellingham especially forthright. The squad now feel they can move on, as shown by their recent results. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
-      <pubDate>Sun, 15 Nov 2026 17:00:00 +0000</pubDate>
-      <guid isPermaLink="false">listen-later-ep045</guid>
-      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep045.mp3" length="2622732" type="audio/mpeg"/>
-      <itunes:duration>00:05:09</itunes:duration>
-      <itunes:episode>45</itunes:episode>
-      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep045.jpg"/>
-      <itunes:explicit>false</itunes:explicit>
-      <link>https://www.bbc.co.uk/sport/football/articles/cqr7y7813l04o</link>
-      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep045.chapters.json" type="application/json+chapters"/>
-      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep045.transcript.html" type="text/html"/>
-      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep045.vtt" type="text/vtt"/>
-    </item>
-    <item>
-      <title>England: Kane and Bellingham air strong views in World Cup review</title>
       <description>England players spoke frankly in a team meeting with Thomas Tuchel about their World Cup semi-final defeat by Argentina, with Harry Kane and Jude Bellingham especially forthright. The air appears to have been cleared, as England have since bounced back strongly. Music: “Hop” by Monplaisir (CC0).</description>
       <itunes:summary>England players spoke frankly in a team meeting with Thomas Tuchel about their World Cup semi-final defeat by Argentina, with Harry Kane and Jude Bellingham especially forthright. The air appears to have been cleared, as England have since bounced back strongly. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
       <pubDate>Sun, 15 Nov 2026 17:00:00 +0000</pubDate>
@@ -435,22 +419,6 @@
       <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep042.chapters.json" type="application/json+chapters"/>
       <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep042.transcript.html" type="text/html"/>
       <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep042.vtt" type="text/vtt"/>
-    </item>
-    <item>
-      <title>Attunement, not alignment</title>
-      <description>The captured text holds only the title, the author Asvin, a September 2026 date, and LessWrong topic tags such as agent foundations, AI control and the orthogonality thesis. The article body was not included, so its argument cannot be stated. Music: “Hop” by Monplaisir (CC0).</description>
-      <itunes:summary>The captured text holds only the title, the author Asvin, a September 2026 date, and LessWrong topic tags such as agent foundations, AI control and the orthogonality thesis. The article body was not included, so its argument cannot be stated. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
-      <pubDate>Thu, 05 Nov 2026 17:00:00 +0000</pubDate>
-      <guid isPermaLink="false">listen-later-ep041</guid>
-      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep041.mp3" length="593149" type="audio/mpeg"/>
-      <itunes:duration>00:00:56</itunes:duration>
-      <itunes:episode>41</itunes:episode>
-      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep041.jpg"/>
-      <itunes:explicit>false</itunes:explicit>
-      <link>https://www.lesswrong.com/posts/Drdpybjuj8jEx7Zjn/attunement-not-alignment</link>
-      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep041.chapters.json" type="application/json+chapters"/>
-      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep041.transcript.html" type="text/html"/>
-      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep041.vtt" type="text/vtt"/>
     </item>
     <item>
       <title>Embedded Evaluators are necessary for meaningful external testing</title>
@@ -547,22 +515,6 @@
       <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep035.chapters.json" type="application/json+chapters"/>
       <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep035.transcript.html" type="text/html"/>
       <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep035.vtt" type="text/vtt"/>
-    </item>
-    <item>
-      <title>Safety Alignment of LMs via Non-cooperative Games</title>
-      <description>The paper frames language model safety alignment as a non-zero-sum game between an Attacker and a Defender model trained jointly with online preference optimization. The resulting Defender is both safer and more useful than baselines, and the Attacker becomes a strong general-purpose red-teaming tool. Music: “Hop” by Monplaisir (CC0).</description>
-      <itunes:summary>The paper frames language model safety alignment as a non-zero-sum game between an Attacker and a Defender model trained jointly with online preference optimization. The resulting Defender is both safer and more useful than baselines, and the Attacker becomes a strong general-purpose red-teaming tool. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
-      <pubDate>Wed, 04 Nov 2026 17:00:00 +0000</pubDate>
-      <guid isPermaLink="false">listen-later-ep034</guid>
-      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep034.mp3" length="17638696" type="audio/mpeg"/>
-      <itunes:duration>00:36:26</itunes:duration>
-      <itunes:episode>34</itunes:episode>
-      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep034.jpg"/>
-      <itunes:explicit>false</itunes:explicit>
-      <link>https://arxiv.org/abs/2512.20806v3</link>
-      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep034.chapters.json" type="application/json+chapters"/>
-      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep034.transcript.html" type="text/html"/>
-      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep034.vtt" type="text/vtt"/>
     </item>
     <item>
       <title>Safety Alignment of LMs via Non-cooperative Games</title>
@@ -723,38 +675,6 @@
       <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep024.chapters.json" type="application/json+chapters"/>
       <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep024.transcript.html" type="text/html"/>
       <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep024.vtt" type="text/vtt"/>
-    </item>
-    <item>
-      <title>Jack Grealish: What next for England winger after 'breach of club discipline'?</title>
-      <description>Everton left Jack Grealish out of their League Cup win over Newcastle for a breach of club discipline, understood to be an unauthorised absence from training. The piece looks at what this means for the loan winger, whose mood and standing at the club appear to have shifted. Music: “Hop” by Monplaisir (CC0).</description>
-      <itunes:summary>Everton left Jack Grealish out of their League Cup win over Newcastle for a breach of club discipline, understood to be an unauthorised absence from training. The piece looks at what this means for the loan winger, whose mood and standing at the club appear to have shifted. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
-      <pubDate>Mon, 02 Nov 2026 17:00:00 +0000</pubDate>
-      <guid isPermaLink="false">listen-later-ep023</guid>
-      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep023.mp3" length="2655161" type="audio/mpeg"/>
-      <itunes:duration>00:05:13</itunes:duration>
-      <itunes:episode>23</itunes:episode>
-      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep023.jpg"/>
-      <itunes:explicit>false</itunes:explicit>
-      <link>https://www.bbc.co.uk/sport/football/articles/cmwy4vyl9nplo</link>
-      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep023.chapters.json" type="application/json+chapters"/>
-      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep023.transcript.html" type="text/html"/>
-      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep023.vtt" type="text/vtt"/>
-    </item>
-    <item>
-      <title>Against SURA</title>
-      <description>The text supplied contains only the page header for this LessWrong post by Scott Alexander, with no article body, so the argument itself is not available. Music: “Hop” by Monplaisir (CC0).</description>
-      <itunes:summary>The text supplied contains only the page header for this LessWrong post by Scott Alexander, with no article body, so the argument itself is not available. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
-      <pubDate>Mon, 02 Nov 2026 17:00:00 +0000</pubDate>
-      <guid isPermaLink="false">listen-later-ep022</guid>
-      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep022.mp3" length="680509" type="audio/mpeg"/>
-      <itunes:duration>00:01:07</itunes:duration>
-      <itunes:episode>22</itunes:episode>
-      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep022.jpg"/>
-      <itunes:explicit>false</itunes:explicit>
-      <link>https://www.lesswrong.com/posts/xikGZ8fuhdG6DApAo/against-sura</link>
-      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep022.chapters.json" type="application/json+chapters"/>
-      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep022.transcript.html" type="text/html"/>
-      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep022.vtt" type="text/vtt"/>
     </item>
     <item>
       <title>Neural Networks Are Already Clean</title>
