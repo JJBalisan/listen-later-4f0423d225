@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
     <description>Pages, articles and papers JJ saved to hear later, cleaned up for listening and read aloud by a synthetic voice.</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 27 Nov 2026 11:45:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:10:17 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/listen-later-4f0423d225/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -20,6 +20,22 @@
     <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg</url><title>Tab Closed</title><link>https://jjbalisan.github.io/listen-later-4f0423d225/</link></image>
     <itunes:category text="Education"/>
+    <item>
+      <title>The Death of the Academic Conference</title>
+      <description>The essay argues that cheap AI-assisted research is flooding academic conferences with papers, breaking peer review as a quality signal and threatening newcomers' chances of being recognized. The authors propose rewarding researchers for their best work rather than their volume, tapping informal expert verification, and sharply cutting acceptance rates. Music: “Hop” by Monplaisir (CC0).</description>
+      <itunes:summary>The essay argues that cheap AI-assisted research is flooding academic conferences with papers, breaking peer review as a quality signal and threatening newcomers' chances of being recognized. The authors propose rewarding researchers for their best work rather than their volume, tapping informal expert verification, and sharply cutting acceptance rates. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 17:00:00 +0000</pubDate>
+      <guid isPermaLink="false">listen-later-ep068</guid>
+      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep068.mp3" length="8682360" type="audio/mpeg"/>
+      <itunes:duration>00:23:42</itunes:duration>
+      <itunes:episode>68</itunes:episode>
+      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep068.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://blog.cosmos-institute.org/p/the-death-of-the-academic-conference</link>
+      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep068.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep068.transcript.html" type="text/html"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep068.vtt" type="text/vtt"/>
+    </item>
     <item>
       <title>Fiona the hippo may have been unique, but she was not uniquely deserving of our empathy</title>
       <description>The author argues that the public grief over Fiona the hippo's accidental death exposes an inconsistency in how we treat animals, since billions of farmed animals are just as deserving of compassion but are deliberately killed. Music: “Hop” by Monplaisir (CC0).</description>

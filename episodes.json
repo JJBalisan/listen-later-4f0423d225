@@ -915,5 +915,21 @@
     "vtt": "audio/ep067.vtt",
     "link": "https://earthlinged.substack.com/p/fiona-the-hippo-may-have-been-unique?publication_id=3166106&post_id=226607824&isFreemail=true&r=8jprdw&triedRedirect=true",
     "cover": "covers/ep067.jpg"
+  },
+  {
+    "no": 68,
+    "date": "2026-12-04",
+    "title": "The Death of the Academic Conference",
+    "summary": "The essay argues that cheap AI-assisted research is flooding academic conferences with papers, breaking peer review as a quality signal and threatening newcomers' chances of being recognized. The authors propose rewarding researchers for their best work rather than their volume, tapping informal expert verification, and sharply cutting acceptance rates.",
+    "file": "audio/ep068.mp3",
+    "bytes": 8682360,
+    "duration": "00:23:42",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep068.chapters.json",
+    "transcript": "audio/ep068.transcript.html",
+    "vtt": "audio/ep068.vtt",
+    "link": "https://blog.cosmos-institute.org/p/the-death-of-the-academic-conference",
+    "cover": "covers/ep068.jpg"
   }
 ]
