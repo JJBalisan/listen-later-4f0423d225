@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
     <description>Pages, articles and papers JJ saved to hear later, cleaned up for listening and read aloud by a synthetic voice.</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:10:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:20:55 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/listen-later-4f0423d225/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -16,6 +16,7 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <podcast:block>yes</podcast:block>
     <podcast:locked owner="noreply@jjbalisan.com">yes</podcast:locked>
     <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg</url><title>Tab Closed</title><link>https://jjbalisan.github.io/listen-later-4f0423d225/</link></image>
@@ -751,7 +752,7 @@
       <itunes:episode>18</itunes:episode>
       <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep018.jpg"/>
       <itunes:explicit>false</itunes:explicit>
-      <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
+      <link>https://newsletter.pragmaticengineer.com/p/whats-the-roi-of-software-engineers</link>
       <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep018.chapters.json" type="application/json+chapters"/>
     </item>
     <item>
@@ -765,7 +766,7 @@
       <itunes:episode>17</itunes:episode>
       <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep017.jpg"/>
       <itunes:explicit>false</itunes:explicit>
-      <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
+      <link>https://www.astralcodexten.com/p/your-book-review-the-ghost-in-my</link>
       <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep017.chapters.json" type="application/json+chapters"/>
     </item>
     <item>
@@ -779,7 +780,7 @@
       <itunes:episode>16</itunes:episode>
       <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep016.jpg"/>
       <itunes:explicit>false</itunes:explicit>
-      <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
+      <link>https://marcoaltini.substack.com/p/brunas-marathon-comeback-from-the</link>
       <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep016.chapters.json" type="application/json+chapters"/>
     </item>
     <item>
@@ -793,7 +794,7 @@
       <itunes:episode>15</itunes:episode>
       <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep015.jpg"/>
       <itunes:explicit>false</itunes:explicit>
-      <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
+      <link>https://www.agentmail.to/evals/report</link>
       <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep015.chapters.json" type="application/json+chapters"/>
     </item>
     <item>
@@ -807,7 +808,7 @@
       <itunes:episode>14</itunes:episode>
       <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep014.jpg"/>
       <itunes:explicit>false</itunes:explicit>
-      <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
+      <link>https://chinai.substack.com/p/chinai-379-chinese-ai-can-only-make</link>
       <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep014.chapters.json" type="application/json+chapters"/>
     </item>
     <item>
@@ -835,7 +836,7 @@
       <itunes:episode>12</itunes:episode>
       <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep012.jpg"/>
       <itunes:explicit>false</itunes:explicit>
-      <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
+      <link>https://florencescordoulis.substack.com/p/whats-in-and-whats-out-in-bi-dating</link>
       <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep012.chapters.json" type="application/json+chapters"/>
     </item>
     <item>
@@ -849,7 +850,7 @@
       <itunes:episode>11</itunes:episode>
       <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep011.jpg"/>
       <itunes:explicit>false</itunes:explicit>
-      <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
+      <link>https://newsletter.forethought.org/p/single-points-of-failure-in-military</link>
       <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep011.chapters.json" type="application/json+chapters"/>
     </item>
     <item>
@@ -863,7 +864,7 @@
       <itunes:episode>10</itunes:episode>
       <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep010.jpg"/>
       <itunes:explicit>false</itunes:explicit>
-      <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
+      <link>https://www.stevemagness.org/p/a-world-driven-by-fear</link>
       <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep010.chapters.json" type="application/json+chapters"/>
     </item>
     <item>
@@ -877,7 +878,7 @@
       <itunes:episode>9</itunes:episode>
       <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep009.jpg"/>
       <itunes:explicit>false</itunes:explicit>
-      <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
+      <link>https://epochai.substack.com/p/can-ai-automate-epoch</link>
       <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep009.chapters.json" type="application/json+chapters"/>
     </item>
     <item>
@@ -891,7 +892,7 @@
       <itunes:episode>8</itunes:episode>
       <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep008.jpg"/>
       <itunes:explicit>false</itunes:explicit>
-      <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
+      <link>https://www.bbc.co.uk/news/articles/cm4g140585ngo</link>
       <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep008.chapters.json" type="application/json+chapters"/>
     </item>
     <item>
@@ -905,7 +906,7 @@
       <itunes:episode>7</itunes:episode>
       <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep007.jpg"/>
       <itunes:explicit>false</itunes:explicit>
-      <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
+      <link>https://www.bbc.co.uk/news/articles/c50mep10dek7o</link>
       <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep007.chapters.json" type="application/json+chapters"/>
     </item>
     <item>
@@ -919,7 +920,7 @@
       <itunes:episode>6</itunes:episode>
       <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep006.jpg"/>
       <itunes:explicit>false</itunes:explicit>
-      <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
+      <link>https://www.astralcodexten.com/p/your-book-review-we-present-television</link>
       <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep006.chapters.json" type="application/json+chapters"/>
     </item>
     <item>
@@ -933,7 +934,7 @@
       <itunes:episode>5</itunes:episode>
       <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep005.jpg"/>
       <itunes:explicit>false</itunes:explicit>
-      <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
+      <link>https://www.astralcodexten.com/p/your-book-review-storm-of-steel</link>
       <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep005.chapters.json" type="application/json+chapters"/>
     </item>
     <item>
@@ -947,7 +948,7 @@
       <itunes:episode>4</itunes:episode>
       <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep004.jpg"/>
       <itunes:explicit>false</itunes:explicit>
-      <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
+      <link>https://www.astralcodexten.com/p/our-ai-midwife</link>
       <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep004.chapters.json" type="application/json+chapters"/>
     </item>
     <item>
@@ -961,7 +962,7 @@
       <itunes:episode>3</itunes:episode>
       <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep003.jpg"/>
       <itunes:explicit>false</itunes:explicit>
-      <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
+      <link>https://epochai.substack.com/p/can-ai-automate-ai-r-and-d-yet</link>
       <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep003.chapters.json" type="application/json+chapters"/>
     </item>
     <item>
@@ -975,7 +976,7 @@
       <itunes:episode>2</itunes:episode>
       <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep002.jpg"/>
       <itunes:explicit>false</itunes:explicit>
-      <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
+      <link>https://www.lesswrong.com/posts/CzmMvnPy7YdSRucDH/current-ais-out-persuade-professionals-in-lab-settings-but</link>
       <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep002.chapters.json" type="application/json+chapters"/>
     </item>
     <item>
@@ -989,7 +990,7 @@
       <itunes:episode>1</itunes:episode>
       <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep001.jpg"/>
       <itunes:explicit>false</itunes:explicit>
-      <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
+      <link>http://www.incompleteideas.net/IncIdeas/BitterLesson.html</link>
       <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep001.chapters.json" type="application/json+chapters"/>
     </item>
   </channel>

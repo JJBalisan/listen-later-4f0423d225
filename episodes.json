@@ -9,6 +9,7 @@
     "duration": "00:06:17",
     "music": true,
     "chapters": "audio/ep001.chapters.json",
+    "link": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html",
     "cover": "covers/ep001.jpg"
   },
   {
@@ -21,6 +22,7 @@
     "duration": "00:21:54",
     "music": true,
     "chapters": "audio/ep002.chapters.json",
+    "link": "https://www.lesswrong.com/posts/CzmMvnPy7YdSRucDH/current-ais-out-persuade-professionals-in-lab-settings-but",
     "cover": "covers/ep002.jpg"
   },
   {
@@ -33,6 +35,7 @@
     "duration": "00:09:42",
     "music": true,
     "chapters": "audio/ep003.chapters.json",
+    "link": "https://epochai.substack.com/p/can-ai-automate-ai-r-and-d-yet",
     "cover": "covers/ep003.jpg"
   },
   {
@@ -45,6 +48,7 @@
     "duration": "00:09:20",
     "music": true,
     "chapters": "audio/ep004.chapters.json",
+    "link": "https://www.astralcodexten.com/p/our-ai-midwife",
     "cover": "covers/ep004.jpg"
   },
   {
@@ -57,6 +61,7 @@
     "duration": "00:47:42",
     "music": true,
     "chapters": "audio/ep005.chapters.json",
+    "link": "https://www.astralcodexten.com/p/your-book-review-storm-of-steel",
     "cover": "covers/ep005.jpg"
   },
   {
@@ -69,6 +74,7 @@
     "duration": "00:54:20",
     "music": true,
     "chapters": "audio/ep006.chapters.json",
+    "link": "https://www.astralcodexten.com/p/your-book-review-we-present-television",
     "cover": "covers/ep006.jpg"
   },
   {
@@ -81,6 +87,7 @@
     "duration": "00:06:11",
     "music": true,
     "chapters": "audio/ep007.chapters.json",
+    "link": "https://www.bbc.co.uk/news/articles/c50mep10dek7o",
     "cover": "covers/ep007.jpg"
   },
   {
@@ -93,6 +100,7 @@
     "duration": "00:03:08",
     "music": true,
     "chapters": "audio/ep008.chapters.json",
+    "link": "https://www.bbc.co.uk/news/articles/cm4g140585ngo",
     "cover": "covers/ep008.jpg"
   },
   {
@@ -105,6 +113,7 @@
     "duration": "00:05:04",
     "music": true,
     "chapters": "audio/ep009.chapters.json",
+    "link": "https://epochai.substack.com/p/can-ai-automate-epoch",
     "cover": "covers/ep009.jpg"
   },
   {
@@ -117,6 +126,7 @@
     "duration": "00:13:53",
     "music": true,
     "chapters": "audio/ep010.chapters.json",
+    "link": "https://www.stevemagness.org/p/a-world-driven-by-fear",
     "cover": "covers/ep010.jpg"
   },
   {
@@ -129,6 +139,7 @@
     "duration": "00:32:00",
     "music": true,
     "chapters": "audio/ep011.chapters.json",
+    "link": "https://newsletter.forethought.org/p/single-points-of-failure-in-military",
     "cover": "covers/ep011.jpg"
   },
   {
@@ -141,6 +152,7 @@
     "duration": "00:10:18",
     "music": true,
     "chapters": "audio/ep012.chapters.json",
+    "link": "https://florencescordoulis.substack.com/p/whats-in-and-whats-out-in-bi-dating",
     "cover": "covers/ep012.jpg"
   },
   {
@@ -165,6 +177,7 @@
     "duration": "00:08:23",
     "music": true,
     "chapters": "audio/ep014.chapters.json",
+    "link": "https://chinai.substack.com/p/chinai-379-chinese-ai-can-only-make",
     "cover": "covers/ep014.jpg"
   },
   {
@@ -177,6 +190,7 @@
     "duration": "00:24:22",
     "music": true,
     "chapters": "audio/ep015.chapters.json",
+    "link": "https://www.agentmail.to/evals/report",
     "cover": "covers/ep015.jpg"
   },
   {
@@ -189,6 +203,7 @@
     "duration": "00:20:57",
     "music": true,
     "chapters": "audio/ep016.chapters.json",
+    "link": "https://marcoaltini.substack.com/p/brunas-marathon-comeback-from-the",
     "cover": "covers/ep016.jpg"
   },
   {
@@ -201,6 +216,7 @@
     "duration": "00:27:23",
     "music": true,
     "chapters": "audio/ep017.chapters.json",
+    "link": "https://www.astralcodexten.com/p/your-book-review-the-ghost-in-my",
     "cover": "covers/ep017.jpg"
   },
   {
@@ -213,6 +229,7 @@
     "duration": "00:17:01",
     "music": true,
     "chapters": "audio/ep018.chapters.json",
+    "link": "https://newsletter.pragmaticengineer.com/p/whats-the-roi-of-software-engineers",
     "cover": "covers/ep018.jpg"
   },
   {
