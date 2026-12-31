@@ -1002,5 +1002,23 @@
     "vtt": "audio/ep071.vtt",
     "link": "https://www.astralcodexten.com/p/the-paradoxes-of-utilitarianism-arent",
     "cover": "covers/ep071.jpg"
+  },
+  {
+    "no": 72,
+    "guid": "listen-later-ep072",
+    "date": "2026-12-31",
+    "title": "On Knowingness",
+    "summary": "The author argues that policymakers who pretend to hold secret knowledge and use it to belittle others produce bad policy, and that openness, humility and sharing what you know make for better policy, leadership and partnerships.",
+    "file": "audio/ep072.mp3",
+    "bytes": 4184612,
+    "duration": "00:11:33",
+    "published": "2026-12-31T19:25:20Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep072.chapters.json",
+    "transcript": "audio/ep072.transcript.html",
+    "vtt": "audio/ep072.vtt",
+    "link": "https://poststrategy.substack.com/p/on-knowingness",
+    "cover": "covers/ep072.jpg"
   }
 ]
