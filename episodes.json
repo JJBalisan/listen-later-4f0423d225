@@ -1038,5 +1038,23 @@
     "vtt": "audio/ep073.vtt",
     "link": "https://milesbrundage.substack.com/p/were-making-frontier-ai-auditing",
     "cover": "covers/ep073.jpg"
+  },
+  {
+    "no": 74,
+    "guid": "listen-later-ep074",
+    "date": "2026-12-31",
+    "title": "Cow's milk consumption is at its lowest point ever in the UK... so why am I not feeling happier?",
+    "summary": "The author welcomes the record low in UK cow's milk consumption but argues the data suggest it is driven more by changing drinking habits than by environmental or animal concerns, and that total animal product consumption is not falling consistently.",
+    "file": "audio/ep074.mp3",
+    "bytes": 2902315,
+    "duration": "00:07:59",
+    "published": "2026-12-31T19:32:59Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep074.chapters.json",
+    "transcript": "audio/ep074.transcript.html",
+    "vtt": "audio/ep074.vtt",
+    "link": "https://earthlinged.substack.com/p/cows-milk-consumption-is-at-its-lowest",
+    "cover": "covers/ep074.jpg"
   }
 ]

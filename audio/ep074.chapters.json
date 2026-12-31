@@ -1,0 +1,41 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Introduction"
+    },
+    {
+      "startTime": 57.66,
+      "title": "The good news"
+    },
+    {
+      "startTime": 109.795,
+      "title": "How plant milks are perceived"
+    },
+    {
+      "startTime": 169.105,
+      "title": "Environment and animal welfare"
+    },
+    {
+      "startTime": 222.765,
+      "title": "Digging into plant milk sales"
+    },
+    {
+      "startTime": 280.875,
+      "title": "Changing habits"
+    },
+    {
+      "startTime": 328.885,
+      "title": "What about meat?"
+    },
+    {
+      "startTime": 357.545,
+      "title": "Still a role for ethics"
+    },
+    {
+      "startTime": 434.48,
+      "title": "Conclusion"
+    }
+  ]
+}
