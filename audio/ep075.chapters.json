@@ -1,0 +1,61 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Introduction"
+    },
+    {
+      "startTime": 151.56,
+      "title": "A unique testing environment"
+    },
+    {
+      "startTime": 198.895,
+      "title": "What happened"
+    },
+    {
+      "startTime": 371.855,
+      "title": "What we learned"
+    },
+    {
+      "startTime": 544.439,
+      "title": "Why personal agents in a village"
+    },
+    {
+      "startTime": 691.5,
+      "title": "How did it work"
+    },
+    {
+      "startTime": 847.91,
+      "title": "From conversations to connections"
+    },
+    {
+      "startTime": 1043.194,
+      "title": "Collective rule-making"
+    },
+    {
+      "startTime": 1142.83,
+      "title": "The limits of personalization"
+    },
+    {
+      "startTime": 1496.04,
+      "title": "Our agents, our selves"
+    },
+    {
+      "startTime": 1648.55,
+      "title": "Do multi-agent systems dream"
+    },
+    {
+      "startTime": 1708.685,
+      "title": "Human-agent boundaries"
+    },
+    {
+      "startTime": 1784.62,
+      "title": "It takes a village"
+    },
+    {
+      "startTime": 1832.08,
+      "title": "Lessons and next steps"
+    }
+  ]
+}

@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
     <description>Pages, articles and papers JJ saved to hear later, cleaned up for listening and read aloud by a synthetic voice.</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 31 Dec 2026 19:32:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:42:53 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/listen-later-4f0423d225/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -21,6 +21,22 @@
     <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg</url><title>Tab Closed</title><link>https://jjbalisan.github.io/listen-later-4f0423d225/</link></image>
     <itunes:category text="Education"/>
+    <item>
+      <title>From Personal Agents to Community Infrastructure</title>
+      <description>Edge City's team describes deploying personal AI agents and a community coordinator agent called Odin to three hundred residents in India, reporting strong results in connecting people but clear limits in agents representing their humans' values. It also covers the constitution residents wrote for Odin, human approval gates, and plans for future work. Music: “Hop” by Monplaisir (CC0).</description>
+      <itunes:summary>Edge City's team describes deploying personal AI agents and a community coordinator agent called Odin to three hundred residents in India, reporting strong results in connecting people but clear limits in agents representing their humans' values. It also covers the constitution residents wrote for Odin, human approval gates, and plans for future work. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 19:42:52 +0000</pubDate>
+      <guid isPermaLink="false">listen-later-ep075</guid>
+      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep075.mp3" length="12290692" type="audio/mpeg"/>
+      <itunes:duration>00:34:04</itunes:duration>
+      <itunes:episode>75</itunes:episode>
+      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep075.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://blog.cosmos-institute.org/p/from-personal-agents-to-community</link>
+      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep075.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep075.transcript.html" type="text/html"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep075.vtt" type="text/vtt"/>
+    </item>
     <item>
       <title>Cow's milk consumption is at its lowest point ever in the UK... so why am I not feeling happier?</title>
       <description>The author welcomes the record low in UK cow's milk consumption but argues the data suggest it is driven more by changing drinking habits than by environmental or animal concerns, and that total animal product consumption is not falling consistently. Music: “Hop” by Monplaisir (CC0).</description>

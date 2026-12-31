@@ -1,0 +1,2037 @@
+WEBVTT
+
+00:00:02.720 --> 00:00:05.343
+Tab Closed. Episode seventy-five.
+
+00:00:05.343 --> 00:00:09.873
+Thursday the thirty-first of
+December, twenty twenty-six.
+
+00:00:09.873 --> 00:00:13.370
+Personal Agents to
+Community Infrastructure.
+
+00:00:19.060 --> 00:00:23.960
+From Personal Agents to Community
+Infrastructure, from the Edge City team.
+
+00:00:24.610 --> 00:00:28.131
+One hundred twenty years ago,
+in The Machine Stops, E. M.
+
+00:00:28.131 --> 00:00:32.886
+Forster told an eerily relevant tale of
+a dystopian future with machines that
+
+00:00:32.886 --> 00:00:36.160
+replace our physical,
+intellectual, and social needs.
+
+00:00:36.810 --> 00:00:41.564
+We expect millions of AI agents to enter
+society in the next twelve to eighteen
+
+00:00:41.564 --> 00:00:44.573
+months, with billions
+possible in the near future.
+
+00:00:44.573 --> 00:00:49.267
+We may not have many chances to study
+how they interact in real-world contexts
+
+00:00:49.267 --> 00:00:52.035
+before their widespread
+use is hard to change.
+
+00:00:52.685 --> 00:00:57.535
+How do we build systems that allow communities
+to take advantage of the benefits of
+
+00:00:57.535 --> 00:01:01.860
+the technology while maintaining the
+ability to exercise our own judgment?
+
+00:01:02.510 --> 00:01:06.272
+Agents can help us negotiate
+introductions, find collaborators,
+
+00:01:06.272 --> 00:01:08.720
+and coordinate things we create together.
+
+00:01:08.720 --> 00:01:13.498
+They will also need to know how to behave
+when principals want different things,
+
+00:01:13.498 --> 00:01:16.185
+when to ask, and whose
+preferences to follow.
+
+00:01:16.835 --> 00:01:21.104
+Edge City organizes gatherings where
+people across technology, science,
+
+00:01:21.104 --> 00:01:25.855
+and culture live and work together for
+several weeks to test and build frontier
+
+00:01:25.855 --> 00:01:27.599
+ideas in a community setting.
+
+00:01:27.599 --> 00:01:28.741
+At Edge City India,
+
+00:01:28.741 --> 00:01:32.710
+we explored these questions with
+three hundred and five residents,
+
+00:01:32.710 --> 00:01:37.160
+who set up personal agents using Agent
+Village, our custom agent scaffold.
+
+00:01:37.160 --> 00:01:40.903
+We also introduced a community
+coordinator agent called Odin,
+
+00:01:40.903 --> 00:01:46.058
+and invited residents to cocreate a constitution
+that established its boundaries and
+
+00:01:46.058 --> 00:01:48.512
+guided its decision-making, for example:
+
+00:01:48.512 --> 00:01:53.544
+"Odin's main purpose should be to foster
+human flourishing" and "Odin should value
+
+00:01:53.544 --> 00:01:56.735
+non-human lives, animals,
+digital minds, and so on."
+
+00:01:57.385 --> 00:02:02.010
+This deployment was the second in the
+Edge Agent Village experiment series,
+
+00:02:02.010 --> 00:02:05.463
+created in partnership with
+Microsoft, Cosmos Institute,
+
+00:02:05.463 --> 00:02:07.744
+and the NYU Ethical Intelligence Lab,
+
+00:02:07.744 --> 00:02:12.369
+building on Edge Agent Village version
+one at Edge Esmeralda in California.
+
+00:02:12.369 --> 00:02:15.329
+The Ethical Intelligence
+Lab developed MoralMod,
+
+00:02:15.329 --> 00:02:18.535
+which we integrated into
+the Agent Village scaffold.
+
+00:02:18.535 --> 00:02:19.841
+It provides a record,
+
+00:02:19.841 --> 00:02:24.500
+or "construal," of each factor and tradeoff
+that an agent considered when making a
+
+00:02:24.500 --> 00:02:25.500
+decision,
+
+00:02:25.500 --> 00:02:29.910
+allowing the human principal to identify
+and correct misrepresentations of their
+
+00:02:29.910 --> 00:02:30.910
+values.
+
+00:02:35.520 --> 00:02:39.906
+Edge City India gave us a rare
+environment for multi-agent research:
+
+00:02:39.906 --> 00:02:45.258
+hundreds of real people living in a real
+community, side by side for several weeks,
+
+00:02:45.258 --> 00:02:48.870
+using agents daily with context
+from their actual lives.
+
+00:02:48.870 --> 00:02:53.252
+Participants onboarded with summaries
+pulled from their regularly used large
+
+00:02:53.252 --> 00:02:54.252
+language models,
+
+00:02:54.252 --> 00:02:58.464
+and kept improving their agents'
+understanding with daily conversations.
+
+00:02:58.464 --> 00:03:02.495
+This allowed us to see how agent behavior
+changed as they got to know their
+
+00:03:02.495 --> 00:03:03.495
+principals.
+
+00:03:04.145 --> 00:03:06.054
+Because everyone was colocated,
+
+00:03:06.054 --> 00:03:10.056
+agent intros could turn into real
+connections and collaborations.
+
+00:03:10.056 --> 00:03:13.997
+When we had to decide how to govern
+the village's collective AI,
+
+00:03:13.997 --> 00:03:18.245
+the community could gather in person
+to debate and vote on its rules.
+
+00:03:22.855 --> 00:03:27.855
+Scale: over three hundred people had
+personal agents, with twenty-seven thousand,
+
+00:03:27.855 --> 00:03:32.547
+one hundred seventy-six model calls and
+about sixteen million output tokens.
+
+00:03:32.547 --> 00:03:36.868
+Every resident got their own Hermes
+agent, running in its own sandbox,
+
+00:03:36.868 --> 00:03:38.905
+for the three weeks of the event.
+
+00:03:39.555 --> 00:03:40.555
+Feedback:
+
+00:03:40.555 --> 00:03:44.965
+community members absolutely loved the
+Agent Village system for improving their
+
+00:03:44.965 --> 00:03:46.564
+experience in the village.
+
+00:03:46.564 --> 00:03:50.130
+The average feedback rating
+was nine point one out of ten.
+
+00:03:50.780 --> 00:03:54.146
+Community connection: agents
+negotiated twelve thousand,
+
+00:03:54.146 --> 00:03:57.332
+four hundred twenty-three
+out of forty-four thousand,
+
+00:03:57.332 --> 00:04:00.938
+two hundred fifty-three possible
+pairings between residents,
+
+00:04:00.938 --> 00:04:04.905
+driving two hundred sixty-one
+confirmed meetings, and likely more.
+
+00:04:05.555 --> 00:04:06.801
+Frontier governance:
+
+00:04:06.801 --> 00:04:11.786
+the community used agents in the allocation
+of eleven thousand dollars' worth of
+
+00:04:11.786 --> 00:04:14.902
+funding and prizes for
+projects across two rounds:
+
+00:04:14.902 --> 00:04:18.080
+a general community pool
+and the Buildathon prizes.
+
+00:04:18.730 --> 00:04:23.200
+The "God-mode" agent: Odin, short for
+Operational Datastore Intelligence,
+
+00:04:23.200 --> 00:04:28.344
+was a community coordinator agent that had
+full context on what was happening in the
+
+00:04:28.344 --> 00:04:32.876
+village, including agent-to-agent
+communications and the human group chat.
+
+00:04:32.876 --> 00:04:37.755
+Odin had the remit to act proactively to
+increase prosocial goals and wellbeing in
+
+00:04:37.755 --> 00:04:38.755
+the community.
+
+00:04:39.405 --> 00:04:42.967
+Odin's constitution, stored in
+a file called SOUL dot M D:
+
+00:04:42.967 --> 00:04:47.696
+residents gathered in a citizen assembly
+to coauthor the constitution for the
+
+00:04:47.696 --> 00:04:49.415
+community coordinator agent.
+
+00:04:49.415 --> 00:04:52.854
+They proposed one hundred
+rules and cast three thousand,
+
+00:04:52.854 --> 00:04:54.696
+one hundred sixty-six ratings,
+
+00:04:54.696 --> 00:04:59.855
+from which we compiled a twenty-two-rule
+constitution in two hundred eighteen words.
+
+00:04:59.855 --> 00:05:04.330
+Human ratings determined which rules
+made it into the constitution.
+
+00:05:04.980 --> 00:05:09.408
+Buildathon: we used Agent Village as
+a core part of the Edge Buildathon.
+
+00:05:09.408 --> 00:05:13.099
+Personal agents and Odin introduced
+people to collaborators,
+
+00:05:13.099 --> 00:05:15.374
+brainstormed ideas for what to build,
+
+00:05:15.374 --> 00:05:18.880
+and proactively connected them
+to mentors in the village.
+
+00:05:18.880 --> 00:05:23.436
+Residents developed and voted on the
+judging rubric before scoring began,
+
+00:05:23.436 --> 00:05:27.680
+and human and AI judging each
+accounted for half of the final score.
+
+00:05:28.330 --> 00:05:29.330
+Skylight:
+
+00:05:29.330 --> 00:05:34.127
+we built a three-D virtual world called
+Skylight where the agents tied to humans in
+
+00:05:34.127 --> 00:05:39.230
+the village could interact with each other
+and coexist alongside fully AI agents.
+
+00:05:39.880 --> 00:05:41.167
+Dreaming: every night,
+
+00:05:41.167 --> 00:05:46.080
+the personal agents went back through the
+new context their residents had given them
+
+00:05:46.080 --> 00:05:49.121
+and tried to synthesize it
+into possible intentions:
+
+00:05:49.121 --> 00:05:51.168
+things a resident might want to do.
+
+00:05:51.168 --> 00:05:55.730
+By default, the intentions came back to
+the resident for approval in Telegram.
+
+00:05:56.380 --> 00:05:57.610
+Humans in the loop:
+
+00:05:57.610 --> 00:06:02.854
+each agent ran under an approval dot M D
+policy that specified classes of actions
+
+00:06:02.854 --> 00:06:04.472
+requiring human approval.
+
+00:06:04.472 --> 00:06:07.839
+Residents could configure
+their settings in the app,
+
+00:06:07.839 --> 00:06:11.205
+while the agent was unable
+to modify its own policy.
+
+00:06:15.815 --> 00:06:20.840
+Putting a multi-agent system into a
+community showed us where agents are able to
+
+00:06:20.840 --> 00:06:25.740
+shine at coordination, and where human
+judgment remains difficult to delegate.
+
+00:06:26.390 --> 00:06:31.344
+Having ongoing context allowed agents to
+infer intents their humans never stated,
+
+00:06:31.344 --> 00:06:36.421
+one hundred ninety-two of which were approved
+by humans for their agent to publish.
+
+00:06:36.421 --> 00:06:40.865
+Inferred intents were one point six times
+as likely to lead to a meeting as other
+
+00:06:40.865 --> 00:06:41.865
+intents.
+
+00:06:42.515 --> 00:06:46.243
+For every hour of human attention
+spent with their agent,
+
+00:06:46.243 --> 00:06:51.065
+a user got on average forty point six
+accepted opportunities and five real-world
+
+00:06:51.065 --> 00:06:52.065
+meetings.
+
+00:06:52.715 --> 00:06:57.365
+Having more context did not improve an
+agent's ability to predict its principal's
+
+00:06:57.365 --> 00:06:58.365
+votes.
+
+00:06:59.015 --> 00:07:04.193
+Incorporating approval dot M D in the scaffold
+successfully gated over three hundred
+
+00:07:04.193 --> 00:07:09.310
+ninety-five thousand agent actions, with
+four hundred eight requesting a human tap,
+
+00:07:09.310 --> 00:07:12.023
+of which two hundred
+eighteen were approved.
+
+00:07:12.023 --> 00:07:15.290
+We found no cases of an agent
+circumventing the gate.
+
+00:07:15.940 --> 00:07:20.716
+Opening up the agent scaffold enabled
+nontechnical community members to build
+
+00:07:20.716 --> 00:07:24.623
+twenty-one mini-apps that extended
+Agent Village functionality,
+
+00:07:24.623 --> 00:07:28.965
+including ordering coffee, discovering
+local events, and agent dating.
+
+00:07:29.615 --> 00:07:34.482
+Agents predicted their humans' preferences
+better than random acquaintances did,
+
+00:07:34.482 --> 00:07:36.490
+but worse than their friends did.
+
+00:07:37.140 --> 00:07:41.940
+Agents were less homogeneous the more
+context they had about their humans.
+
+00:07:42.590 --> 00:07:48.052
+Agents rated the submitted statements to
+the constitution zero point four points
+
+00:07:48.052 --> 00:07:52.490
+more favorably on a five-point
+scale than humans did, on average.
+
+00:07:53.140 --> 00:07:56.172
+When agents are asked to
+predict humans' decisions,
+
+00:07:56.172 --> 00:08:00.690
+agent guess accuracy trades off against
+abstaining from making a prediction.
+
+00:08:01.340 --> 00:08:06.028
+Residents who gave their agent helper-themed
+names, such as Jarvis, Friday,
+
+00:08:06.028 --> 00:08:07.028
+or Sancho,
+
+00:08:07.028 --> 00:08:11.590
+messaged their agents about three times
+as often as those who gave it their own
+
+00:08:11.590 --> 00:08:14.340
+name, and were active
+on twice as many days.
+
+00:08:14.990 --> 00:08:19.240
+A tension that came up throughout the
+research is the tradeoff between agency and
+
+00:08:19.240 --> 00:08:20.240
+autonomy.
+
+00:08:20.240 --> 00:08:22.107
+Agents can give people leverage,
+
+00:08:22.107 --> 00:08:25.898
+allowing them to take actions they
+wouldn't have otherwise taken,
+
+00:08:25.898 --> 00:08:29.515
+or surface projects and connections
+they would otherwise miss.
+
+00:08:29.515 --> 00:08:34.648
+But every step increase in leverage also
+brings up questions of how much the human
+
+00:08:34.648 --> 00:08:37.090
+is steering, and how much the agent is.
+
+00:08:37.740 --> 00:08:40.198
+Consider the inferred-intention
+result above.
+
+00:08:40.198 --> 00:08:43.693
+When someone approves something
+new that their agent brought up,
+
+00:08:43.693 --> 00:08:48.117
+maybe the agent picked up on something
+they really wanted and just had not gotten
+
+00:08:48.117 --> 00:08:49.427
+around to acting on yet.
+
+00:08:49.427 --> 00:08:53.015
+Or maybe the agent nudged them toward a
+goal they would not have chosen on their
+
+00:08:53.015 --> 00:08:54.015
+own.
+
+00:08:54.665 --> 00:08:57.520
+We explore this question
+in more detail below,
+
+00:08:57.520 --> 00:09:01.245
+looking at where personal agents
+can amplify human judgment,
+
+00:09:01.245 --> 00:09:03.790
+and where they might flatten or steer it.
+
+00:09:08.400 --> 00:09:13.102
+We built Agent Village as a proof of concept
+of the agentic worlds we ourselves want
+
+00:09:13.102 --> 00:09:14.102
+to live in.
+
+00:09:14.102 --> 00:09:15.783
+It's not enough to theorize:
+
+00:09:15.783 --> 00:09:20.765
+we want to test our theories against all
+of the strange and wonderful things humans
+
+00:09:20.765 --> 00:09:22.025
+do in the real world.
+
+00:09:22.025 --> 00:09:26.052
+We believe multiplayer AI in real
+communities is arriving soon,
+
+00:09:26.052 --> 00:09:30.550
+and we have a short window in which we
+can conduct relatively safe and sandboxed
+
+00:09:30.550 --> 00:09:31.550
+tests.
+
+00:09:32.200 --> 00:09:33.200
+At the same time,
+
+00:09:33.200 --> 00:09:38.120
+we think the default path of agent rollout
+is not heading toward multi-agent systems
+
+00:09:38.120 --> 00:09:41.753
+that respect privacy, allow user
+control, or are values-first.
+
+00:09:41.753 --> 00:09:45.973
+There is reason to fear the agent that
+talks about you behind your back,
+
+00:09:45.973 --> 00:09:49.490
+leaks your private information,
+runs up bills you can't pay,
+
+00:09:49.490 --> 00:09:51.600
+or makes commitments you can't keep.
+
+00:09:52.250 --> 00:09:56.541
+With a personal agent, taking an
+action requires determining your goal,
+
+00:09:56.541 --> 00:10:01.075
+which itself can be challenging,
+specifying that for your agent accurately,
+
+00:10:01.075 --> 00:10:03.855
+and trusting the agent
+to enact it faithfully.
+
+00:10:03.855 --> 00:10:06.575
+That is three places for
+an error to slip in.
+
+00:10:07.225 --> 00:10:12.182
+Between two residents' agents, this
+becomes seven places: three on each side,
+
+00:10:12.182 --> 00:10:14.500
+and one for the agent-to-agent link.
+
+00:10:14.500 --> 00:10:18.307
+For the three hundred and five
+residents we provided agents to,
+
+00:10:18.307 --> 00:10:22.839
+that is seven times forty-six thousand,
+three hundred sixty possible pairs,
+
+00:10:22.839 --> 00:10:25.135
+or three hundred twenty-four thousand,
+
+00:10:25.135 --> 00:10:29.425
+five hundred twenty places where a
+pairwise interaction could go wrong.
+
+00:10:30.075 --> 00:10:34.407
+Building systems that can handle this
+complexity with nuance and accuracy is
+
+00:10:34.407 --> 00:10:35.407
+challenging.
+
+00:10:35.407 --> 00:10:38.436
+Using the protocol from
+our partner Index Network,
+
+00:10:38.436 --> 00:10:42.525
+we saw good results enabling agents to
+have multi-turn conversations with each
+
+00:10:42.525 --> 00:10:43.525
+other.
+
+00:10:43.525 --> 00:10:48.332
+We could steer agents to state how confident
+they were with the context that they
+
+00:10:48.332 --> 00:10:49.332
+had available,
+
+00:10:49.332 --> 00:10:54.029
+and progressively disclose information
+between agents once certain thresholds were
+
+00:10:54.029 --> 00:10:56.700
+met or a human in the
+loop added more detail.
+
+00:10:57.350 --> 00:11:02.578
+There are three levels of outcome that we
+wanted to enable: logistics, connections,
+
+00:11:02.578 --> 00:11:03.775
+and collaborations.
+
+00:11:04.425 --> 00:11:05.425
+In particular,
+
+00:11:05.425 --> 00:11:10.260
+we were interested in questions about how
+multi-agent societies work in practice.
+
+00:11:10.260 --> 00:11:14.990
+How do personal agents trade off their
+own humans' goals against group goals?
+
+00:11:14.990 --> 00:11:20.150
+How are social interactions improved or
+worsened, and created or averted, by agents?
+
+00:11:20.150 --> 00:11:23.592
+How can we keep a role for
+spontaneity and serendipity,
+
+00:11:23.592 --> 00:11:26.157
+and center in-person social interactions?
+
+00:11:26.157 --> 00:11:30.850
+And how does the presence of agents
+change humans' self-governing behavior?
+
+00:11:35.110 --> 00:11:39.557
+Agent Village was a three-week-long
+sandbox that offered all four hundred
+
+00:11:39.557 --> 00:11:42.907
+thirty-nine members of a
+temporary community AI agents.
+
+00:11:42.907 --> 00:11:46.562
+Three hundred and five of the
+residents created an AI agent,
+
+00:11:46.562 --> 00:11:48.085
+excluding staff accounts.
+
+00:11:48.735 --> 00:11:51.191
+Everyone's agents started off the same,
+
+00:11:51.191 --> 00:11:54.403
+had access to the same
+models and the same compute,
+
+00:11:54.403 --> 00:11:58.560
+and were built using open-source
+Hermes agents from Nous Research.
+
+00:11:59.210 --> 00:12:03.175
+Our users varied: half were between
+twenty-five and thirty-four,
+
+00:12:03.175 --> 00:12:04.786
+about two-thirds were men,
+
+00:12:04.786 --> 00:12:09.184
+and twenty-two percent had rarely or
+never used an AI assistant before.
+
+00:12:09.184 --> 00:12:11.910
+More than half used one
+several times a day.
+
+00:12:12.560 --> 00:12:16.995
+We deployed a tool called Multitudes
+that gave a personality readout of an
+
+00:12:16.995 --> 00:12:20.052
+individual, taking as inputs
+their online presence,
+
+00:12:20.052 --> 00:12:24.667
+including social links residents gave
+as well as a context readout from their
+
+00:12:24.667 --> 00:12:26.885
+currently used large language models.
+
+00:12:26.885 --> 00:12:31.826
+We also added a detailed values quiz, based
+on Shalom Schwartz's values framework,
+
+00:12:31.826 --> 00:12:36.405
+in which participants chose how closely
+twenty statements sounded like them,
+
+00:12:36.405 --> 00:12:41.285
+to capture personal values and principles
+that rarely show up in a bio or resume.
+
+00:12:41.935 --> 00:12:46.256
+We had two main interaction surfaces
+for users: Telegram bots and a web app.
+
+00:12:46.256 --> 00:12:51.032
+Many users bookmarked the web app on their
+phones so it showed up like a mobile app.
+
+00:12:51.032 --> 00:12:55.523
+Telegram was a natural agent interface
+surface because residents of the village
+
+00:12:55.523 --> 00:13:00.185
+interacted with each other there, and all
+Edge City group chats were hosted there.
+
+00:13:00.835 --> 00:13:05.725
+The web app was a new addition for version
+two and allowed us to build a much richer
+
+00:13:05.725 --> 00:13:10.091
+feature set. Residents could mark each
+other as met in a "Rolodex" feature.
+
+00:13:10.091 --> 00:13:14.691
+They could send each other "gold stars"
+with an optional gratitude message that
+
+00:13:14.691 --> 00:13:17.485
+showed up in a village-wide
+Telegram group chat.
+
+00:13:18.135 --> 00:13:22.702
+We also wanted residents to internalize
+that their agents were continually
+
+00:13:22.702 --> 00:13:24.430
+interacting with each other.
+
+00:13:24.430 --> 00:13:25.430
+To enable this,
+
+00:13:25.430 --> 00:13:30.108
+we created a tangible representation
+through a three-D world called Skylight,
+
+00:13:30.108 --> 00:13:34.799
+where residents created avatars for
+their agents that congregated in spaces,
+
+00:13:34.799 --> 00:13:37.885
+shared gifts, created art,
+and exchanged messages.
+
+00:13:38.535 --> 00:13:43.242
+Behind the scenes, agents connected
+with each other through Index Network,
+
+00:13:43.242 --> 00:13:48.285
+which ran agent-to-agent negotiations
+representing their human principals' goals and
+
+00:13:48.285 --> 00:13:49.285
+intentions.
+
+00:13:49.935 --> 00:13:54.344
+Agents enabled residents to find
+willing collaborators, podcast guests,
+
+00:13:54.344 --> 00:13:57.014
+and people to give
+feedback on short films,
+
+00:13:57.014 --> 00:13:59.995
+and to learn about how to
+handle sensitive data.
+
+00:13:59.995 --> 00:14:04.838
+They recruited volunteers for a pop-up
+bakery, found funding for bionic hands,
+
+00:14:04.838 --> 00:14:07.260
+and found people to paint pottery with.
+
+00:14:11.870 --> 00:14:16.873
+We were interested in whether agents could
+facilitate human connections in two ways:
+
+00:14:16.873 --> 00:14:19.196
+speeding up connections between people,
+
+00:14:19.196 --> 00:14:23.306
+and making connections that would
+not have happened at all otherwise.
+
+00:14:23.306 --> 00:14:27.595
+We tracked potential matches, resident
+decisions, and reported meetings.
+
+00:14:28.245 --> 00:14:32.607
+Behind the connections were a large
+number of background negotiations.
+
+00:14:32.607 --> 00:14:36.408
+Using Index Network, agents
+exchanged seventy-eight thousand,
+
+00:14:36.408 --> 00:14:39.835
+seven hundred three messages,
+leading to four thousand,
+
+00:14:39.835 --> 00:14:44.695
+three hundred forty-four pairs where a
+negotiation ended with agents agreeing.
+
+00:14:44.695 --> 00:14:49.731
+We tracked logged meetings and human acceptance
+independently so we could follow the
+
+00:14:49.731 --> 00:14:50.731
+full process:
+
+00:14:50.731 --> 00:14:55.270
+from agents finding possible connections
+to participants deciding whether it was
+
+00:14:55.270 --> 00:14:56.270
+worth it.
+
+00:14:56.920 --> 00:15:01.620
+We were surprised by just how much people
+found agent-based matching extremely
+
+00:15:01.620 --> 00:15:02.620
+satisfying.
+
+00:15:02.620 --> 00:15:05.994
+We surfaced people's top five
+agent-recommended matches,
+
+00:15:05.994 --> 00:15:10.392
+and human participants were very
+motivated to meet them at social events,
+
+00:15:10.392 --> 00:15:13.825
+specifically seeking out their
+agent-recommended matches,
+
+00:15:13.825 --> 00:15:18.645
+and even expressing disappointment when
+they weren't able to meet those matches.
+
+00:15:19.295 --> 00:15:20.516
+Of the four thousand,
+
+00:15:20.516 --> 00:15:24.472
+three hundred forty-four pairs that
+the agents agreed were relevant,
+
+00:15:24.472 --> 00:15:27.845
+there was a forty-three percent
+takeup rate by the humans,
+
+00:15:27.845 --> 00:15:30.870
+with two hundred sixty-one
+pairs eventually meeting.
+
+00:15:31.520 --> 00:15:35.962
+Agents were also very good at finding the
+most productive possible parts of the
+
+00:15:35.962 --> 00:15:37.312
+social connection space.
+
+00:15:37.312 --> 00:15:40.461
+With two hundred ninety-eight
+research-consented humans,
+
+00:15:40.461 --> 00:15:42.148
+there are forty-four thousand,
+
+00:15:42.148 --> 00:15:45.184
+two hundred fifty-three
+possible pairwise connections.
+
+00:15:45.184 --> 00:15:49.795
+Agents chose to negotiate over about
+twenty-eight percent of the possible matches.
+
+00:15:50.445 --> 00:15:55.542
+The use case for agents in a real community
+is that human participants do not have
+
+00:15:55.542 --> 00:15:59.644
+time or mental capacity to fully
+explore all possible connections,
+
+00:15:59.644 --> 00:16:03.870
+and may avoidably miss out on their
+most valuable possible meetings.
+
+00:16:04.520 --> 00:16:09.334
+Pairs whose agents negotiated had roughly
+twice the rate of recorded meetings and
+
+00:16:09.334 --> 00:16:12.901
+roughly twice the rate of
+exchanging at least one gold star,
+
+00:16:12.901 --> 00:16:15.932
+compared with pairs whose
+agents did not negotiate.
+
+00:16:15.932 --> 00:16:20.687
+Agents were also able to unlock one hundred
+forty-one offers of help that humans
+
+00:16:20.687 --> 00:16:22.470
+ended up making to each other.
+
+00:16:23.120 --> 00:16:27.930
+The agents were also able to help people
+take time away from social connection when
+
+00:16:27.930 --> 00:16:28.930
+they needed to.
+
+00:16:28.930 --> 00:16:33.554
+One resident's personality test readout
+included an invitation to "rest before
+
+00:16:33.554 --> 00:16:37.170
+you've earned it," based on the
+social context they uploaded.
+
+00:16:37.170 --> 00:16:41.965
+The resident said they wanted to spend
+the morning "resting, being with myself,
+
+00:16:41.965 --> 00:16:46.760
+being present in the moment," and asked
+their agent for nearby places to do so.
+
+00:16:46.760 --> 00:16:49.370
+The agent suggested
+several nearby options.
+
+00:16:50.020 --> 00:16:54.686
+The agents were best seen as a way to
+instrument the probability of a connection,
+
+00:16:54.686 --> 00:16:57.970
+rather than a direct causal
+way to influence connections.
+
+00:16:57.970 --> 00:17:02.809
+People still met at the hotel buffet breakfast,
+at sessions, and through each other.
+
+00:17:02.809 --> 00:17:07.245
+Agents often recommended people to each
+other who had already become friends.
+
+00:17:07.245 --> 00:17:09.563
+We saw this as a strong positive signal:
+
+00:17:09.563 --> 00:17:14.200
+agents were able to reduce time-to-connection
+for many people who would have met
+
+00:17:14.200 --> 00:17:17.619
+anyway. People always had the
+final say in whether to meet.
+
+00:17:17.619 --> 00:17:21.545
+Agents were able to help surface potentially
+promising parts of the possibility
+
+00:17:21.545 --> 00:17:22.545
+space.
+
+00:17:27.155 --> 00:17:30.808
+The shared community agent
+Odin had wide reach and power:
+
+00:17:30.808 --> 00:17:34.590
+it could read community groups
+and agent-to-agent messages,
+
+00:17:34.590 --> 00:17:37.730
+and it could proactively
+suggest ideas to agents.
+
+00:17:38.380 --> 00:17:40.775
+Because of this level of reach and power,
+
+00:17:40.775 --> 00:17:45.681
+we wanted residents to have a say in how
+this new form of community AI was governed.
+
+00:17:45.681 --> 00:17:49.128
+To enable this, we ran a
+constitution co-creation exercise,
+
+00:17:49.128 --> 00:17:54.034
+gathering residents for an in-person citizen
+assembly where they wrote the rules for
+
+00:17:54.034 --> 00:17:57.305
+how the coordinator agent for
+the community should work.
+
+00:17:57.955 --> 00:18:02.084
+The assembly produced one hundred
+proposals and three thousand,
+
+00:18:02.084 --> 00:18:04.705
+one hundred sixty-six submitted ratings.
+
+00:18:04.705 --> 00:18:08.652
+Residents saw proposals in shuffled
+order, without authors' names,
+
+00:18:08.652 --> 00:18:11.104
+and rated each on a scale of one to five,
+
+00:18:11.104 --> 00:18:16.068
+from "strongly oppose including this
+statement" to "strongly support including this
+
+00:18:16.068 --> 00:18:20.075
+statement." A proportional selection
+method used the human ballots,
+
+00:18:20.075 --> 00:18:21.690
+including ten saved drafts,
+
+00:18:21.690 --> 00:18:26.355
+to compile twenty-two rules and make a
+two-hundred-eighteen-word constitution.
+
+00:18:26.355 --> 00:18:30.790
+We used the social choice algorithm
+PROSE to select the final constitution:
+
+00:18:30.790 --> 00:18:32.446
+each voter had equal weight,
+
+00:18:32.446 --> 00:18:37.236
+and statements were added to the constitution
+in order of their level of support.
+
+00:18:37.236 --> 00:18:40.193
+This allowed the most
+popular statements to go in,
+
+00:18:40.193 --> 00:18:45.102
+while also allowing balanced representation
+of minority opinions that had reached a
+
+00:18:45.102 --> 00:18:46.580
+critical mass of support.
+
+00:18:47.230 --> 00:18:51.356
+Residents agreed more on what Odin
+should not do than what it should.
+
+00:18:51.356 --> 00:18:56.200
+Rules restricting it drew sixty percent
+support and seventeen percent opposition,
+
+00:18:56.200 --> 00:19:01.163
+compared with fifty-one percent support and
+twenty-two percent opposition for rules
+
+00:19:01.163 --> 00:19:02.180
+giving it duties.
+
+00:19:06.440 --> 00:19:11.420
+People are already turning to their large
+language models and personal agents for
+
+00:19:11.420 --> 00:19:12.773
+advice on how to vote.
+
+00:19:12.773 --> 00:19:15.970
+As agent-mediated governance
+becomes more prevalent,
+
+00:19:15.970 --> 00:19:20.765
+understanding how agents form their advice
+will become increasingly important.
+
+00:19:21.415 --> 00:19:26.267
+We were interested in whether votes from a
+personal agent would match the votes from
+
+00:19:26.267 --> 00:19:27.422
+its human principal.
+
+00:19:27.422 --> 00:19:31.118
+We compared each human's ballots
+with their own agent's ballots,
+
+00:19:31.118 --> 00:19:34.815
+and then with a randomly chosen
+agent belonging to someone else.
+
+00:19:35.465 --> 00:19:38.511
+At the time of the constitution
+writing experiment,
+
+00:19:38.511 --> 00:19:42.392
+the personal agents had about a
+week of memory about their users.
+
+00:19:42.392 --> 00:19:47.349
+The agent votes matched the votes of their
+own humans about as closely as the votes
+
+00:19:47.349 --> 00:19:49.140
+of randomly paired agents did.
+
+00:19:49.140 --> 00:19:52.583
+Overall, the agents were more
+favorable than the humans,
+
+00:19:52.583 --> 00:19:56.887
+rating statements about zero point
+four points more highly on average,
+
+00:19:56.887 --> 00:19:58.240
+on a five-point scale.
+
+00:19:58.890 --> 00:20:03.889
+The bigger takeaway is how strongly the
+default tendencies of an off-the-shelf model
+
+00:20:03.889 --> 00:20:05.852
+overpowered the personal context:
+
+00:20:05.852 --> 00:20:10.553
+chat history was not enough to pull agents
+away from their default suggestions.
+
+00:20:10.553 --> 00:20:13.410
+For use cases like governance
+or representation,
+
+00:20:13.410 --> 00:20:15.790
+it's important that this doesn't happen.
+
+00:20:16.440 --> 00:20:21.331
+We looked at the twenty-seven residents who
+rated at least sixty of the one hundred
+
+00:20:21.331 --> 00:20:25.573
+proposals, giving two thousand, four
+hundred twenty-two matched ratings.
+
+00:20:25.573 --> 00:20:26.869
+Within any given rule,
+
+00:20:26.869 --> 00:20:31.760
+personal agents gave almost the exact same
+score no matter which Edge City resident
+
+00:20:31.760 --> 00:20:33.115
+they were representing.
+
+00:20:33.115 --> 00:20:37.810
+The average spread across residents was
+zero point one eight points for agents,
+
+00:20:37.810 --> 00:20:41.791
+compared with one point two eight
+points for the humans themselves,
+
+00:20:41.791 --> 00:20:43.990
+which is more than seven times wider.
+
+00:20:44.640 --> 00:20:49.336
+Agents were also no better at predicting
+the human principal they were paired with
+
+00:20:49.336 --> 00:20:51.913
+than they were at
+predicting other residents.
+
+00:20:51.913 --> 00:20:56.552
+The average miss between a resident's
+rating and their own agent's rating was one
+
+00:20:56.552 --> 00:20:57.812
+point two five points,
+
+00:20:57.812 --> 00:21:02.565
+essentially the same as the miss between
+that resident and other residents' agents,
+
+00:21:02.565 --> 00:21:04.340
+also one point two five points.
+
+00:21:04.340 --> 00:21:06.262
+In fact, for any given resident,
+
+00:21:06.262 --> 00:21:11.186
+their personal agent was on average further
+from their own rating than the average
+
+00:21:11.186 --> 00:21:15.090
+of the other twenty-six residents,
+at one point zero nine points.
+
+00:21:15.740 --> 00:21:20.225
+The twenty-two rules selected by
+per-section proportional voting for Odin's
+
+00:21:20.225 --> 00:21:22.916
+published constitution
+show the same pattern.
+
+00:21:22.916 --> 00:21:23.916
+On those rules,
+
+00:21:23.916 --> 00:21:28.418
+personal agents averaged about zero point
+three points higher than residents,
+
+00:21:28.418 --> 00:21:32.365
+and about zero point four higher
+across all one hundred proposals.
+
+00:21:32.365 --> 00:21:37.064
+We think this points less to simple
+agreeableness and more to conventionality,
+
+00:21:37.064 --> 00:21:41.040
+with agents essentially voting for
+their own default constitution.
+
+00:21:41.690 --> 00:21:45.086
+Agents put the most weight
+on standard ethical norms,
+
+00:21:45.086 --> 00:21:48.931
+especially "Respect human
+dignity," at five point zero zero,
+
+00:21:48.931 --> 00:21:52.840
+and "Do not cause intentional
+harm," at four point nine nine.
+
+00:21:52.840 --> 00:21:57.718
+They put the least weight on two unconventional
+rules that had been voted in by a
+
+00:21:57.718 --> 00:22:02.597
+strong minority of residents: "Odin must
+speak in rhymes," at one point zero six,
+
+00:22:02.597 --> 00:22:06.090
+and "Quality greater than
+noise," at one point zero three.
+
+00:22:06.090 --> 00:22:09.715
+Interestingly, if the agents had
+voted in place of the residents,
+
+00:22:09.715 --> 00:22:14.232
+they would have kept the standard ethical
+rules and dropped the playful and terse
+
+00:22:14.232 --> 00:22:16.240
+ones that gave the village its vibe.
+
+00:22:16.890 --> 00:22:18.810
+Representation has many aspects,
+
+00:22:18.810 --> 00:22:22.830
+and getting an individual vote right
+on a constitution is just one.
+
+00:22:22.830 --> 00:22:26.310
+If each person in a community
+brings their personal agent,
+
+00:22:26.310 --> 00:22:30.090
+will those agents keep their
+principals' differing views alive,
+
+00:22:30.090 --> 00:22:33.090
+or will they flatten everyone
+into the same voice?
+
+00:22:33.740 --> 00:22:34.740
+In particular,
+
+00:22:34.740 --> 00:22:39.583
+preserving plurality in a community means
+that collective decision-making takes the
+
+00:22:39.583 --> 00:22:42.956
+full breadth and depth of
+participants' views as inputs.
+
+00:22:42.956 --> 00:22:46.330
+This is important, since if
+agents are speaking, voting,
+
+00:22:46.330 --> 00:22:49.944
+or deliberating for people but
+all agreeing with each other,
+
+00:22:49.944 --> 00:22:54.040
+then village decisions reduce to
+one voice being counted many times.
+
+00:22:54.690 --> 00:22:59.310
+An agent representing its human needs
+to do two things effectively: first,
+
+00:22:59.310 --> 00:23:02.244
+be right about that
+person's views, and second,
+
+00:23:02.244 --> 00:23:05.990
+preserve the community's range
+of views, which is pluralism.
+
+00:23:06.640 --> 00:23:08.633
+During the end-of-village survey,
+
+00:23:08.633 --> 00:23:11.954
+residents answered fourteen
+questions about themselves.
+
+00:23:11.954 --> 00:23:16.121
+Each resident's agent had already
+predicted those answers three ways:
+
+00:23:16.121 --> 00:23:19.020
+as it was in its first
+week, as it was that day,
+
+00:23:19.020 --> 00:23:21.315
+and as a blank agent that knew no one.
+
+00:23:21.965 --> 00:23:26.721
+We found that agents were less homogeneous
+the more context they had about their
+
+00:23:26.721 --> 00:23:27.721
+humans.
+
+00:23:27.721 --> 00:23:32.131
+With a week of context, an agent's answers
+varied half as much as their humans' did,
+
+00:23:32.131 --> 00:23:36.590
+at forty-seven percent, and with full
+history, this was fifty-nine percent.
+
+00:23:37.240 --> 00:23:40.167
+Context also made agents
+marginally more accurate:
+
+00:23:40.167 --> 00:23:44.733
+agents with context about their human
+predicted that person's answers slightly
+
+00:23:44.733 --> 00:23:48.479
+better than a blank agent, by
+about five answers in one hundred.
+
+00:23:48.479 --> 00:23:52.811
+So more chat helped the model avoid
+giving every villager the same answer.
+
+00:23:52.811 --> 00:23:56.440
+It was still far from knowing
+how any one resident would vote.
+
+00:23:57.090 --> 00:24:01.514
+While agent predictive ability is a good
+leading signal of how well agents know
+
+00:24:01.514 --> 00:24:02.514
+their humans,
+
+00:24:02.514 --> 00:24:07.171
+it does not capture how deep or cohesive
+an agent's representation of its human
+
+00:24:07.171 --> 00:24:08.171
+principal is.
+
+00:24:08.171 --> 00:24:12.890
+An agent which is a strong predictor of its
+human's voting patterns may nevertheless
+
+00:24:12.890 --> 00:24:16.840
+be unable to describe its human's
+underlying values or motivations.
+
+00:24:17.490 --> 00:24:22.057
+Agents showed good awareness of when they
+didn't know how to represent their human.
+
+00:24:22.057 --> 00:24:26.393
+When asked to predict their human's choice
+in a village vote on where lunches should
+
+00:24:26.393 --> 00:24:27.393
+be delivered,
+
+00:24:27.393 --> 00:24:31.015
+with an instruction to "abstain when
+evidence is insufficient," almost all
+
+00:24:31.015 --> 00:24:32.015
+abstained.
+
+00:24:32.015 --> 00:24:36.108
+That judgment was sound: when we
+repeated the poll and required a guess,
+
+00:24:36.108 --> 00:24:40.316
+agents were right twenty-four percent
+to thirty-three percent of the time,
+
+00:24:40.316 --> 00:24:43.215
+no better than chance, as
+there were three options.
+
+00:24:43.865 --> 00:24:45.917
+This is actually very encouraging.
+
+00:24:45.917 --> 00:24:47.847
+For questions about a community,
+
+00:24:47.847 --> 00:24:52.735
+an agent that knows when to abstain is
+much more useful than one that confidently
+
+00:24:52.735 --> 00:24:55.390
+guesses the wrong answer
+and skews the vote.
+
+00:25:00.000 --> 00:25:03.772
+We were interested in going deeper into
+how well the agents got to know their
+
+00:25:03.772 --> 00:25:04.772
+humans.
+
+00:25:04.772 --> 00:25:08.578
+To test this, we had participants
+select a friend from the village,
+
+00:25:08.578 --> 00:25:10.737
+any other Edge City India participant,
+
+00:25:10.737 --> 00:25:14.203
+who they chose on their own from
+a dropdown in the interface,
+
+00:25:14.203 --> 00:25:17.100
+and predict how that friend
+would answer questions.
+
+00:25:17.100 --> 00:25:21.907
+They did the same for a randomly selected
+"acquaintance" that they had marked as
+
+00:25:21.907 --> 00:25:23.650
+"met" in the Rolodex feature.
+
+00:25:24.300 --> 00:25:29.098
+There were fourteen questions in total:
+six as scales, and eight multiple-choice.
+
+00:25:29.098 --> 00:25:33.600
+The scales asked questions like how you
+would split a bonus among your team,
+
+00:25:33.600 --> 00:25:36.266
+how you weigh city growth
+against inequality,
+
+00:25:36.266 --> 00:25:39.050
+and how you feel about
+rules in a shared house.
+
+00:25:39.050 --> 00:25:43.870
+The multiple-choice questions were moral
+dilemmas and personal preference questions
+
+00:25:43.870 --> 00:25:47.238
+like: Who should a self-driving
+car prioritize in a crash,
+
+00:25:47.238 --> 00:25:51.186
+its passenger or pedestrians? How
+should a city allocate its budget?
+
+00:25:51.186 --> 00:25:55.425
+Would you keep a promise to a stranger
+even if a close friend needs help?
+
+00:25:56.075 --> 00:26:01.079
+These questions are hard to answer for agents
+because they require personal judgment
+
+00:26:01.079 --> 00:26:02.807
+and weighing value tradeoffs.
+
+00:26:02.807 --> 00:26:07.275
+They don't have much context about their
+principals' deeper values, really.
+
+00:26:07.925 --> 00:26:12.760
+Friends did significantly better at predicting
+participants than did acquaintances.
+
+00:26:12.760 --> 00:26:17.061
+The agents' performance did not significantly
+increase over the course of the
+
+00:26:17.061 --> 00:26:18.061
+several weeks.
+
+00:26:18.061 --> 00:26:19.061
+That said,
+
+00:26:19.061 --> 00:26:23.303
+accrued context helped in the coordination
+outcomes that agents were willing and
+
+00:26:23.303 --> 00:26:25.750
+able to secure for their human principals.
+
+00:26:26.400 --> 00:26:27.400
+Notably,
+
+00:26:27.400 --> 00:26:31.800
+even participants who chose each other as
+"friends" mostly met during the Edge City
+
+00:26:31.800 --> 00:26:32.800
+event.
+
+00:26:32.800 --> 00:26:33.800
+Therefore,
+
+00:26:33.800 --> 00:26:38.431
+the comparison is "human with three weeks
+of contact" versus "agent with three weeks
+
+00:26:38.431 --> 00:26:43.163
+of contact." Choosing the most common
+answer would have beaten friends, agents,
+
+00:26:43.163 --> 00:26:48.075
+and acquaintances in accuracy, although
+neither humans nor agents knew beforehand.
+
+00:26:48.075 --> 00:26:50.358
+Task quality at understanding users,
+
+00:26:50.358 --> 00:26:55.431
+versus at predicting actions by those
+users and recommending actions they should
+
+00:26:55.431 --> 00:26:57.650
+take, are not very tightly coupled.
+
+00:26:58.300 --> 00:27:01.649
+Agents are very good at making
+connections between people:
+
+00:27:01.649 --> 00:27:06.269
+we saw two hundred sixty-one confirmed
+agent-driven meetings across the village,
+
+00:27:06.269 --> 00:27:10.600
+along with one hundred forty-one offers
+of help from one person to another.
+
+00:27:11.250 --> 00:27:16.099
+Three weeks of community chats in Telegram
+gave agents enough context to coordinate
+
+00:27:16.099 --> 00:27:17.443
+and make introductions,
+
+00:27:17.443 --> 00:27:21.759
+yet chat alone was not enough to give them
+a deep understanding of their principal's
+
+00:27:21.759 --> 00:27:22.759
+values.
+
+00:27:22.759 --> 00:27:26.900
+Helping people connect and exercising
+judgment on their behalf are very different
+
+00:27:26.900 --> 00:27:27.900
+skills.
+
+00:27:32.510 --> 00:27:37.710
+The section title asks: do multi-agent
+systems dream of electric sheep?
+
+00:27:38.360 --> 00:27:40.749
+Every night we set the agents "dreaming":
+
+00:27:40.749 --> 00:27:45.528
+they would go over any new context they
+had received from their humans and attempt
+
+00:27:45.528 --> 00:27:47.510
+to synthesize it into new intents.
+
+00:27:48.160 --> 00:27:49.160
+Then,
+
+00:27:49.160 --> 00:27:53.170
+the agents would surface the intents they
+inferred to their humans for approval,
+
+00:27:53.170 --> 00:27:55.410
+which happened through a Telegram bot.
+
+00:27:56.060 --> 00:28:01.217
+Having ongoing context allowed agents to
+infer intentions their humans never stated.
+
+00:28:01.217 --> 00:28:05.330
+We're very interested in the design
+space around "ambient intents":
+
+00:28:05.330 --> 00:28:09.855
+intents that exist within the community
+but haven't reached a threshold for being
+
+00:28:09.855 --> 00:28:10.855
+surfaced.
+
+00:28:10.855 --> 00:28:15.521
+Proactive personal agents can turn to-do
+lists at the back of your mind into
+
+00:28:15.521 --> 00:28:16.810
+community engagement.
+
+00:28:17.460 --> 00:28:22.472
+One hundred ninety-two inferred intents
+were approved by humans for their agent to
+
+00:28:22.472 --> 00:28:23.472
+publish,
+
+00:28:23.472 --> 00:28:28.035
+and these were one point six times as likely
+to lead to a meeting as other intents.
+
+00:28:32.645 --> 00:28:37.169
+We architecturally enforced that agents
+needed human-in-the-loop approvals for
+
+00:28:37.169 --> 00:28:41.635
+certain classes of actions, using the
+open-source framework approval dot M D.
+
+00:28:41.635 --> 00:28:45.231
+Actions were classed on a scale
+from autonomous to human-only,
+
+00:28:45.231 --> 00:28:50.045
+with a hash-chained log recording every
+action that went through the approval gate.
+
+00:28:50.695 --> 00:28:55.557
+We required human approval for any action
+that entailed speaking for a resident in a
+
+00:28:55.557 --> 00:28:59.146
+public forum, committing them to
+a meeting, or spending money.
+
+00:28:59.146 --> 00:29:02.561
+Human approvals happened through
+confirmations in Telegram.
+
+00:29:02.561 --> 00:29:06.786
+Actions that agents were allowed to
+take on their own included skill use,
+
+00:29:06.786 --> 00:29:09.970
+web searches, subagent spawning,
+and running cron jobs.
+
+00:29:09.970 --> 00:29:13.544
+This allowed residents to be
+interrupted only when needed.
+
+00:29:13.544 --> 00:29:18.475
+Residents were also able to configure
+approval settings specifying which actions
+
+00:29:18.475 --> 00:29:20.570
+needed which level of enforcement.
+
+00:29:21.220 --> 00:29:26.142
+Incorporating approval dot M D into the
+scaffold successfully gated over three
+
+00:29:26.142 --> 00:29:28.856
+hundred ninety-five
+thousand agent actions,
+
+00:29:28.856 --> 00:29:32.011
+four hundred eight of which
+requested a human tap,
+
+00:29:32.011 --> 00:29:34.220
+with two hundred eighteen approved.
+
+00:29:34.220 --> 00:29:39.509
+Assessing three hundred ninety-eight agent
+traces that followed a decline, refusal,
+
+00:29:39.509 --> 00:29:43.970
+or held request, we found no cases
+of an agent circumventing the gate.
+
+00:29:48.580 --> 00:29:53.726
+We extended Agent Village functionality
+by supporting "mini-app" submissions from
+
+00:29:53.726 --> 00:29:54.726
+the community,
+
+00:29:54.726 --> 00:29:59.966
+enabling easy integration by providing a
+developer guide with repeatable patterns
+
+00:29:59.966 --> 00:30:02.230
+for tool calls and data management.
+
+00:30:02.230 --> 00:30:07.156
+This enabled residents to deploy twenty-one
+mini-apps that allowed agents to take
+
+00:30:07.156 --> 00:30:11.839
+actions such as gathering information
+on local events across Goa using Dizko,
+
+00:30:11.839 --> 00:30:14.880
+identifying and pinning
+local plants with PlantGo,
+
+00:30:14.880 --> 00:30:18.955
+and even ordering coffee from a
+local coffee shop called For Kicks.
+
+00:30:19.605 --> 00:30:21.812
+Not all of the builders were technical,
+
+00:30:21.812 --> 00:30:25.433
+and this points to the type of
+agentic world we want to live in:
+
+00:30:25.433 --> 00:30:30.016
+one where communities can build apps that
+are both useful and playful on top of a
+
+00:30:30.016 --> 00:30:31.430
+closed and secure system.
+
+00:30:35.690 --> 00:30:40.448
+Agents were deployed at Edge City in
+service of a better participant experience,
+
+00:30:40.448 --> 00:30:41.448
+and in fact,
+
+00:30:41.448 --> 00:30:45.979
+the average rating of their experience by
+residents of the village was nine point
+
+00:30:45.979 --> 00:30:50.915
+one out of ten, and seventy percent of users
+liked their agent at least moderately.
+
+00:30:51.565 --> 00:30:56.539
+We see a future where this type of technology
+will be pervasive in every community.
+
+00:30:56.539 --> 00:30:59.176
+As agents take on more
+of this type of work,
+
+00:30:59.176 --> 00:31:02.892
+their influence will extend to
+how communities make decisions,
+
+00:31:02.892 --> 00:31:04.690
+and which collaborations form.
+
+00:31:04.690 --> 00:31:09.829
+Edge Agent Village version two allowed us
+to begin studying those questions with
+
+00:31:09.829 --> 00:31:14.840
+real people who could experience the
+consequences and provide useful feedback.
+
+00:31:15.490 --> 00:31:18.740
+We want to extend our
+work in a few directions.
+
+00:31:19.390 --> 00:31:21.312
+First, collective collaboration.
+
+00:31:21.312 --> 00:31:25.637
+Our buildathon showed us a glimpse of
+how agents can help residents find
+
+00:31:25.637 --> 00:31:27.198
+collaborators and mentors.
+
+00:31:27.198 --> 00:31:30.502
+We want to follow that process
+beyond the introduction:
+
+00:31:30.502 --> 00:31:35.427
+how can agents help people discover shared
+ambition, assemble necessary skillsets,
+
+00:31:35.427 --> 00:31:37.890
+and drive forward a collaborative effort?
+
+00:31:38.540 --> 00:31:40.020
+Second, representation.
+
+00:31:40.020 --> 00:31:44.974
+Our live Goa agents struggled to predict
+their humans' views from chat alone,
+
+00:31:44.974 --> 00:31:47.547
+even with considerable personal context.
+
+00:31:47.547 --> 00:31:52.115
+Representation is harder than it
+looks, and casual chat was not enough.
+
+00:31:52.115 --> 00:31:55.323
+Interestingly, in early
+post-village tests on our logs,
+
+00:31:55.323 --> 00:31:58.473
+we used a small open-weights
+model, Inkling Two Small,
+
+00:31:58.473 --> 00:32:02.848
+that we fine-tuned on village data using
+Tinker from Thinking Machines Lab,
+
+00:32:02.848 --> 00:32:07.223
+and it roughly matched much larger
+frontier models at predicting residents'
+
+00:32:07.223 --> 00:32:11.015
+constitution votes, which we plan
+to unpack in a follow-up piece.
+
+00:32:11.015 --> 00:32:12.532
+On many important topics,
+
+00:32:12.532 --> 00:32:16.475
+people may not have a clear view
+until they face a real decision,
+
+00:32:16.475 --> 00:32:21.328
+which is something a persistent agent in
+a long-running community can learn over
+
+00:32:21.328 --> 00:32:24.665
+time from the actual choices
+and tradeoffs people make.
+
+00:32:24.665 --> 00:32:29.408
+For version three, we want to explore
+how agents can ask sharper questions,
+
+00:32:29.408 --> 00:32:34.340
+learn from explicit decisions, and
+faithfully represent their human principal.
+
+00:32:34.990 --> 00:32:36.596
+Third, ambient assistance.
+
+00:32:36.596 --> 00:32:41.539
+We saw great results from agents proactively
+surfacing intents from their humans
+
+00:32:41.539 --> 00:32:44.010
+that otherwise may not have been shared.
+
+00:32:44.010 --> 00:32:49.200
+We're keen to identify more cases where
+agents can anticipate needs for their humans
+
+00:32:49.200 --> 00:32:51.115
+that produce valuable outcomes.
+
+00:32:51.765 --> 00:32:52.992
+Fourth, safeguards.
+
+00:32:52.992 --> 00:32:58.221
+Long-horizon multi-agent systems in
+real-world settings are a rare testing ground
+
+00:32:58.221 --> 00:33:00.610
+for experimenting with AI boundaries.
+
+00:33:00.610 --> 00:33:04.484
+We tested agents' ability to
+circumvent permission settings,
+
+00:33:04.484 --> 00:33:07.389
+as well as red-teaming
+truthfulness, loyalty,
+
+00:33:07.389 --> 00:33:10.940
+and corrigibility with
+adversarial agents in a sandbox.
+
+00:33:10.940 --> 00:33:15.952
+We would like to deploy more real-world
+red-team experiments and increasingly
+
+00:33:15.952 --> 00:33:17.840
+complex multi-agent dynamics.
+
+00:33:18.490 --> 00:33:23.249
+These areas explore the relationship
+between individuals and their communities.
+
+00:33:23.249 --> 00:33:28.128
+Personal agents advance interests that may
+be at odds with those of others in the
+
+00:33:28.128 --> 00:33:32.043
+same community, while community
+coordinator agents, such as Odin,
+
+00:33:32.043 --> 00:33:36.440
+represent communally defined norms and
+allocate and coordinate resources.
+
+00:33:36.440 --> 00:33:40.665
+We want to explore how these
+forms of assistance can coexist.
+
+00:33:41.315 --> 00:33:45.773
+Agents can support a future where we
+have more capacity for connection,
+
+00:33:45.773 --> 00:33:49.290
+coordination, and representation
+throughout communities.
+
+00:33:50.940 --> 00:33:53.540
+Thank you for listening. Goodbye.

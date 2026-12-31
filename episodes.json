@@ -1056,5 +1056,23 @@
     "vtt": "audio/ep074.vtt",
     "link": "https://earthlinged.substack.com/p/cows-milk-consumption-is-at-its-lowest",
     "cover": "covers/ep074.jpg"
+  },
+  {
+    "no": 75,
+    "guid": "listen-later-ep075",
+    "date": "2026-12-31",
+    "title": "From Personal Agents to Community Infrastructure",
+    "summary": "Edge City's team describes deploying personal AI agents and a community coordinator agent called Odin to three hundred residents in India, reporting strong results in connecting people but clear limits in agents representing their humans' values. It also covers the constitution residents wrote for Odin, human approval gates, and plans for future work.",
+    "file": "audio/ep075.mp3",
+    "bytes": 12290692,
+    "duration": "00:34:04",
+    "published": "2026-12-31T19:42:52Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep075.chapters.json",
+    "transcript": "audio/ep075.transcript.html",
+    "vtt": "audio/ep075.vtt",
+    "link": "https://blog.cosmos-institute.org/p/from-personal-agents-to-community",
+    "cover": "covers/ep075.jpg"
   }
 ]
