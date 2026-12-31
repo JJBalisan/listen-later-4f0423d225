@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
     <description>Pages, articles and papers JJ saved to hear later, cleaned up for listening and read aloud by a synthetic voice.</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:52:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:55:04 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/listen-later-4f0423d225/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -21,6 +21,22 @@
     <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg</url><title>Tab Closed</title><link>https://jjbalisan.github.io/listen-later-4f0423d225/</link></image>
     <itunes:category text="Education"/>
+    <item>
+      <title>Paradoxes Of Prescriptivism</title>
+      <description>The author questions the story that descriptivists simply accept all usage, arguing that both camps really differ only in how widespread a change must be before they accept it. He suggests splitting the difference at about fifty percent. Music: “Hop” by Monplaisir (CC0).</description>
+      <itunes:summary>The author questions the story that descriptivists simply accept all usage, arguing that both camps really differ only in how widespread a change must be before they accept it. He suggests splitting the difference at about fifty percent. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 20:55:04 +0000</pubDate>
+      <guid isPermaLink="false">listen-later-ep083</guid>
+      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep083.mp3" length="1711674" type="audio/mpeg"/>
+      <itunes:duration>00:04:40</itunes:duration>
+      <itunes:episode>83</itunes:episode>
+      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep083.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://www.astralcodexten.com/p/paradoxes-of-prescriptivism</link>
+      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep083.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep083.transcript.html" type="text/html"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep083.vtt" type="text/vtt"/>
+    </item>
     <item>
       <title>Feeld Raw 2026: Role Play is our Kink of the Year</title>
       <description>Feeld's annual data report describes the desires, identities and connections that shaped its members' year, with role play named kink of the year, and predicts that niche interests will move into the mainstream in twenty twenty-seven. Music: “Hop” by Monplaisir (CC0).</description>
