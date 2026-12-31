@@ -1,0 +1,1571 @@
+WEBVTT
+
+00:00:02.720 --> 00:00:05.302
+Tab Closed. Episode eighty-nine.
+
+00:00:05.302 --> 00:00:11.595
+Thursday the thirty-first of December,
+twenty twenty-six. Scaling Grantmaking.
+
+00:00:19.060 --> 00:00:21.317
+Scaling Grantmaking, from Elicit.
+
+00:00:21.317 --> 00:00:22.548
+The subtitle asks:
+
+00:00:22.548 --> 00:00:27.610
+can AI help philanthropists allocate
+billions of dollars more effectively?
+
+00:00:28.260 --> 00:00:32.835
+Today we're sharing the first version
+of our AI grantmaking engine.
+
+00:00:33.485 --> 00:00:37.866
+The AI boom will unlock hundreds of
+billions in new charitable giving,
+
+00:00:37.866 --> 00:00:42.309
+with a narrow window to direct those
+resources to avert AI catastrophe.
+
+00:00:42.309 --> 00:00:47.441
+Current AI safety grantmaking relies on
+personal networks and gut impressions that
+
+00:00:47.441 --> 00:00:52.385
+won't scale, so much of that money could
+be spent poorly or even increase risk.
+
+00:00:52.385 --> 00:00:53.802
+Twelve months from now,
+
+00:00:53.802 --> 00:00:58.176
+we envision grantmakers using this
+to quantitatively model thousands of
+
+00:00:58.176 --> 00:01:01.749
+organizations, find the most
+cost-effective opportunities,
+
+00:01:01.749 --> 00:01:06.185
+and build transparent impact models
+shared with grantees and the public.
+
+00:01:06.835 --> 00:01:08.225
+For this first version,
+
+00:01:08.225 --> 00:01:12.845
+we mapped two thousand four hundred and
+eleven AI safety organizations in our AI
+
+00:01:12.845 --> 00:01:13.845
+Safety Atlas,
+
+00:01:13.845 --> 00:01:18.619
+built detailed quantitative estimates for
+about one hundred of them across five
+
+00:01:18.619 --> 00:01:22.245
+worldviews, and gathered feedback
+from ten external experts,
+
+00:01:22.245 --> 00:01:25.085
+including grantmakers and
+organization leaders.
+
+00:01:25.735 --> 00:01:27.638
+Some of the results surprised us.
+
+00:01:27.638 --> 00:01:29.426
+Under our baseline assumptions,
+
+00:01:29.426 --> 00:01:33.290
+five of our six highest-ranked
+organizations work on policy or law,
+
+00:01:33.290 --> 00:01:36.232
+and four of our top ten
+work on talent development.
+
+00:01:36.232 --> 00:01:39.346
+For thirteen of the roughly
+one hundred organizations,
+
+00:01:39.346 --> 00:01:44.133
+our estimates predict that additional funding
+would actually increase AI risk under
+
+00:01:44.133 --> 00:01:45.460
+at least one worldview.
+
+00:01:45.460 --> 00:01:49.185
+You can explore the full list
+of grant estimates in the app.
+
+00:01:49.835 --> 00:01:53.916
+Below, we explain how we built the
+system, where we'd put money today,
+
+00:01:53.916 --> 00:01:57.473
+and where we think our estimates
+are most likely to be wrong.
+
+00:01:57.473 --> 00:02:02.138
+If you're an AI safety grantmaker,
+organization, or expert, please get in touch.
+
+00:02:02.138 --> 00:02:05.286
+We'd love to gather more
+feedback, improve our system,
+
+00:02:05.286 --> 00:02:08.260
+and help more AI safety
+funds have a higher impact.
+
+00:02:12.870 --> 00:02:17.520
+Why current grantmaking won't scale,
+and what this tool does instead.
+
+00:02:18.170 --> 00:02:23.070
+The AI boom will do more than create hundreds
+of billions in new charitable giving.
+
+00:02:23.070 --> 00:02:27.616
+It will also destabilize banks, governments,
+and industries across the world,
+
+00:02:27.616 --> 00:02:30.568
+and introduce a meaningful
+risk of AI catastrophe,
+
+00:02:30.568 --> 00:02:34.645
+defined as the death of ten percent of
+the global population within a five-year
+
+00:02:34.645 --> 00:02:35.645
+period.
+
+00:02:36.295 --> 00:02:39.401
+AI safety grantmaking is
+pre-paradigmatic today.
+
+00:02:39.401 --> 00:02:43.285
+Grantmakers don't have time to
+flesh out theories of change,
+
+00:02:43.285 --> 00:02:46.909
+reconcile inconsistent beliefs,
+evaluate long-tail bets,
+
+00:02:46.909 --> 00:02:51.345
+or make concrete impact predictions
+systematically across thousands of
+
+00:02:51.345 --> 00:02:52.345
+organizations.
+
+00:02:52.345 --> 00:02:55.575
+They're forced to rely on
+trust and social networks,
+
+00:02:55.575 --> 00:02:58.495
+and this could get worse
+as new funds flood in.
+
+00:02:59.145 --> 00:03:04.055
+There is a lot we can do. We can systematically
+map every opportunity in the space.
+
+00:03:04.055 --> 00:03:08.670
+We can build explicit impact estimates
+and theories of change that force us to
+
+00:03:08.670 --> 00:03:10.622
+confront inconsistent worldviews,
+
+00:03:10.622 --> 00:03:15.296
+and we can use shared assumptions across
+grants so one decision doesn't quietly
+
+00:03:15.296 --> 00:03:16.420
+contradict another.
+
+00:03:17.070 --> 00:03:19.515
+If we get this right over the next year,
+
+00:03:19.515 --> 00:03:23.428
+we can scale some of the
+highest-leverage decision-making in AI:
+
+00:03:23.428 --> 00:03:26.912
+moving from about one hundred
+organizations to thousands,
+
+00:03:26.912 --> 00:03:29.541
+bringing in private
+grantee context safely,
+
+00:03:29.541 --> 00:03:33.270
+and letting funders edit the
+underlying assumptions directly.
+
+00:03:37.880 --> 00:03:43.101
+Our goal was to develop a scalable way to
+direct funds toward the highest-impact AI
+
+00:03:43.101 --> 00:03:44.422
+safety organizations.
+
+00:03:44.422 --> 00:03:48.826
+We built a grantmaking engine prototype
+that produces clear, explicit,
+
+00:03:48.826 --> 00:03:53.355
+quantitative theories of change that
+are easy to interrogate and extend.
+
+00:03:57.965 --> 00:04:02.065
+Step one: systematically map
+all possible opportunities.
+
+00:04:02.715 --> 00:04:07.566
+Exceptionally cost-effective organizations
+may never come to a grantmaker's
+
+00:04:07.566 --> 00:04:12.740
+attention. Our first aim was to systematically
+identify available opportunities.
+
+00:04:13.390 --> 00:04:18.500
+We scoured the web to find every organization
+in AI safety that could potentially
+
+00:04:18.500 --> 00:04:19.500
+take a grant.
+
+00:04:19.500 --> 00:04:24.700
+We found two thousand four hundred and
+eleven organizations and compiled details
+
+00:04:24.700 --> 00:04:28.990
+into our AI Safety Atlas, a living
+map of the AI safety ecosystem.
+
+00:04:28.990 --> 00:04:32.332
+The Atlas connects organizations,
+researchers, funders,
+
+00:04:32.332 --> 00:04:37.071
+and policymakers to their grants, research
+publications, legislative activity,
+
+00:04:37.071 --> 00:04:39.683
+and legal proceedings.
+Everything is cited.
+
+00:04:39.683 --> 00:04:42.356
+This mitigates the "rich
+get richer" effect,
+
+00:04:42.356 --> 00:04:45.941
+where grants compound to the
+same well-known organizations,
+
+00:04:45.941 --> 00:04:49.890
+and lets grantmakers find hidden,
+unusually cost-effective teams.
+
+00:04:49.890 --> 00:04:54.009
+We spoke to many organizations that
+tried to do this on their own;
+
+00:04:54.009 --> 00:04:58.190
+we believe a dedicated, public
+effort benefits the whole community.
+
+00:05:02.800 --> 00:05:06.950
+Step two: make theories of change
+explicit and quantitative.
+
+00:05:07.600 --> 00:05:12.261
+Explicit quantitative estimates turn
+compelling stories into falsifiable
+
+00:05:12.261 --> 00:05:13.261
+predictions.
+
+00:05:13.261 --> 00:05:18.281
+Because of limited capacity, many AI safety
+grantmakers are not doing this today.
+
+00:05:18.281 --> 00:05:23.589
+We built about one hundred such analyses
+estimating the impact of marginal funding
+
+00:05:23.589 --> 00:05:28.250
+for organizations. One example is the
+analysis of the Secure AI Project.
+
+00:05:28.900 --> 00:05:35.250
+Analyzing organizations at our desired level
+of depth with frontier AI is expensive.
+
+00:05:35.250 --> 00:05:39.898
+We chose a subset of about one hundred
+organizations based on credibility,
+
+00:05:39.898 --> 00:05:42.788
+concrete traction in the
+last eighteen months,
+
+00:05:42.788 --> 00:05:46.242
+and a concrete twenty
+twenty-seven funding opportunity,
+
+00:05:46.242 --> 00:05:51.456
+aiming for a representative sample across
+research, talent, policy, communications,
+
+00:05:51.456 --> 00:05:52.775
+and other categories.
+
+00:05:52.775 --> 00:05:57.712
+The methodology note at the end explains
+how we filtered from two thousand four
+
+00:05:57.712 --> 00:06:00.525
+hundred and eleven down
+to about one hundred.
+
+00:06:01.175 --> 00:06:02.752
+For those hundred or so,
+
+00:06:02.752 --> 00:06:08.204
+we used frontier AI to generate deeply
+detailed causal chains describing the impact
+
+00:06:08.204 --> 00:06:10.700
+of a donation, following this process.
+
+00:06:11.350 --> 00:06:15.812
+First, spell out how a donation to
+the organization might be impactful,
+
+00:06:15.812 --> 00:06:20.400
+working backwards from what actually
+matters for avoiding AI catastrophe.
+
+00:06:21.050 --> 00:06:26.375
+Second, pick one to three "cruxes," that
+is, the most important steps in the story,
+
+00:06:26.375 --> 00:06:28.300
+and investigate them in depth.
+
+00:06:28.950 --> 00:06:29.950
+Third,
+
+00:06:29.950 --> 00:06:34.888
+draft a causal chain from money to AI risk
+reduction where every step is rendered in
+
+00:06:34.888 --> 00:06:38.187
+a fixed format with
+dependencies on earlier steps.
+
+00:06:38.187 --> 00:06:42.475
+This lets us move away from raw
+text toward interrogable numbers.
+
+00:06:43.125 --> 00:06:44.125
+Fourth,
+
+00:06:44.125 --> 00:06:48.327
+build a Python Monte Carlo simulation
+so that every number is a distribution,
+
+00:06:48.327 --> 00:06:52.971
+with a mean, median, and eighty percent
+range, under five views of AI risk,
+
+00:06:52.971 --> 00:06:57.925
+for one hundred thousand dollars plus
+further amounts up to one million dollars.
+
+00:07:02.535 --> 00:07:03.535
+Step three:
+
+00:07:03.535 --> 00:07:08.760
+test each theory of change against independent
+scrutiny and historical base rates.
+
+00:07:09.410 --> 00:07:14.558
+Large language models initially generated
+generic and underspecified theories of
+
+00:07:14.558 --> 00:07:17.260
+change, and many claims were underchecked.
+
+00:07:17.910 --> 00:07:20.337
+To make the theories of change robust,
+
+00:07:20.337 --> 00:07:25.383
+we used a loop inspired by GiveWell's
+grantmaking process and posts on in-frame
+
+00:07:25.383 --> 00:07:28.960
+versus out-of-frame critiques.
+The loop works like this.
+
+00:07:29.610 --> 00:07:34.748
+First, run two independent AI sense checks
+on each of the steps in the causal chain,
+
+00:07:34.748 --> 00:07:37.194
+using both "inside" and "outside" views.
+
+00:07:37.194 --> 00:07:41.292
+The inside view breaks a particular
+claim into evaluable subclaims,
+
+00:07:41.292 --> 00:07:45.574
+and evaluates those subclaims. For
+example, will a specific bill pass?
+
+00:07:45.574 --> 00:07:49.060
+Look at its sponsors, the
+governor's position, and so on.
+
+00:07:49.060 --> 00:07:53.705
+The outside view instead compares the
+overall claim against similar cases,
+
+00:07:53.705 --> 00:07:55.023
+or reference classes.
+
+00:07:55.023 --> 00:07:56.023
+For example,
+
+00:07:56.023 --> 00:08:01.049
+industry-opposed tech bills in Democratic-controlled
+states pass about forty percent
+
+00:08:01.049 --> 00:08:03.560
+of the time with a campaign behind them.
+
+00:08:04.210 --> 00:08:07.971
+Second, for each step revealed
+to be weak by the sense checks,
+
+00:08:07.971 --> 00:08:12.399
+use adversarial independent agents to
+do more research and fix the chain,
+
+00:08:12.399 --> 00:08:16.160
+potentially adding new steps or
+changing the causal structure.
+
+00:08:16.810 --> 00:08:20.428
+Third, after the chain is fixed,
+perform sense checks again.
+
+00:08:20.428 --> 00:08:23.805
+Repeat as desired, ideally
+until no weak steps are left,
+
+00:08:23.805 --> 00:08:28.171
+or the weak steps that remain are based
+on value judgments that are impossible to
+
+00:08:28.171 --> 00:08:29.171
+resolve.
+
+00:08:29.171 --> 00:08:33.935
+Because checks are expensive, we performed
+them three times in this experiment.
+
+00:08:38.195 --> 00:08:42.945
+Step four: develop shared causal
+assumptions across organizations.
+
+00:08:43.595 --> 00:08:47.100
+Suppose two organizations are
+trying to pass the same bill.
+
+00:08:47.100 --> 00:08:51.971
+We should separately model how much each
+organization increases its probability of
+
+00:08:51.971 --> 00:08:56.199
+passage, but use a common estimate of
+how valuable passing that bill would be.
+
+00:08:56.199 --> 00:08:57.199
+Otherwise,
+
+00:08:57.199 --> 00:09:01.595
+differences in our rankings might simply
+reflect inconsistent assumptions.
+
+00:09:02.245 --> 00:09:07.145
+We identified roughly one hundred questions
+that came up across multiple grant
+
+00:09:07.145 --> 00:09:08.145
+decisions.
+
+00:09:08.145 --> 00:09:12.987
+For example: if all US frontier AI developers
+paused development for twelve months,
+
+00:09:12.987 --> 00:09:16.819
+how many months would global AI
+progress actually be delayed,
+
+00:09:16.819 --> 00:09:19.395
+accounting for international competition?
+
+00:09:19.395 --> 00:09:23.759
+And: if a US state bill imposing
+obligations on AI developers fails,
+
+00:09:23.759 --> 00:09:28.894
+what is the probability that a bill with
+the same core provisions passes in that
+
+00:09:28.894 --> 00:09:30.370
+state within two years?
+
+00:09:31.020 --> 00:09:34.888
+Because these shared assumptions
+matter across organizations,
+
+00:09:34.888 --> 00:09:38.186
+we invested in additional
+research and human review.
+
+00:09:38.186 --> 00:09:43.259
+This allows us to identify the cruxiest
+beliefs about AI trajectories and ensure
+
+00:09:43.259 --> 00:09:46.620
+that predictions are consistent
+across organizations.
+
+00:09:47.270 --> 00:09:52.323
+We ran Elicit reports to synthesize the
+existing literature and expert forecast
+
+00:09:52.323 --> 00:09:56.224
+reports across six domains to
+answer these hundred questions.
+
+00:09:56.224 --> 00:09:59.806
+Elicit looked at direct
+empirical data like model cards,
+
+00:09:59.806 --> 00:10:04.474
+causal studies from analogous fields,
+expert and superforecaster surveys,
+
+00:10:04.474 --> 00:10:08.120
+and any qualitative judgments
+that experts publicly made.
+
+00:10:08.120 --> 00:10:09.120
+For example,
+
+00:10:09.120 --> 00:10:13.825
+when trying to estimate the extent to which
+briefings to lawmakers would improve the
+
+00:10:13.825 --> 00:10:15.489
+odds of a bill being passed,
+
+00:10:15.489 --> 00:10:20.362
+it compared and differentiated randomized
+controlled trials where policymakers had
+
+00:10:20.362 --> 00:10:22.086
+an uncontested policy choice,
+
+00:10:22.086 --> 00:10:27.078
+versus field experiments where lobbyists
+were trying to convince lawmakers to pass a
+
+00:10:27.078 --> 00:10:28.920
+bill in an adversarial setting.
+
+00:10:29.570 --> 00:10:32.820
+In cases where there was
+limited empirical evidence,
+
+00:10:32.820 --> 00:10:37.757
+we instructed Elicit to collect primary
+data, write code, and run its own analyses.
+
+00:10:37.757 --> 00:10:38.757
+For example,
+
+00:10:38.757 --> 00:10:43.570
+Elicit built a dataset of three hundred
+and sixty-one benchmarks from NeurIPS
+
+00:10:43.570 --> 00:10:47.945
+publications and coded whether they
+were used in frontier model cards.
+
+00:10:47.945 --> 00:10:50.989
+This was not available in
+any existing analysis,
+
+00:10:50.989 --> 00:10:55.427
+and gave the agent a concrete reference
+point to evaluate the value of
+
+00:10:55.427 --> 00:10:57.520
+benchmark-building organizations.
+
+00:10:58.170 --> 00:11:03.586
+We modularized these findings as guides
+that specific organization analyses drew on
+
+00:11:03.586 --> 00:11:05.740
+during the loop iterations above,
+
+00:11:05.740 --> 00:11:10.439
+and ran every organization under five
+distinct worldviews with different
+
+00:11:10.439 --> 00:11:12.070
+probabilities of AI risk.
+
+00:11:12.720 --> 00:11:15.404
+The first is Coefficient
+Giving Mainstream,
+
+00:11:15.404 --> 00:11:19.649
+with an eleven percent risk of AI
+catastrophe by twenty one hundred.
+
+00:11:19.649 --> 00:11:24.392
+This is an estimation of what Coefficient
+Giving, the largest grantor in AI safety,
+
+00:11:24.392 --> 00:11:25.392
+believes:
+
+00:11:25.392 --> 00:11:30.573
+that AI risk is substantial but tractable
+through a combination of technical safety
+
+00:11:30.573 --> 00:11:33.320
+research, independent
+oversight, and policy.
+
+00:11:33.970 --> 00:11:37.770
+The second is Short Loop Pacers,
+at twenty-seven percent.
+
+00:11:37.770 --> 00:11:40.037
+AI will soon automate AI research,
+
+00:11:40.037 --> 00:11:45.370
+potentially outpacing our ability to ensure
+its safety. Buying time is critical.
+
+00:11:46.020 --> 00:11:50.021
+The third is Outside Game
+Prohibition, at seventy-five percent.
+
+00:11:50.021 --> 00:11:53.704
+We are unlikely to control
+superhuman AI once we build it.
+
+00:11:53.704 --> 00:11:58.420
+Our best hope is to prevent its development
+through enforceable international
+
+00:11:58.420 --> 00:11:59.420
+restrictions.
+
+00:12:00.070 --> 00:12:03.123
+The fourth is Spend the
+Lead, at twelve percent.
+
+00:12:03.123 --> 00:12:06.685
+Who develops transformative
+AI first matters enormously.
+
+00:12:06.685 --> 00:12:11.710
+Slowing down responsible developers could
+inadvertently increase risk by ceding
+
+00:12:11.710 --> 00:12:14.445
+their lead to less
+responsible competitors.
+
+00:12:15.095 --> 00:12:19.217
+The fifth is Pluralism and
+Resilience, also at twelve percent.
+
+00:12:19.217 --> 00:12:24.668
+Even perfectly obedient AI could permanently
+concentrate power and undermine human
+
+00:12:24.668 --> 00:12:29.920
+agency. Preserving democratic institutions
+and societal resilience is critical.
+
+00:12:30.570 --> 00:12:35.680
+Each worldview provides four shared inputs
+to organization-specific causal chains:
+
+00:12:35.680 --> 00:12:40.041
+the baseline level of catastrophic
+risk from AI by twenty one hundred,
+
+00:12:40.041 --> 00:12:44.652
+the year when catastrophic risk is
+expected to occur, the sources of risk,
+
+00:12:44.652 --> 00:12:47.082
+for example misalignment versus misuse,
+
+00:12:47.082 --> 00:12:51.195
+and whether they expect a US-only
+slowdown to help or to backfire.
+
+00:12:51.845 --> 00:12:56.299
+In each organization's Monte Carlo
+simulation, as described in step two,
+
+00:12:56.299 --> 00:12:59.701
+we replace the inputs with
+each worldview's parameters.
+
+00:12:59.701 --> 00:13:03.350
+So, we get five separate
+estimates, each for one worldview.
+
+00:13:03.350 --> 00:13:06.752
+We report the first one,
+Coefficient Giving Mainstream,
+
+00:13:06.752 --> 00:13:08.670
+as our primary reference point.
+
+00:13:08.670 --> 00:13:13.157
+This is not because Elicit endorses
+that, or any particular worldview,
+
+00:13:13.157 --> 00:13:17.837
+but rather because Coefficient Giving
+is the largest funder in AI safety,
+
+00:13:17.837 --> 00:13:20.145
+making its views a useful benchmark.
+
+00:13:24.755 --> 00:13:28.980
+Step five: make the analyses
+legible and easy to challenge.
+
+00:13:29.630 --> 00:13:30.630
+At this point,
+
+00:13:30.630 --> 00:13:35.379
+we had theories of change that were reasonably
+robust to further review by language
+
+00:13:35.379 --> 00:13:38.580
+models. However, they were
+too long for manual review.
+
+00:13:38.580 --> 00:13:41.603
+So, using hand-written
+summaries as gold standards,
+
+00:13:41.603 --> 00:13:45.811
+we condensed them into human-legible
+summaries and back-of-the-envelope
+
+00:13:45.811 --> 00:13:49.130
+calculations. There is an
+example for Secure AI Project.
+
+00:13:53.740 --> 00:13:59.490
+Step six: get external review from
+organizations, experts, and leading grantmakers.
+
+00:14:00.140 --> 00:14:03.231
+We internally red-teamed
+many of these summaries.
+
+00:14:03.231 --> 00:14:06.258
+We also got reactions from
+ten external experts,
+
+00:14:06.258 --> 00:14:09.853
+including AI safety grantmakers
+and organization leaders,
+
+00:14:09.853 --> 00:14:13.638
+and incorporated the feedback
+to revise individual analyses.
+
+00:14:13.638 --> 00:14:16.665
+We'd like to do much more
+of this in the future.
+
+00:14:21.275 --> 00:14:24.500
+What we found. Our
+funding recommendations.
+
+00:14:25.150 --> 00:14:26.294
+Using our engine,
+
+00:14:26.294 --> 00:14:31.275
+here are two examples of organizations
+we think are highly cost-effective.
+
+00:14:31.925 --> 00:14:36.416
+The first is Legal Advocates for Safe
+Science and Technology, or LASST.
+
+00:14:36.416 --> 00:14:41.414
+It is a legal nonprofit which aims to
+reduce risky actions taken by frontier AI
+
+00:14:41.414 --> 00:14:43.817
+companies through the use of lawsuits,
+
+00:14:43.817 --> 00:14:48.625
+work with or pressure on state attorneys
+general and other public enforcers,
+
+00:14:48.625 --> 00:14:52.800
+amicus curiae briefs, and a legal
+defense fund for whistleblowers.
+
+00:14:52.800 --> 00:14:57.416
+While much of AI policy advocacy
+depends on passing new legislation,
+
+00:14:57.416 --> 00:15:02.710
+LASST can pursue binding restrictions on
+frontier labs now under existing law,
+
+00:15:02.710 --> 00:15:06.375
+which is particularly important
+under short timelines.
+
+00:15:06.375 --> 00:15:11.289
+They appear to move fast: LASST sued
+OpenAI over the Hugging Face incident,
+
+00:15:11.289 --> 00:15:15.811
+seeking court-ordered restrictions
+on its internal testing practices,
+
+00:15:15.811 --> 00:15:20.725
+nearly seven weeks before California's
+Attorney General filed his own suit.
+
+00:15:21.375 --> 00:15:22.822
+The second is Psst.org,
+
+00:15:22.822 --> 00:15:27.856
+a nonprofit that provides legal advice
+and services to help tech and frontier-AI
+
+00:15:27.856 --> 00:15:29.429
+whistleblowers go public.
+
+00:15:29.429 --> 00:15:32.450
+When something goes wrong
+inside a frontier lab,
+
+00:15:32.450 --> 00:15:36.225
+employees are often the only
+ones in a position to speak up.
+
+00:15:36.225 --> 00:15:40.755
+In September twenty twenty-six, OpenAI
+fired three safety researchers,
+
+00:15:40.755 --> 00:15:46.192
+among them the co-lead of its safety cases
+program and its primary technical liaison
+
+00:15:46.192 --> 00:15:48.651
+to METR, and Psst supported all three.
+
+00:15:48.651 --> 00:15:53.764
+Their evidence was later cited by four
+state attorneys general asking courts to
+
+00:15:53.764 --> 00:15:55.900
+restrict frontier AI development.
+
+00:15:55.900 --> 00:15:57.837
+Despite this level of influence,
+
+00:15:57.837 --> 00:16:02.739
+Psst had just five employees in August
+twenty twenty-five serving the entire tech
+
+00:16:02.739 --> 00:16:03.739
+industry,
+
+00:16:03.739 --> 00:16:08.368
+and had received requests for help from one
+hundred and fifty-four people by the end
+
+00:16:08.368 --> 00:16:09.700
+of twenty twenty-five.
+
+00:16:10.350 --> 00:16:13.715
+LASST told us funding isn't
+their bottleneck right now,
+
+00:16:13.715 --> 00:16:18.855
+though more money would let them pull in
+outside lawyers and domain experts on short
+
+00:16:18.855 --> 00:16:21.914
+notice to evaluate whether
+a case is worth taking.
+
+00:16:21.914 --> 00:16:26.625
+Assuming Psst also meets its near-term
+budget, we'd look next at three areas.
+
+00:16:27.275 --> 00:16:28.768
+First, AI legislation.
+
+00:16:28.768 --> 00:16:33.112
+Gabriel Weil works on liability
+and insurance for AI developers.
+
+00:16:33.112 --> 00:16:38.202
+He now mainly needs five-oh-one-c-four
+funding, which can pay for lobbying.
+
+00:16:38.202 --> 00:16:43.225
+Secure AI Project and Encode help draft
+and pass frontier AI safety bills.
+
+00:16:43.875 --> 00:16:45.939
+Second, policy and advocacy.
+
+00:16:45.939 --> 00:16:48.962
+CivAI demonstrates AI risks to lawmakers,
+
+00:16:48.962 --> 00:16:52.131
+AIPN and AIPI combine
+polling and lobbying,
+
+00:16:52.131 --> 00:16:58.250
+and Humans in Control organizes volunteers
+to push Congress for binding safeguards.
+
+00:16:58.900 --> 00:17:01.921
+Third, technical safety
+and talent development.
+
+00:17:01.921 --> 00:17:06.355
+Golemet studies whether AI agents
+can collude covertly to cause harm.
+
+00:17:06.355 --> 00:17:11.497
+Apart Research runs open weekend hackathons
+and fellowships that help people get
+
+00:17:11.497 --> 00:17:13.425
+started in AI safety research.
+
+00:17:14.075 --> 00:17:17.525
+You can explore the full list
+of grant estimates in the app.
+
+00:17:17.525 --> 00:17:21.435
+We are still in the process of
+reviewing these analyses and numbers;
+
+00:17:21.435 --> 00:17:25.725
+they should be treated as rough estimates
+and used to identify which assumptions
+
+00:17:25.725 --> 00:17:26.725
+matter most.
+
+00:17:30.985 --> 00:17:33.645
+Broader learnings about AI safety grants.
+
+00:17:33.645 --> 00:17:38.965
+One of the benefits of a scalable grantmaking
+analysis engine is that it also lets
+
+00:17:38.965 --> 00:17:43.960
+us do research on the AI safety landscape
+itself. Some of our early findings.
+
+00:17:44.610 --> 00:17:49.635
+One. Impact estimates are highly
+sensitive to AI catastrophe worldview.
+
+00:17:50.285 --> 00:17:54.842
+One of our design choices is to make
+explicit different worldviews about AI
+
+00:17:54.842 --> 00:17:59.277
+catastrophic risk, like how likely it
+is, timelines to transformative AI,
+
+00:17:59.277 --> 00:18:00.431
+and causes of risk.
+
+00:18:00.431 --> 00:18:05.082
+We found that many highly valued organizations
+are very sensitive to this choice of
+
+00:18:05.082 --> 00:18:06.082
+worldview.
+
+00:18:06.082 --> 00:18:10.760
+Only four of the top ten organizations
+are common across all five worldviews.
+
+00:18:10.760 --> 00:18:11.760
+Along with that,
+
+00:18:11.760 --> 00:18:16.510
+thirteen out of the roughly one hundred
+organizations are net negative in at least
+
+00:18:16.510 --> 00:18:17.510
+one worldview.
+
+00:18:17.510 --> 00:18:21.729
+And even among the eighty-five that
+stay net positive among all views,
+
+00:18:21.729 --> 00:18:24.260
+the median rank swings by nineteen places.
+
+00:18:24.910 --> 00:18:25.910
+For example,
+
+00:18:25.910 --> 00:18:30.259
+if one believes AI catastrophic risk
+is high and slowing frontier AI helps,
+
+00:18:30.259 --> 00:18:32.657
+an organization like Humans in Control,
+
+00:18:32.657 --> 00:18:37.698
+which is an advocacy group focused on
+pushing Congress for a freeze on frontier AI
+
+00:18:37.698 --> 00:18:41.264
+development, is one of the top
+priorities, at number four.
+
+00:18:41.264 --> 00:18:46.060
+This makes sense because Humans in Control
+would increase the odds of a pause.
+
+00:18:46.710 --> 00:18:47.742
+On the other hand,
+
+00:18:47.742 --> 00:18:52.445
+if one believes it is important for
+safety-focused AI companies to gain and retain
+
+00:18:52.445 --> 00:18:54.223
+the lead versus other entities,
+
+00:18:54.223 --> 00:18:58.353
+then Humans in Control would be directly
+counterproductive to that goal.
+
+00:18:58.353 --> 00:18:59.353
+Indeed,
+
+00:18:59.353 --> 00:19:03.572
+our estimates reflect that by showing Humans
+in Control to have negative value under
+
+00:19:03.572 --> 00:19:06.210
+the worldview where you
+want to keep the lead.
+
+00:19:06.860 --> 00:19:09.296
+Conversely, the organization EvalScience,
+
+00:19:09.296 --> 00:19:13.395
+which is a nonprofit running projects
+in building better evaluations,
+
+00:19:13.395 --> 00:19:16.841
+is in the top twenty under the
+"Spend the Lead" worldview,
+
+00:19:16.841 --> 00:19:21.010
+where it is a good idea for labs perceived
+to be safer to be ahead of their
+
+00:19:21.010 --> 00:19:22.010
+competitors.
+
+00:19:22.660 --> 00:19:27.863
+But under the worldview "Outside Game
+Prohibition," where we are unlikely to control
+
+00:19:27.863 --> 00:19:31.456
+superhuman AI if we build it,
+EvalScience is net negative,
+
+00:19:31.456 --> 00:19:35.235
+since evaluations could also
+double as training environments.
+
+00:19:35.235 --> 00:19:39.127
+This is because this worldview
+strongly penalizes any actions,
+
+00:19:39.127 --> 00:19:43.773
+like building better evaluations, that
+would increase capabilities growth,
+
+00:19:43.773 --> 00:19:46.535
+and is skeptical of AI
+safety interventions.
+
+00:19:47.185 --> 00:19:52.288
+In aggregate, even though we see that
+worldviews cause a large change in rankings,
+
+00:19:52.288 --> 00:19:55.214
+there are still some very
+robust organizations.
+
+00:19:55.214 --> 00:19:59.757
+For example, donating money to Gabriel
+Weil ranks well in all five views,
+
+00:19:59.757 --> 00:20:04.985
+and Secure AI Project and Golemet move fewer
+than five places across all worldviews.
+
+00:20:09.595 --> 00:20:10.595
+Two.
+
+00:20:10.595 --> 00:20:11.595
+Policy, legal,
+
+00:20:11.595 --> 00:20:15.546
+and whistleblower levers generally
+outrank established technical safety
+
+00:20:15.546 --> 00:20:18.020
+organizations and policy think tanks.
+
+00:20:18.670 --> 00:20:22.333
+Under our reference worldview,
+Coefficient Giving Mainstream,
+
+00:20:22.333 --> 00:20:26.357
+five of our six highest-ranked
+organizations work on policy or law.
+
+00:20:26.357 --> 00:20:29.360
+This finding is robust to
+our choice of worldview.
+
+00:20:29.360 --> 00:20:30.501
+In every worldview,
+
+00:20:30.501 --> 00:20:34.645
+at least four out of the top six
+organizations work in policy or law.
+
+00:20:35.295 --> 00:20:40.795
+Why do our estimates value policy work so
+highly relative to technical research?
+
+00:20:40.795 --> 00:20:46.295
+First, most AI safety policy organizations
+have few employees and small budgets.
+
+00:20:46.295 --> 00:20:50.508
+Second, technical research must
+be voluntarily adopted by labs,
+
+00:20:50.508 --> 00:20:55.724
+whereas legislation like California's
+twenty twenty-five SB fifty-three or the
+
+00:20:55.724 --> 00:20:59.670
+proposed AB one changes the
+behavior of an entire industry.
+
+00:20:59.670 --> 00:21:04.720
+AB one would add independent safety
+evaluators to all frontier AI companies,
+
+00:21:04.720 --> 00:21:09.970
+and regulators would have the ability to
+halt dangerous releases over all labs.
+
+00:21:14.580 --> 00:21:15.580
+Three.
+
+00:21:15.580 --> 00:21:19.113
+Talent development organizations
+may be highly cost-effective,
+
+00:21:19.113 --> 00:21:21.180
+but we're not totally sure yet.
+
+00:21:21.830 --> 00:21:23.637
+Under our reference worldview,
+
+00:21:23.637 --> 00:21:28.576
+four of our top ten organizations are talent
+development or student organizations.
+
+00:21:28.576 --> 00:21:33.153
+These are Women Who Do Data, number two,
+Georgia Tech AISI, at number seven,
+
+00:21:33.153 --> 00:21:38.153
+Apart Research, number eight, and Munich
+AI Safety Student Initiative, number nine.
+
+00:21:38.153 --> 00:21:40.080
+Why are these so cost-effective?
+
+00:21:40.730 --> 00:21:44.556
+One reason is that these programs
+can cost very little to run.
+
+00:21:44.556 --> 00:21:49.308
+We estimate that an extra fellowship
+place at Apart Research cost about eight
+
+00:21:49.308 --> 00:21:52.516
+thousand dollars, including
+the preparatory program.
+
+00:21:52.516 --> 00:21:55.355
+Fellows worked part-time
+and most were unpaid.
+
+00:21:55.355 --> 00:21:56.355
+At MATS,
+
+00:21:56.355 --> 00:22:01.128
+we estimate about sixty-five thousand dollars
+for three months of full-time mentored
+
+00:22:01.128 --> 00:22:03.764
+research, including a stipend and housing.
+
+00:22:03.764 --> 00:22:08.972
+We estimate that an extra place at Apart
+generates about forty-five percent as much
+
+00:22:08.972 --> 00:22:13.930
+additional AI safety work as a full-time
+place, at roughly one-eighth the cost.
+
+00:22:13.930 --> 00:22:19.254
+Apart plans to switch to shorter, full-time
+fellowships in twenty twenty-seven.
+
+00:22:19.254 --> 00:22:24.241
+Student-run groups like Georgia Tech
+AISI and the Munich AI Safety Student
+
+00:22:24.241 --> 00:22:26.330
+Initiative also have low costs.
+
+00:22:26.980 --> 00:22:29.658
+If these are actually
+highly cost-effective,
+
+00:22:29.658 --> 00:22:33.431
+this would imply a large opportunity
+that funders are missing.
+
+00:22:33.431 --> 00:22:37.569
+However, we're not sure about the
+impact of these organizations yet.
+
+00:22:37.569 --> 00:22:42.255
+Counterfactual claims about talent
+development rested on alumni self-reports.
+
+00:22:42.255 --> 00:22:44.556
+This is not unusual for many programs,
+
+00:22:44.556 --> 00:22:49.430
+but this does show the difficulty of making
+a principled estimate of the value of
+
+00:22:49.430 --> 00:22:50.430
+talent programs.
+
+00:22:55.040 --> 00:22:58.515
+This first version has
+four main limitations.
+
+00:22:59.165 --> 00:23:02.600
+First, all our estimates are
+based on public information.
+
+00:23:02.600 --> 00:23:05.132
+This limits the validity of our estimates.
+
+00:23:05.132 --> 00:23:09.471
+While we think public information can
+go far in building a causal story,
+
+00:23:09.471 --> 00:23:14.413
+it is much harder to answer questions about
+specific key factors like cash balance
+
+00:23:14.413 --> 00:23:16.040
+or upcoming funding rounds.
+
+00:23:16.040 --> 00:23:20.873
+This is a limitation shared by any
+grantmaker surveying the field of possible
+
+00:23:20.873 --> 00:23:21.940
+funding programs.
+
+00:23:21.940 --> 00:23:26.710
+One goal for our system in the long run
+is to be able to incorporate private
+
+00:23:26.710 --> 00:23:30.915
+information and update estimates
+without violating confidentiality.
+
+00:23:31.565 --> 00:23:35.306
+Second, some quantities cannot
+be measured even in principle.
+
+00:23:35.306 --> 00:23:38.556
+Some quantities, like the
+value of a researcher year,
+
+00:23:38.556 --> 00:23:41.684
+or how much a particular
+law cuts existential risk,
+
+00:23:41.684 --> 00:23:46.590
+are unknowable even in principle. These
+are judgment calls that the agent makes.
+
+00:23:46.590 --> 00:23:50.277
+We do try to ensure the agents'
+judgment calls are principled,
+
+00:23:50.277 --> 00:23:54.856
+which is why we estimate them with
+multiple methods and try to anchor them to
+
+00:23:54.856 --> 00:23:56.818
+analogous data in the real world.
+
+00:23:56.818 --> 00:24:00.624
+Ultimately, however, our system
+cannot eliminate judgment calls.
+
+00:24:00.624 --> 00:24:02.705
+At most, it can make them explicit,
+
+00:24:02.705 --> 00:24:07.165
+so human experts can inspect the values
+and substitute them with their own.
+
+00:24:07.815 --> 00:24:12.378
+Third, we only deeply analyzed a subset
+of potential grant opportunities.
+
+00:24:12.378 --> 00:24:13.378
+As noted above,
+
+00:24:13.378 --> 00:24:18.128
+for this prototype we assessed only about
+one hundred organizations in depth.
+
+00:24:18.128 --> 00:24:20.252
+With further interest and funding,
+
+00:24:20.252 --> 00:24:24.315
+we would like to expand this
+analysis to many more organizations.
+
+00:24:24.965 --> 00:24:28.468
+Fourth, we would like to
+incorporate far more human review,
+
+00:24:28.468 --> 00:24:30.487
+especially directly from grantees.
+
+00:24:30.487 --> 00:24:35.415
+While we received feedback from a number
+of influential grantmakers and some of the
+
+00:24:35.415 --> 00:24:37.552
+main organizations we discuss above,
+
+00:24:37.552 --> 00:24:40.937
+we did not seek exhaustive
+review from all organizations.
+
+00:24:40.937 --> 00:24:44.440
+Many of our summaries have not
+been reviewed by humans yet.
+
+00:24:44.440 --> 00:24:49.758
+Part of our ambition here is to provide a
+central forum for grantees and grantmakers
+
+00:24:49.758 --> 00:24:52.543
+to align on an accurate
+shared causal story,
+
+00:24:52.543 --> 00:24:55.265
+and that will require
+active participation.
+
+00:24:59.875 --> 00:25:04.759
+Grantmaking will always rely on private
+information and good qualitative judgment.
+
+00:25:04.759 --> 00:25:09.226
+But much of the analytical work that
+informs those judgments can be scaled.
+
+00:25:09.226 --> 00:25:10.775
+We should run the numbers.
+
+00:25:11.425 --> 00:25:15.963
+We're building for a world in which
+grantmakers can systematically evaluate
+
+00:25:15.963 --> 00:25:19.533
+thousands of opportunities,
+build on each other's research,
+
+00:25:19.533 --> 00:25:21.893
+identify precisely where they disagree,
+
+00:25:21.893 --> 00:25:25.100
+and update their allocations
+as new evidence emerges.
+
+00:25:25.750 --> 00:25:30.810
+Given how quickly both AI capabilities
+and philanthropic resources are growing,
+
+00:25:30.810 --> 00:25:33.500
+we think building this capacity is urgent.
+
+00:25:34.150 --> 00:25:37.963
+If you're an AI safety grantmaker,
+organization, or expert,
+
+00:25:37.963 --> 00:25:42.875
+and you'd like to be a part of this
+grantmaking future, please get in touch!
+
+00:25:47.485 --> 00:25:52.735
+Methodology note: how we selected the
+roughly one hundred organizations.
+
+00:25:53.385 --> 00:25:58.273
+From the original two thousand four
+hundred and eleven organizations we ran an
+
+00:25:58.273 --> 00:26:01.908
+initial forecast filter and
+removed duplicates, tiny asks,
+
+00:26:01.908 --> 00:26:04.791
+and organizations without
+a clear grant route,
+
+00:26:04.791 --> 00:26:07.360
+to get four hundred and sixty candidates.
+
+00:26:07.360 --> 00:26:08.360
+Separately,
+
+00:26:08.360 --> 00:26:12.557
+we also got four hundred and forty-two
+candidates by taking the union of
+
+00:26:12.557 --> 00:26:16.690
+organizations funded or recommended
+by major AI safety allocators,
+
+00:26:16.690 --> 00:26:20.572
+for example Coefficient Giving,
+Survival and Flourishing Fund,
+
+00:26:20.572 --> 00:26:24.016
+Long-Term Future Fund, Lightcone
+Commons, and Manifund,
+
+00:26:24.016 --> 00:26:27.335
+that were not in the original
+four hundred and sixty.
+
+00:26:27.335 --> 00:26:30.860
+In total, we had nine
+hundred and two candidates.
+
+00:26:31.510 --> 00:26:36.479
+We screened these nine hundred and two
+candidates on three criteria: credibility,
+
+00:26:36.479 --> 00:26:39.301
+concrete traction in the
+last eighteen months,
+
+00:26:39.301 --> 00:26:42.674
+and a concrete twenty
+twenty-seven funding opportunity.
+
+00:26:42.674 --> 00:26:46.355
+This left three hundred and
+twelve qualifying organizations,
+
+00:26:46.355 --> 00:26:51.385
+including twenty-nine already under active
+consideration by AI safety grantmakers.
+
+00:26:51.385 --> 00:26:54.281
+From the remaining two
+hundred and eighty-three,
+
+00:26:54.281 --> 00:26:59.350
+we drew a stratified random sample of
+seventy-one across the categories of research,
+
+00:26:59.350 --> 00:27:02.307
+talent, policy, communications,
+mixed, and other,
+
+00:27:02.307 --> 00:27:04.660
+to reach a sample of about one hundred.
+
+00:27:06.310 --> 00:27:08.910
+Thank you for listening. Goodbye.
