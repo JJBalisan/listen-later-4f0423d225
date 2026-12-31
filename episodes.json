@@ -984,5 +984,23 @@
     "vtt": "audio/ep070.vtt",
     "link": "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth",
     "cover": "covers/ep070.jpg"
+  },
+  {
+    "no": 71,
+    "guid": "listen-later-ep071",
+    "date": "2026-12-31",
+    "title": "The \u201cParadoxes Of Utilitarianism\u201d Aren\u2019t Uniquely Utilitarian",
+    "summary": "The author argues that famous paradoxes like the Repugnant Conclusion and Torture versus Dust Specks are really paradoxes about what makes one world better than another, so they trouble everyone who cares about better and worse outcomes, not just utilitarians.",
+    "file": "audio/ep071.mp3",
+    "bytes": 4011376,
+    "duration": "00:11:04",
+    "published": "2026-12-31T19:20:45Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep071.chapters.json",
+    "transcript": "audio/ep071.transcript.html",
+    "vtt": "audio/ep071.vtt",
+    "link": "https://www.astralcodexten.com/p/the-paradoxes-of-utilitarianism-arent",
+    "cover": "covers/ep071.jpg"
   }
 ]

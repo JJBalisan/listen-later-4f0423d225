@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
     <description>Pages, articles and papers JJ saved to hear later, cleaned up for listening and read aloud by a synthetic voice.</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 31 Dec 2026 19:17:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:20:45 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/listen-later-4f0423d225/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -21,6 +21,22 @@
     <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg</url><title>Tab Closed</title><link>https://jjbalisan.github.io/listen-later-4f0423d225/</link></image>
     <itunes:category text="Education"/>
+    <item>
+      <title>The “Paradoxes Of Utilitarianism” Aren’t Uniquely Utilitarian</title>
+      <description>The author argues that famous paradoxes like the Repugnant Conclusion and Torture versus Dust Specks are really paradoxes about what makes one world better than another, so they trouble everyone who cares about better and worse outcomes, not just utilitarians. Music: “Hop” by Monplaisir (CC0).</description>
+      <itunes:summary>The author argues that famous paradoxes like the Repugnant Conclusion and Torture versus Dust Specks are really paradoxes about what makes one world better than another, so they trouble everyone who cares about better and worse outcomes, not just utilitarians. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 19:20:45 +0000</pubDate>
+      <guid isPermaLink="false">listen-later-ep071</guid>
+      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep071.mp3" length="4011376" type="audio/mpeg"/>
+      <itunes:duration>00:11:04</itunes:duration>
+      <itunes:episode>71</itunes:episode>
+      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep071.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://www.astralcodexten.com/p/the-paradoxes-of-utilitarianism-arent</link>
+      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep071.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep071.transcript.html" type="text/html"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep071.vtt" type="text/vtt"/>
+    </item>
     <item>
       <title>What happens if AI revenue growth doesn't slow?</title>
       <description>The piece models combined OpenAI and Anthropic revenue as a steady ten percent monthly baseline interrupted by temporary adoption surges called unlocks, and projects roughly five hundred billion to one trillion dollars of annualized revenue by December 2027. It argues compute supply could plausibly support all three scenarios, leaving revenue-side uncertainty as the main question. Music: “Hop” by Monplaisir (CC0).</description>
