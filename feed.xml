@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
     <description>Pages, articles and papers JJ saved to hear later, cleaned up for listening and read aloud by a synthetic voice.</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 31 Dec 2026 19:25:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:29:26 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/listen-later-4f0423d225/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -21,6 +21,22 @@
     <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg</url><title>Tab Closed</title><link>https://jjbalisan.github.io/listen-later-4f0423d225/</link></image>
     <itunes:category text="Education"/>
+    <item>
+      <title>We're Making Frontier AI Auditing Unnecessarily Complicated By Not Having Standards to Check Against</title>
+      <description>The author argues that frontier AI companies lack common safety and security standards to be audited against, which weakens company policies and complicates third-party auditing. He calls for government-set or government-endorsed standards on risk thresholds, specific controls, and the auditing process itself. Music: “Hop” by Monplaisir (CC0).</description>
+      <itunes:summary>The author argues that frontier AI companies lack common safety and security standards to be audited against, which weakens company policies and complicates third-party auditing. He calls for government-set or government-endorsed standards on risk thresholds, specific controls, and the auditing process itself. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 19:29:26 +0000</pubDate>
+      <guid isPermaLink="false">listen-later-ep073</guid>
+      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep073.mp3" length="4441401" type="audio/mpeg"/>
+      <itunes:duration>00:12:15</itunes:duration>
+      <itunes:episode>73</itunes:episode>
+      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep073.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://milesbrundage.substack.com/p/were-making-frontier-ai-auditing</link>
+      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep073.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep073.transcript.html" type="text/html"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep073.vtt" type="text/vtt"/>
+    </item>
     <item>
       <title>On Knowingness</title>
       <description>The author argues that policymakers who pretend to hold secret knowledge and use it to belittle others produce bad policy, and that openness, humility and sharing what you know make for better policy, leadership and partnerships. Music: “Hop” by Monplaisir (CC0).</description>

@@ -1,0 +1,723 @@
+WEBVTT
+
+00:00:02.720 --> 00:00:05.436
+Tab Closed. Episode seventy-three.
+
+00:00:05.436 --> 00:00:09.989
+Thursday the thirty-first of
+December, twenty twenty-six.
+
+00:00:09.989 --> 00:00:12.945
+Frontier AI Auditing Needs Standards.
+
+00:00:19.060 --> 00:00:25.015
+We're Making Frontier AI Auditing Unnecessarily
+Complicated By Not Having Standards
+
+00:00:25.015 --> 00:00:26.235
+to Check Against.
+
+00:00:26.885 --> 00:00:31.676
+Imagine that air travel had never really
+been regulated before and crashes were
+
+00:00:31.676 --> 00:00:33.071
+happening all the time,
+
+00:00:33.071 --> 00:00:37.074
+and then suddenly Delta wanted to
+hire an aviation safety auditor.
+
+00:00:37.074 --> 00:00:42.047
+The auditor would be given special access
+to internal documents and the ability to
+
+00:00:42.047 --> 00:00:43.260
+interview employees.
+
+00:00:43.260 --> 00:00:45.451
+After the auditor writes their report,
+
+00:00:45.451 --> 00:00:49.410
+Delta would have the right to redact
+portions of the report before it gets made
+
+00:00:49.410 --> 00:00:50.410
+public.
+
+00:00:51.060 --> 00:00:55.486
+Now suppose that neither the auditor
+nor Delta had a particularly clear idea
+
+00:00:55.486 --> 00:00:59.854
+beforehand of what counted as "safe
+enough" for the purposes of this audit.
+
+00:00:59.854 --> 00:01:03.348
+Nor did they agree on what type
+of access would be required,
+
+00:01:03.348 --> 00:01:06.435
+what kind of interview would
+be conducted, and so on.
+
+00:01:06.435 --> 00:01:10.928
+One possible auditor might plan to compare
+Delta to their peers in a fair way,
+
+00:01:10.928 --> 00:01:15.768
+and others might just publish the most
+damning statistics and anecdotes they can get
+
+00:01:15.768 --> 00:01:17.035
+permission to publish.
+
+00:01:17.685 --> 00:01:21.379
+This is a recipe for a lot of drama
+between the auditor and Delta,
+
+00:01:21.379 --> 00:01:25.744
+and Delta would predictably be very picky
+about who they would trust with this
+
+00:01:25.744 --> 00:01:26.744
+assignment.
+
+00:01:26.744 --> 00:01:31.060
+And you would not necessarily expect other
+companies to be super excited to join in.
+
+00:01:31.710 --> 00:01:35.463
+Things aren't quite that crazy
+in frontier AI auditing today,
+
+00:01:35.463 --> 00:01:37.001
+but they're pretty close.
+
+00:01:37.001 --> 00:01:41.923
+Besides audits not being required under
+US law, there's nothing, or close to it,
+
+00:01:41.923 --> 00:01:44.015
+to really audit companies against,
+
+00:01:44.015 --> 00:01:47.460
+which makes the whole process
+unnecessarily complicated.
+
+00:01:48.110 --> 00:01:52.788
+And the really crazy thing is that it
+would not be that hard to make this whole
+
+00:01:52.788 --> 00:01:57.710
+situation much better by establishing
+standards that companies have to follow and be
+
+00:01:57.710 --> 00:01:58.710
+audited against.
+
+00:01:58.710 --> 00:02:01.454
+In fact, if you've been
+on social media lately,
+
+00:02:01.454 --> 00:02:06.183
+you know that employees and executives at
+these companies are practically begging
+
+00:02:06.183 --> 00:02:09.160
+for this, and have a lot
+of ideas for how to do it.
+
+00:02:09.160 --> 00:02:10.843
+But it hasn't happened yet,
+
+00:02:10.843 --> 00:02:14.772
+it is not the main focus of most
+legislative efforts right now,
+
+00:02:14.772 --> 00:02:19.635
+and it may or may not emerge from ongoing
+efforts at industry self-regulation.
+
+00:02:24.245 --> 00:02:28.895
+When AI companies aren't held to a common
+set of safety and security standards,
+
+00:02:28.895 --> 00:02:33.781
+but they know they have to have some kind
+of policy under laws like S B fifty-three
+
+00:02:33.781 --> 00:02:34.840
+and the RAISE Act,
+
+00:02:34.840 --> 00:02:39.020
+they will relax their own rules preemptively
+in order to make sure they stay
+
+00:02:39.020 --> 00:02:40.020
+competitive.
+
+00:02:40.670 --> 00:02:45.444
+What's the benefit of committing to doing
+something hardcore on safety and security
+
+00:02:45.444 --> 00:02:49.701
+when you run the risk of slowing yourself
+down more than your competitors,
+
+00:02:49.701 --> 00:02:51.484
+violating the commitment later,
+
+00:02:51.484 --> 00:02:54.820
+or constantly changing your
+rules and looking wishy-washy?
+
+00:02:55.470 --> 00:02:58.354
+As a result of fairly lax
+voluntary commitments,
+
+00:02:58.354 --> 00:03:01.538
+even if each company is
+following their own policies,
+
+00:03:01.538 --> 00:03:05.623
+which is basically all they're
+required to do under current AI laws,
+
+00:03:05.623 --> 00:03:09.970
+they will still often be taking what the
+general public would consider unreasonable
+
+00:03:09.970 --> 00:03:10.970
+risks.
+
+00:03:10.970 --> 00:03:15.099
+Since there's no law saying companies
+can't do fully automated recursive
+
+00:03:15.099 --> 00:03:19.802
+self-improvement, or that AI systems have
+to have "monitorable" chains of thought,
+
+00:03:19.802 --> 00:03:24.219
+the companies don't put hard commitments
+on those things into their policies,
+
+00:03:24.219 --> 00:03:27.545
+and they just tweet about the
+value of such rules instead.
+
+00:03:28.195 --> 00:03:29.757
+Because of these dynamics,
+
+00:03:29.757 --> 00:03:33.804
+the current risk thresholds companies
+set are quite lax across a range of
+
+00:03:33.804 --> 00:03:34.804
+dimensions.
+
+00:03:34.804 --> 00:03:35.804
+For example,
+
+00:03:35.804 --> 00:03:40.451
+they don't require companies to protect
+intellectual property from theft by China,
+
+00:03:40.451 --> 00:03:43.395
+or to understand what their
+systems are thinking.
+
+00:03:44.045 --> 00:03:48.643
+This situation creates all sorts of
+problems with the process of third-party
+
+00:03:48.643 --> 00:03:50.580
+auditing of safety and security,
+
+00:03:50.580 --> 00:03:55.420
+which we need to resolve in parallel with
+creating actual auditing requirements.
+
+00:03:56.070 --> 00:04:00.449
+Since "is the company following their
+weak policy" is not that interesting to
+
+00:04:00.449 --> 00:04:04.828
+third-party experts, those experts will
+push for more open-ended assessments.
+
+00:04:04.828 --> 00:04:09.094
+There's then a negotiation process to
+find something at the intersection of
+
+00:04:09.094 --> 00:04:13.700
+"interesting to third-party assessment
+organizations" and "won't make the company
+
+00:04:13.700 --> 00:04:15.520
+look too bad if it's published."
+
+00:04:16.170 --> 00:04:19.828
+In addition to competitive
+pressure leading to laxer rules,
+
+00:04:19.828 --> 00:04:24.045
+in the sense of tolerating more
+risk, it also leads to vaguer rules.
+
+00:04:24.695 --> 00:04:29.302
+This means that a lot of one-off
+intellectual effort is required in order to
+
+00:04:29.302 --> 00:04:31.787
+interpret whether they're being followed,
+
+00:04:31.787 --> 00:04:35.970
+and this intellectual effort can't
+always be reused across companies.
+
+00:04:35.970 --> 00:04:39.115
+This also raises the skill
+level required of auditors,
+
+00:04:39.115 --> 00:04:43.193
+because they are going to have to
+make all sorts of nuanced judgments,
+
+00:04:43.193 --> 00:04:47.095
+instead of just checking if certain
+standard controls are in place.
+
+00:04:51.355 --> 00:04:54.506
+For frontier AI companies,
+we need clear standards,
+
+00:04:54.506 --> 00:04:59.263
+ideally put forward directly by the US
+federal government, or endorsed by it,
+
+00:04:59.263 --> 00:05:04.205
+for example if they're put forward by an
+industry association, for three things.
+
+00:05:04.855 --> 00:05:10.104
+First, what counts as safe enough for AI
+systems that companies develop or deploy,
+
+00:05:10.104 --> 00:05:13.305
+in terms of risk thresholds
+and specific controls.
+
+00:05:13.955 --> 00:05:14.955
+Second,
+
+00:05:14.955 --> 00:05:19.346
+what counts as secure enough for AI
+systems that companies develop or deploy,
+
+00:05:19.346 --> 00:05:22.555
+in terms of risk thresholds
+and specific controls.
+
+00:05:23.205 --> 00:05:28.048
+Third, the general process for third-party
+auditing against companies' policies.
+
+00:05:28.048 --> 00:05:32.769
+For example, what access is granted, what
+gets published, how redaction works,
+
+00:05:32.769 --> 00:05:36.280
+and what needs to be done in
+response to auditor findings.
+
+00:05:36.930 --> 00:05:38.132
+By risk thresholds,
+
+00:05:38.132 --> 00:05:43.318
+I mean that the government should clarify
+what counts as an unacceptable risk in a
+
+00:05:43.318 --> 00:05:44.330
+particular area.
+
+00:05:44.330 --> 00:05:48.872
+Even setting a threshold that is very,
+very high by normal person standards,
+
+00:05:48.872 --> 00:05:53.474
+say a one-in-one-thousand annual chance
+of a catastrophic misalignment event,
+
+00:05:53.474 --> 00:05:57.657
+which is massively more risk than we
+tolerate from other technologies,
+
+00:05:57.657 --> 00:06:00.705
+would be a big improvement
+over what we have today.
+
+00:06:00.705 --> 00:06:01.705
+Today,
+
+00:06:01.705 --> 00:06:05.837
+a big chunk of the people in these companies
+think there's a double-digit percent
+
+00:06:05.837 --> 00:06:08.255
+chance of disaster in the next few years.
+
+00:06:08.905 --> 00:06:12.186
+Mature industries, ones
+that, per AI executives,
+
+00:06:12.186 --> 00:06:16.355
+are much less dangerous than the
+AI industry, have standards.
+
+00:06:17.005 --> 00:06:21.448
+By specific controls, I mean specific
+things companies have to do or not do,
+
+00:06:21.448 --> 00:06:24.371
+like ensuring monitorability
+of chains of thought,
+
+00:06:24.371 --> 00:06:27.762
+meaning the potential to
+understand what they're thinking,
+
+00:06:27.762 --> 00:06:31.679
+and actually monitoring what your
+AI systems are doing in practice.
+
+00:06:31.679 --> 00:06:35.830
+The author points to published examples
+of such controls and proposals.
+
+00:06:35.830 --> 00:06:40.252
+One excerpt shown is from Guidelight
+AI Standards' control standard,
+
+00:06:40.252 --> 00:06:45.455
+version one point two, illustrating what
+a list of specific controls looks like.
+
+00:06:46.105 --> 00:06:50.030
+Setting standards in these
+areas would achieve two things.
+
+00:06:50.680 --> 00:06:54.143
+First, it would lead to better
+safety and security outcomes,
+
+00:06:54.143 --> 00:06:58.761
+since companies generally follow the law
+most of the time even without auditing.
+
+00:06:58.761 --> 00:06:59.761
+As noted above,
+
+00:06:59.761 --> 00:07:04.475
+competitive pressure leads to lowering each
+company's bar because of a concern about
+
+00:07:04.475 --> 00:07:06.669
+slowing oneself down more than others.
+
+00:07:06.669 --> 00:07:10.305
+A common floor puts some limit
+on how far that pressure can go.
+
+00:07:10.955 --> 00:07:15.175
+Second, it would make it easier for
+prospective auditors to plan, negotiate,
+
+00:07:15.175 --> 00:07:18.118
+execute, and communicate the
+results of their audits.
+
+00:07:18.118 --> 00:07:21.783
+And I don't just mean it would help
+people currently on the field,
+
+00:07:21.783 --> 00:07:25.559
+but it would also help bring more
+capacity into the auditing sector,
+
+00:07:25.559 --> 00:07:29.280
+since it would make the task more
+straightforward in some respects.
+
+00:07:29.280 --> 00:07:34.324
+There are a lot of talented people with at
+least some of the relevant skills we need
+
+00:07:34.324 --> 00:07:38.167
+at accounting firms, in university
+computer science departments,
+
+00:07:38.167 --> 00:07:41.830
+at for-profit AI safety and
+security startups, and elsewhere.
+
+00:07:41.830 --> 00:07:46.628
+Many such people would be able to credibly
+verify many of the controls above through
+
+00:07:46.628 --> 00:07:50.112
+interviewing people, reviewing
+documents and code, and so on,
+
+00:07:50.112 --> 00:07:54.282
+even if they are not as capable of
+writing a lengthy original analysis of
+
+00:07:54.282 --> 00:07:58.280
+misalignment risk, though I'd like
+to see more of the latter, as well.
+
+00:08:02.890 --> 00:08:07.572
+Having baseline standards for AI doesn't
+mean that every company has to address
+
+00:08:07.572 --> 00:08:09.290
+issues in the exact same way.
+
+00:08:09.290 --> 00:08:12.313
+We have industry standards
+for all sorts of things,
+
+00:08:12.313 --> 00:08:14.624
+like food safety and electrical safety,
+
+00:08:14.624 --> 00:08:17.765
+and there's still a lot of
+innovation in these areas.
+
+00:08:18.415 --> 00:08:23.527
+Having baseline standards also doesn't mean
+that just following them is sufficient
+
+00:08:23.527 --> 00:08:28.015
+to avoid any legal risk. It just means
+that following them is necessary.
+
+00:08:28.015 --> 00:08:30.674
+Being required to do
+small, specific things,
+
+00:08:30.674 --> 00:08:33.696
+for example monitor your
+own AIs for misalignment,
+
+00:08:33.696 --> 00:08:38.592
+doesn't mean you don't have to do the big
+things like not create a high chance of
+
+00:08:38.592 --> 00:08:39.740
+catastrophic risks.
+
+00:08:40.390 --> 00:08:43.470
+Even with specific AI safety
+and security standards,
+
+00:08:43.470 --> 00:08:48.268
+we will still have liability and various
+other relevant legal frameworks in play,
+
+00:08:48.268 --> 00:08:52.830
+and I still think it'd be good for
+third-party assessors to be able to share,
+
+00:08:52.830 --> 00:08:53.830
+with redactions,
+
+00:08:53.830 --> 00:08:58.398
+their all-things-considered view of the
+risk level from a particular system or
+
+00:08:58.398 --> 00:09:01.715
+company, and whether the
+company's policy is reasonable.
+
+00:09:01.715 --> 00:09:05.665
+It's just that if that's all they're
+doing, something has gone wrong.
+
+00:09:06.315 --> 00:09:07.315
+Also,
+
+00:09:07.315 --> 00:09:11.282
+I recognize many people associate "standards"
+with "checkbox compliance," and I
+
+00:09:11.282 --> 00:09:16.013
+certainly agree we should be vigilant
+against that, as I've discussed elsewhere,
+
+00:09:16.013 --> 00:09:20.690
+but in my opinion the much bigger problem
+right now is not really having anything
+
+00:09:20.690 --> 00:09:21.690
+worth checking.
+
+00:09:22.340 --> 00:09:25.376
+Also, standards can and
+should change over time.
+
+00:09:25.376 --> 00:09:27.589
+No one is saying that, for example,
+
+00:09:27.589 --> 00:09:32.902
+we should require a very specific type of
+chain of thought monitorability evaluation
+
+00:09:32.902 --> 00:09:34.040
+to be run forever.
+
+00:09:34.040 --> 00:09:38.222
+But it is reasonable to say that chain
+of thought monitorability should be
+
+00:09:38.222 --> 00:09:41.556
+preserved, at least until we
+have a good alternative to it,
+
+00:09:41.556 --> 00:09:44.890
+and to have a process for
+updating the standards over time.
+
+00:09:45.540 --> 00:09:50.040
+Lastly, standards don't just have
+to be a list of technical controls.
+
+00:09:50.040 --> 00:09:54.583
+I gave examples of not doing full
+recursive self-improvement and preserving
+
+00:09:54.583 --> 00:09:55.855
+monitorability above,
+
+00:09:55.855 --> 00:10:00.579
+but you can also have standards around
+the development and deployment process,
+
+00:10:00.579 --> 00:10:04.456
+such as having a named person
+responsible for certain decisions,
+
+00:10:04.456 --> 00:10:08.090
+or the CEO having to put their
+signature on certain reports.
+
+00:10:08.090 --> 00:10:10.398
+Standards are a very capacious concept,
+
+00:10:10.398 --> 00:10:15.015
+and the point here is just that having
+none is crazy, but that's where we are.
+
+00:10:19.275 --> 00:10:23.740
+We're making things way harder than
+they have to be, in many respects,
+
+00:10:23.740 --> 00:10:27.950
+by not having basic standards for
+frontier AI safety and security.
+
+00:10:28.600 --> 00:10:29.600
+A few years ago,
+
+00:10:29.600 --> 00:10:34.585
+industry and policymakers finally got
+around to agreeing that having some kind of
+
+00:10:34.585 --> 00:10:38.658
+policy on safety and security was
+table stakes. That was progress.
+
+00:10:38.658 --> 00:10:39.954
+And a few months ago,
+
+00:10:39.954 --> 00:10:45.137
+consensus was established that auditing of
+your claims and commitments is also table
+
+00:10:45.137 --> 00:10:47.050
+stakes. That was also progress.
+
+00:10:47.700 --> 00:10:52.834
+But standards on safety and security are
+not yet treated with the urgency that they
+
+00:10:52.834 --> 00:10:56.175
+deserve, and that needs to
+change as soon as possible.
+
+00:10:56.175 --> 00:11:00.277
+Otherwise the rest of the AI policy
+framework, including auditing,
+
+00:11:00.277 --> 00:11:05.498
+will be nearly meaningless as companies
+write lax and vague rules for themselves and
+
+00:11:05.498 --> 00:11:10.657
+get those audited while racing toward
+recursive self-improvement over the next year
+
+00:11:10.657 --> 00:11:11.900
+with no real brakes.
+
+00:11:12.550 --> 00:11:14.781
+We're not starting from scratch here!
+
+00:11:14.781 --> 00:11:19.784
+On safety and security standards, groups
+have put out standards-esque publications,
+
+00:11:19.784 --> 00:11:24.607
+most companies have already agreed to
+follow the EU's General-Purpose AI Code of
+
+00:11:24.607 --> 00:11:26.958
+Practice, which is a standard of sorts,
+
+00:11:26.958 --> 00:11:31.600
+and nonprofits have already put out
+common-sense standards in critical areas.
+
+00:11:32.250 --> 00:11:36.573
+On auditing standards, progress is
+being made by the AI Evaluator Forum,
+
+00:11:36.573 --> 00:11:39.035
+and just as I was finishing this article,
+
+00:11:39.035 --> 00:11:43.718
+the White House S I Task Force announced
+their intent to develop standards for
+
+00:11:43.718 --> 00:11:46.000
+auditing under the White House Accord.
+
+00:11:46.650 --> 00:11:48.242
+Perfection is not the goal,
+
+00:11:48.242 --> 00:11:52.665
+and we shouldn't wait for total consensus
+and maximally specific standards.
+
+00:11:52.665 --> 00:11:57.500
+We can do much better than nothing, and
+need to accelerate our efforts here today.
+
+00:11:58.150 --> 00:12:01.175
+The acknowledgments and
+footnotes were skipped.
+
+00:12:02.825 --> 00:12:05.425
+Thank you for listening. Goodbye.

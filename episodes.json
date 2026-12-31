@@ -1020,5 +1020,23 @@
     "vtt": "audio/ep072.vtt",
     "link": "https://poststrategy.substack.com/p/on-knowingness",
     "cover": "covers/ep072.jpg"
+  },
+  {
+    "no": 73,
+    "guid": "listen-later-ep073",
+    "date": "2026-12-31",
+    "title": "We're Making Frontier AI Auditing Unnecessarily Complicated By Not Having Standards to Check Against",
+    "summary": "The author argues that frontier AI companies lack common safety and security standards to be audited against, which weakens company policies and complicates third-party auditing. He calls for government-set or government-endorsed standards on risk thresholds, specific controls, and the auditing process itself.",
+    "file": "audio/ep073.mp3",
+    "bytes": 4441401,
+    "duration": "00:12:15",
+    "published": "2026-12-31T19:29:26Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep073.chapters.json",
+    "transcript": "audio/ep073.transcript.html",
+    "vtt": "audio/ep073.vtt",
+    "link": "https://milesbrundage.substack.com/p/were-making-frontier-ai-auditing",
+    "cover": "covers/ep073.jpg"
   }
 ]
