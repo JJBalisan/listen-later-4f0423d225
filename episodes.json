@@ -1236,5 +1236,23 @@
     "vtt": "audio/ep084.vtt",
     "link": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
     "cover": "covers/ep084.jpg"
+  },
+  {
+    "no": 85,
+    "guid": "listen-later-ep085",
+    "date": "2026-12-31",
+    "title": "No matter how you ask, more Americans are negative than positive about AI",
+    "summary": "Max Roser compares five high-quality US surveys and finds that, however the question is worded, more Americans are negative than positive about AI, including on extreme risks and across both parties.",
+    "file": "audio/ep085.mp3",
+    "bytes": 2102937,
+    "duration": "00:05:46",
+    "published": "2026-12-31T21:02:44Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep085.chapters.json",
+    "transcript": "audio/ep085.transcript.html",
+    "vtt": "audio/ep085.vtt",
+    "link": "https://ourworldindata.org/no-matter-how-you-ask-more-americans-are-negative-than-positive-about-ai",
+    "cover": "covers/ep085.jpg"
   }
 ]
