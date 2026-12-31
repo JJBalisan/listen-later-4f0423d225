@@ -1164,5 +1164,23 @@
     "vtt": "audio/ep080.vtt",
     "link": "https://poststrategy.substack.com/p/on-succession",
     "cover": "covers/ep080.jpg"
+  },
+  {
+    "no": 81,
+    "guid": "listen-later-ep081",
+    "date": "2026-12-31",
+    "title": "Vox Populi 68% Vox Dei",
+    "summary": "The author tests whether majority opinion is good evidence of truth by checking old Gallup polls against what is now known, finding majorities right more often than chance, and then argues that global opinion on AI undercuts the idea that Americans' negative sentiment is a strong argument against it.",
+    "file": "audio/ep081.mp3",
+    "bytes": 2212538,
+    "duration": "00:06:04",
+    "published": "2026-12-31T20:49:38Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep081.chapters.json",
+    "transcript": "audio/ep081.transcript.html",
+    "vtt": "audio/ep081.vtt",
+    "link": "https://www.astralcodexten.com/p/vox-populi-68-vox-dei",
+    "cover": "covers/ep081.jpg"
   }
 ]

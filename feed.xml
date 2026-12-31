@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
     <description>Pages, articles and papers JJ saved to hear later, cleaned up for listening and read aloud by a synthetic voice.</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:17:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:49:38 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/listen-later-4f0423d225/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -21,6 +21,22 @@
     <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg</url><title>Tab Closed</title><link>https://jjbalisan.github.io/listen-later-4f0423d225/</link></image>
     <itunes:category text="Education"/>
+    <item>
+      <title>Vox Populi 68% Vox Dei</title>
+      <description>The author tests whether majority opinion is good evidence of truth by checking old Gallup polls against what is now known, finding majorities right more often than chance, and then argues that global opinion on AI undercuts the idea that Americans' negative sentiment is a strong argument against it. Music: “Hop” by Monplaisir (CC0).</description>
+      <itunes:summary>The author tests whether majority opinion is good evidence of truth by checking old Gallup polls against what is now known, finding majorities right more often than chance, and then argues that global opinion on AI undercuts the idea that Americans' negative sentiment is a strong argument against it. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 20:49:38 +0000</pubDate>
+      <guid isPermaLink="false">listen-later-ep081</guid>
+      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep081.mp3" length="2212538" type="audio/mpeg"/>
+      <itunes:duration>00:06:04</itunes:duration>
+      <itunes:episode>81</itunes:episode>
+      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep081.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://www.astralcodexten.com/p/vox-populi-68-vox-dei</link>
+      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep081.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep081.transcript.html" type="text/html"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep081.vtt" type="text/vtt"/>
+    </item>
     <item>
       <title>On Succession</title>
       <description>A former White House Africa director argues that U.S. policy toward long-ruling African leaders is hampered by analytic bias and policy paralysis around succession, and that the United States should stop predicting transitions and instead prepare detailed playbooks for them. Music: “Hop” by Monplaisir (CC0).</description>

@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Introduction"
+    },
+    {
+      "startTime": 22.959,
+      "title": "The original question"
+    },
+    {
+      "startTime": 63.144,
+      "title": "Building a sample"
+    },
+    {
+      "startTime": 134.954,
+      "title": "The results"
+    },
+    {
+      "startTime": 221.515,
+      "title": "Educated versus uneducated"
+    },
+    {
+      "startTime": 278.15,
+      "title": "What this means for AI"
+    }
+  ]
+}
