@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
     <description>Pages, articles and papers JJ saved to hear later, cleaned up for listening and read aloud by a synthetic voice.</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 31 Dec 2026 19:47:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:50:56 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/listen-later-4f0423d225/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -21,6 +21,22 @@
     <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg</url><title>Tab Closed</title><link>https://jjbalisan.github.io/listen-later-4f0423d225/</link></image>
     <itunes:category text="Education"/>
+    <item>
+      <title>ChinAI #385: The Rigorous Case Against Chip Export Controls</title>
+      <description>The author argues that supporters of chip export controls rely on inconsistent, shifting justifications, and that a rigorous analysis, based on AI spreading across the economy over decades and on the influence-capability dilemma, shows the controls harm U.S. national interests. Music: “Hop” by Monplaisir (CC0).</description>
+      <itunes:summary>The author argues that supporters of chip export controls rely on inconsistent, shifting justifications, and that a rigorous analysis, based on AI spreading across the economy over decades and on the influence-capability dilemma, shows the controls harm U.S. national interests. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 19:50:56 +0000</pubDate>
+      <guid isPermaLink="false">listen-later-ep078</guid>
+      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep078.mp3" length="4632590" type="audio/mpeg"/>
+      <itunes:duration>00:12:47</itunes:duration>
+      <itunes:episode>78</itunes:episode>
+      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep078.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://chinai.substack.com/p/chinai-385-the-rigorous-case-against</link>
+      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep078.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep078.transcript.html" type="text/html"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep078.vtt" type="text/vtt"/>
+    </item>
     <item>
       <title>Unmonitorable AI, California's Frontier AI Rules, and LawAI Fellowships | LawAI December 2026 Newsletter</title>
       <description>The Institute for Law and AI's December 2026 newsletter highlights work on oversight of frontier AI, including an article on unmonitorable AI and a discussion of California's frontier AI rules. It also announces open summer fellowship applications, new staff, and external events and jobs. Music: “Hop” by Monplaisir (CC0).</description>

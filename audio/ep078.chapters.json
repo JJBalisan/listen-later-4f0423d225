@@ -1,0 +1,33 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Introduction"
+    },
+    {
+      "startTime": 33.31,
+      "title": "The Rigorous Case"
+    },
+    {
+      "startTime": 125.345,
+      "title": "Three Inconsistent Justifications"
+    },
+    {
+      "startTime": 257.854,
+      "title": "A Diffusion Marathon"
+    },
+    {
+      "startTime": 386.44,
+      "title": "The Downsides"
+    },
+    {
+      "startTime": 475.125,
+      "title": "The Influence-Capability Dilemma"
+    },
+    {
+      "startTime": 666.31,
+      "title": "Closing Thoughts"
+    }
+  ]
+}

@@ -1,0 +1,767 @@
+WEBVTT
+
+00:00:02.720 --> 00:00:05.353
+Tab Closed. Episode seventy-eight.
+
+00:00:05.353 --> 00:00:09.767
+Thursday the thirty-first of
+December, twenty twenty-six.
+
+00:00:09.767 --> 00:00:13.020
+The Rigorous Case Against Export Controls.
+
+00:00:19.060 --> 00:00:21.203
+ChinAI number three eighty-five,
+
+00:00:21.203 --> 00:00:26.360
+"The Rigorous Case Against Chip Export
+Controls," from the ChinAI newsletter.
+
+00:00:27.010 --> 00:00:31.342
+Greetings from a world where the
+Dungeon Crawler Carl series is real,
+
+00:00:31.342 --> 00:00:32.660
+and it's spectacular.
+
+00:00:37.270 --> 00:00:40.602
+Policy debate defined and
+consumed my high school days.
+
+00:00:40.602 --> 00:00:42.601
+The summer before my senior year,
+
+00:00:42.601 --> 00:00:47.508
+I spent seven weeks at "debate camp" at
+the University of Michigan, where we ate,
+
+00:00:47.508 --> 00:00:49.144
+slept, and breathed debate.
+
+00:00:49.144 --> 00:00:53.930
+If you've ever constructed multiple
+"permutations" as a response to a "kritik",
+
+00:00:53.930 --> 00:00:55.020
+we can be friends.
+
+00:00:55.020 --> 00:00:58.807
+This was not necessarily the most
+healthy approach to high school,
+
+00:00:58.807 --> 00:01:01.332
+and I'm still unlearning
+some of the habits,
+
+00:01:01.332 --> 00:01:05.119
+not limited to reliance on rhetorical
+flourish over truth-seeking,
+
+00:01:05.119 --> 00:01:09.595
+as well as the need to win every argument
+as opposed to finding common ground.
+
+00:01:10.245 --> 00:01:15.384
+But policy debate was also the single most
+constructive experience in shaping how I
+
+00:01:15.384 --> 00:01:16.746
+think about the world.
+
+00:01:16.746 --> 00:01:20.770
+In particular, it taught me the
+importance of rigorous arguments.
+
+00:01:20.770 --> 00:01:23.033
+To advance a rigorous argument, say,
+
+00:01:23.033 --> 00:01:27.999
+a proposal to implement export controls
+on advanced chips, it must be thorough,
+
+00:01:27.999 --> 00:01:29.571
+detailed, and consistent,
+
+00:01:29.571 --> 00:01:33.720
+which allows it to stand up against
+harsh and demanding rebuttals.
+
+00:01:34.370 --> 00:01:39.505
+Lost in all the intrigue about chip
+smuggling and the rightful condemnation over
+
+00:01:39.505 --> 00:01:43.997
+Nvidia chief executive Jensen Huang's
+failings is a very simple query:
+
+00:01:43.997 --> 00:01:47.720
+do proponents of export controls
+make a rigorous argument?
+
+00:01:47.720 --> 00:01:51.315
+As I've pointed out in the past,
+in ChinAI number two eighty,
+
+00:01:51.315 --> 00:01:55.972
+so many smart people have devoted so much
+time to figuring out how to implement
+
+00:01:55.972 --> 00:01:57.563
+these controls effectively,
+
+00:01:57.563 --> 00:02:02.043
+all while the basic question of whether
+these controls are good for the U.S.
+
+00:02:02.043 --> 00:02:04.695
+national interest has
+been largely neglected.
+
+00:02:09.305 --> 00:02:10.305
+To start,
+
+00:02:10.305 --> 00:02:14.716
+proponents advance three inconsistent
+arguments for why export controls are good.
+
+00:02:14.716 --> 00:02:18.323
+If you dig up on-the-record
+justifications for the controls,
+
+00:02:18.323 --> 00:02:22.471
+dating all the way back to the initial
+Federal Register announcement,
+
+00:02:22.471 --> 00:02:27.521
+the purpose is to limit these advanced
+technologies from aiding China's human rights
+
+00:02:27.521 --> 00:02:29.805
+repression and military modernization.
+
+00:02:29.805 --> 00:02:34.498
+Yet nobody even pretends the export
+controls are about human rights anymore,
+
+00:02:34.498 --> 00:02:39.376
+and I've disassembled the military
+modernization justification in another post.
+
+00:02:39.376 --> 00:02:43.822
+The hint is that the most advanced
+military systems run on legacy chips,
+
+00:02:43.822 --> 00:02:45.180
+not cutting-edge ones.
+
+00:02:45.830 --> 00:02:50.379
+Thus, the remaining two justifications
+for controls are: one, the U.S.
+
+00:02:50.379 --> 00:02:55.642
+must maintain "as large of a lead as
+possible" over China in certain foundational
+
+00:02:55.642 --> 00:02:57.396
+technologies; two, the U.S.
+
+00:02:57.396 --> 00:03:01.880
+must win the race to develop artificial
+general intelligence, or AGI.
+
+00:03:01.880 --> 00:03:03.604
+To the best of my knowledge,
+
+00:03:03.604 --> 00:03:08.455
+these two justifications have never been
+explicitly spelled out in any official
+
+00:03:08.455 --> 00:03:09.455
+policy document.
+
+00:03:09.455 --> 00:03:14.251
+Based on many conversations and roundtables
+with people involved in crafting the
+
+00:03:14.251 --> 00:03:18.328
+original chip restrictions, I can
+also quite confidently state that,
+
+00:03:18.328 --> 00:03:20.306
+among the proponents of controls,
+
+00:03:20.306 --> 00:03:25.102
+there are significant inconsistencies in
+which of the three justifications drove
+
+00:03:25.102 --> 00:03:27.380
+their personal support for the policy.
+
+00:03:28.030 --> 00:03:30.130
+Why does this matter?
+
+00:03:30.130 --> 00:03:35.183
+It's hard to have a proper debate when policy
+justifications are moving targets, or,
+
+00:03:35.183 --> 00:03:37.348
+in the case of the AGI race framing,
+
+00:03:37.348 --> 00:03:42.041
+a hidden target never discussed in public
+and only debated among those "in the
+
+00:03:42.041 --> 00:03:46.672
+know." If I can nail you down on the
+"foundational technology" justification,
+
+00:03:46.672 --> 00:03:51.605
+then I can ask follow-up questions like:
+What counts as a foundational technology?
+
+00:03:51.605 --> 00:03:56.864
+If general-purpose technologies or strategic
+commodities all count as foundational
+
+00:03:56.864 --> 00:03:59.237
+technologies, does that mean the U.S.
+
+00:03:59.237 --> 00:04:03.406
+should extend controls to any
+critical mineral or nanotechnology?
+
+00:04:03.406 --> 00:04:06.035
+Or, regarding the AGI race justification,
+
+00:04:06.035 --> 00:04:09.755
+what does it look like when
+one country wins the AGI race?
+
+00:04:09.755 --> 00:04:12.238
+Does Anthropic open up a box one day,
+
+00:04:12.238 --> 00:04:17.205
+revealing a superintelligent genie with
+the capacity to destroy the world?
+
+00:04:21.815 --> 00:04:25.539
+Let me, instead, make a rigorous
+case against export controls,
+
+00:04:25.539 --> 00:04:29.563
+where I do three basic things that
+are missing from the other side.
+
+00:04:29.563 --> 00:04:30.563
+First,
+
+00:04:30.563 --> 00:04:34.908
+I will clearly specify my baseline assumption
+for how AI will most likely shape the
+
+00:04:34.908 --> 00:04:36.890
+balance of power between the U.S.
+
+00:04:36.890 --> 00:04:41.733
+and China: a decades-long diffusion
+marathon determined by productivity gains,
+
+00:04:41.733 --> 00:04:46.700
+in which the race to AI leadership centers
+on which country can more effectively
+
+00:04:46.700 --> 00:04:51.915
+adopt this general-purpose technology across
+an extensive range of economic sectors.
+
+00:04:51.915 --> 00:04:55.619
+As my book, Technology and the
+Rise of Great Powers, finds,
+
+00:04:55.619 --> 00:05:00.830
+the historical record shows us this is how
+past general-purpose technologies shaped
+
+00:05:00.830 --> 00:05:02.965
+the rise and fall of great powers.
+
+00:05:03.615 --> 00:05:06.794
+Second, based on a diffusion
+marathon framework,
+
+00:05:06.794 --> 00:05:12.157
+I will evaluate whether export controls
+serve or subvert U.S. national interests.
+
+00:05:12.157 --> 00:05:14.740
+Possibly, export controls help the U.S.
+
+00:05:14.740 --> 00:05:18.449
+maintain a gap in frontier AI
+models, which then, quote,
+
+00:05:18.449 --> 00:05:24.012
+"increases frontier AI's returns to the US
+economy by giving American companies time
+
+00:05:24.012 --> 00:05:29.377
+to diffuse frontier AI capabilities before
+their Chinese competitors." End quote.
+
+00:05:29.377 --> 00:05:32.490
+Again, look at the holes
+in this logical chain.
+
+00:05:33.140 --> 00:05:35.035
+First, assume that, at present,
+
+00:05:35.035 --> 00:05:40.108
+export controls do give American companies
+a head start of a few months in terms of
+
+00:05:40.108 --> 00:05:41.697
+releasing the best models.
+
+00:05:41.697 --> 00:05:46.465
+It takes much more time than that for
+small and medium-sized businesses across
+
+00:05:46.465 --> 00:05:49.215
+various sectors to
+integrate AI capabilities.
+
+00:05:49.215 --> 00:05:51.710
+Moreover, to achieve productivity gains,
+
+00:05:51.710 --> 00:05:55.015
+most firms do not need to
+adopt the very best models.
+
+00:05:55.015 --> 00:05:56.015
+In other words,
+
+00:05:56.015 --> 00:06:01.065
+the gap between a frontier Chinese model
+and a five percent stronger Western model
+
+00:06:01.065 --> 00:06:06.240
+probably doesn't make much difference in
+terms of diffusion outcomes for most firms
+
+00:06:06.240 --> 00:06:07.240
+in most sectors.
+
+00:06:07.240 --> 00:06:08.240
+Finally,
+
+00:06:08.240 --> 00:06:12.533
+this delay will continue to fade in
+significance as Chinese chip firms replace
+
+00:06:12.533 --> 00:06:16.534
+Nvidia, especially with respect
+to chips optimized for inference,
+
+00:06:16.534 --> 00:06:19.365
+as covered in ChinAI
+number three eighty-four.
+
+00:06:20.015 --> 00:06:21.015
+In other words,
+
+00:06:21.015 --> 00:06:25.790
+a fifty-meter head start matters in a
+sprint but not so much in a marathon.
+
+00:06:30.050 --> 00:06:31.380
+As for the downsides,
+
+00:06:31.380 --> 00:06:35.496
+it's worth repeating some standard
+points from my past critiques.
+
+00:06:35.496 --> 00:06:40.435
+In a diffusion marathon, as opposed to
+a sprint to the superintelligent genie,
+
+00:06:40.435 --> 00:06:45.310
+these controls will undoubtedly accelerate
+China's independent development of
+
+00:06:45.310 --> 00:06:46.450
+advanced AI chips.
+
+00:06:46.450 --> 00:06:49.839
+We're already seeing this
+materialize in inference chips,
+
+00:06:49.839 --> 00:06:53.822
+and if the timeline is five to ten
+years rather than twelve months,
+
+00:06:53.822 --> 00:06:58.637
+there's a greater chance that substitution
+will also occur in chips optimized for
+
+00:06:58.637 --> 00:07:00.123
+training frontier models.
+
+00:07:00.123 --> 00:07:04.344
+In addition, controls prompt the
+reorientation of global supply chains,
+
+00:07:04.344 --> 00:07:06.900
+insulated against future
+U.S. restrictions.
+
+00:07:06.900 --> 00:07:11.141
+That is, not only do these controls
+directly reduce revenues for U.S.
+
+00:07:11.141 --> 00:07:12.141
+companies,
+
+00:07:12.141 --> 00:07:16.427
+they also incentivize third-party firms
+to form fewer partnerships with U.S.
+
+00:07:16.427 --> 00:07:17.427
+companies.
+
+00:07:17.427 --> 00:07:22.081
+Here is an analysis from the Center for
+Strategic and International Studies on the
+
+00:07:22.081 --> 00:07:23.925
+collateral damage of controls:
+
+00:07:24.575 --> 00:07:29.399
+Further, the export controls may deter the
+formation of relationships between U.S.
+
+00:07:29.399 --> 00:07:33.340
+firms and firms in countries other
+than China for the same reasons.
+
+00:07:33.340 --> 00:07:34.751
+Rather than rely on U.S.
+
+00:07:34.751 --> 00:07:36.222
+firms over the long term,
+
+00:07:36.222 --> 00:07:40.810
+these third-party firms may prefer to
+identify sources of supply that are less
+
+00:07:40.810 --> 00:07:43.575
+likely to burden them
+with future restrictions.
+
+00:07:43.575 --> 00:07:47.105
+The New York Fed's report
+indicated this may be the case,
+
+00:07:47.105 --> 00:07:48.963
+as it found that affected U.S.
+
+00:07:48.963 --> 00:07:53.475
+firms were not establishing new relationships
+with firms located in allied nations
+
+00:07:53.475 --> 00:07:54.475
+either.
+
+00:07:59.085 --> 00:08:02.581
+But I want to stress another
+disadvantage of the controls,
+
+00:08:02.581 --> 00:08:06.438
+and this leads us to my third
+criterion for a rigorous argument:
+
+00:08:06.438 --> 00:08:11.500
+the need to integrate export control debates
+with the U.S.'s overall China strategy.
+
+00:08:11.500 --> 00:08:12.646
+At the core of U.S.
+
+00:08:12.646 --> 00:08:16.985
+strategy is what Dong Jung Kim calls
+the "influence-capability dilemma":
+
+00:08:17.635 --> 00:08:23.011
+Extensive economic engagements to expand
+influence over the rising state are likely
+
+00:08:23.011 --> 00:08:27.610
+to induce a decrease of the US's
+relative power vis-à-vis that country.
+
+00:08:27.610 --> 00:08:28.610
+Conversely,
+
+00:08:28.610 --> 00:08:33.351
+economic containment of the potential
+competitor would undermine opportunities and
+
+00:08:33.351 --> 00:08:36.684
+channels to establish influence
+over the rising state,
+
+00:08:36.684 --> 00:08:41.610
+and leave military force as the only
+effective tool of statecraft in dealing with
+
+00:08:41.610 --> 00:08:42.610
+the competitor.
+
+00:08:43.260 --> 00:08:47.228
+In this model of how a leading state
+deals with a rising challenger,
+
+00:08:47.228 --> 00:08:51.955
+Kim highlights that a leading state's
+single-minded pursuit of a lead in material
+
+00:08:51.955 --> 00:08:55.515
+capabilities through cutting off
+bilateral economic ties, or,
+
+00:08:55.515 --> 00:08:56.974
+as Sullivan might put it,
+
+00:08:56.974 --> 00:09:00.592
+"as large of a lead as possible"
+in foundational technologies,
+
+00:09:00.592 --> 00:09:04.910
+will necessarily trade off with its
+ability to influence the rising power.
+
+00:09:04.910 --> 00:09:05.910
+Kim writes,
+
+00:09:05.910 --> 00:09:10.178
+"In order for the reigning state to affect
+a potential challenger's calculation,
+
+00:09:10.178 --> 00:09:13.652
+there must be some ongoing
+exchanges between the two states.
+
+00:09:13.652 --> 00:09:18.225
+Fully following the prescription of the
+balance of power centred grand strategy
+
+00:09:18.225 --> 00:09:19.614
+removes those exchanges,
+
+00:09:19.614 --> 00:09:23.535
+and thus reduces the pathways through
+which the leading state can exercise
+
+00:09:23.535 --> 00:09:24.535
+influence."
+
+00:09:25.185 --> 00:09:26.185
+Again,
+
+00:09:26.185 --> 00:09:30.687
+we have to outline and clearly debate
+fundamental assumptions to increase the rigor
+
+00:09:30.687 --> 00:09:31.738
+of argumentation.
+
+00:09:31.738 --> 00:09:36.622
+Which way you should lean on the
+influence-capability dilemma depends on future
+
+00:09:36.622 --> 00:09:38.910
+trends in economic power. Here's Kim:
+
+00:09:39.560 --> 00:09:44.870
+If China is likely to continue its dramatic
+economic growth and eventually possess
+
+00:09:44.870 --> 00:09:47.136
+more material capacity than the US,
+
+00:09:47.136 --> 00:09:51.410
+Washington will need to eschew deep
+economic exchanges with China.
+
+00:09:51.410 --> 00:09:52.410
+In contrast,
+
+00:09:52.410 --> 00:09:57.181
+if China's economic growth is likely
+to slow down and the US maintains its
+
+00:09:57.181 --> 00:09:58.590
+pre-eminent position,
+
+00:09:58.590 --> 00:10:03.959
+Washington should try to maintain cordial
+economic ties with Beijing in order to
+
+00:10:03.959 --> 00:10:05.435
+sustain its influence.
+
+00:10:05.435 --> 00:10:06.518
+In this scenario,
+
+00:10:06.518 --> 00:10:11.103
+the US would not need to be concerned
+about China's relative ascendance,
+
+00:10:11.103 --> 00:10:16.135
+and thus could concentrate on shaping
+Chinese behaviour through economic means.
+
+00:10:16.785 --> 00:10:21.353
+Personally, I think the evidence favors
+the second scenario, where the U.S.
+
+00:10:21.353 --> 00:10:25.007
+is well-positioned to maintain
+its economic power advantage,
+
+00:10:25.007 --> 00:10:28.966
+which means export controls
+contravene the optimal balance of the
+
+00:10:28.966 --> 00:10:31.585
+influence-capability
+dilemma. That the U.S.
+
+00:10:31.585 --> 00:10:35.520
+should be debating export controls
+from a position of strength,
+
+00:10:35.520 --> 00:10:37.894
+as opposed to a position of incessant,
+
+00:10:37.894 --> 00:10:41.204
+overhyped panic about China's
+AI diffusion advantage,
+
+00:10:41.204 --> 00:10:44.077
+is supported by my research
+that shows, quote,
+
+00:10:44.077 --> 00:10:48.949
+"the United States' advantage in diffusing
+AI through the economy is likely to
+
+00:10:48.949 --> 00:10:51.885
+persist for the foreseeable
+future." End quote.
+
+00:10:51.885 --> 00:10:56.036
+Then, if the relative capabilities
+gap no longer solely dictates U.S.
+
+00:10:56.036 --> 00:10:58.201
+strategy, we can consider other U.S.
+
+00:10:58.201 --> 00:10:59.344
+national interests,
+
+00:10:59.344 --> 00:11:04.036
+minor matters like maintaining peace
+through continued interdependence between
+
+00:11:04.036 --> 00:11:05.660
+nuclear-armed great powers.
+
+00:11:10.270 --> 00:11:14.154
+I must admit that this post was
+initially triggered by, sigh,
+
+00:11:14.154 --> 00:11:18.038
+browsing Twitter and interpreting,
+mistakenly, now I realize,
+
+00:11:18.038 --> 00:11:23.068
+posts by Bill Bishop and Rush Doshi as
+framing opposition to export controls as
+
+00:11:23.068 --> 00:11:25.870
+bought by Nvidia or
+Koch-funded restrainers.
+
+00:11:25.870 --> 00:11:30.289
+For the record, I haven't accepted any
+funds from either of these sources,
+
+00:11:30.289 --> 00:11:35.186
+and I think there's a much more diverse
+range of views among not just opponents of
+
+00:11:35.186 --> 00:11:39.545
+export controls but also, as this post
+has fleshed out, their proponents.
+
+00:11:39.545 --> 00:11:40.545
+Plus,
+
+00:11:40.545 --> 00:11:44.333
+while it's important to critically examine
+the financial interests that shape
+
+00:11:44.333 --> 00:11:47.837
+perspectives, let's also debate
+the merits of the arguments.
+
+00:11:47.837 --> 00:11:48.837
+Unfortunately,
+
+00:11:48.837 --> 00:11:53.501
+it's difficult to do the latter if
+justifications for the controls are not based on
+
+00:11:53.501 --> 00:11:56.245
+thorough, detailed, and
+consistent assumptions.
+
+00:11:56.895 --> 00:11:57.895
+At the moment,
+
+00:11:57.895 --> 00:12:02.586
+I recognize that my outpost on "Export
+Controls Bad" island is a lonely one.
+
+00:12:02.586 --> 00:12:04.799
+But come back in five or ten years.
+
+00:12:04.799 --> 00:12:09.920
+After all, the beauty of truly rigorous
+arguments is they stand the test of time.
+
+00:12:10.570 --> 00:12:14.127
+If you're interested in exploring
+the policy debate world,
+
+00:12:14.127 --> 00:12:19.094
+Wired published a piece that described our
+activity as "a nonsensical exercise in
+
+00:12:19.094 --> 00:12:24.245
+high-speed talking." My debate partner Liam
+Hancock was featured on the cover image!
+
+00:12:24.895 --> 00:12:25.895
+And, of course,
+
+00:12:25.895 --> 00:12:30.374
+there's a camp that supports being tough
+on China for the sake of being tough on
+
+00:12:30.374 --> 00:12:32.970
+China, for which actual
+reasons don't matter.
+
+00:12:34.620 --> 00:12:37.220
+Thank you for listening. Goodbye.

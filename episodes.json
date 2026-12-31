@@ -1110,5 +1110,23 @@
     "vtt": "audio/ep077.vtt",
     "link": "https://mailchi.mp/law-ai/open-roles-at-lawai-research-strategy-and-operations-14196580?e=e7770c5ab2",
     "cover": "covers/ep077.jpg"
+  },
+  {
+    "no": 78,
+    "guid": "listen-later-ep078",
+    "date": "2026-12-31",
+    "title": "ChinAI #385: The Rigorous Case Against Chip Export Controls",
+    "summary": "The author argues that supporters of chip export controls rely on inconsistent, shifting justifications, and that a rigorous analysis, based on AI spreading across the economy over decades and on the influence-capability dilemma, shows the controls harm U.S. national interests.",
+    "file": "audio/ep078.mp3",
+    "bytes": 4632590,
+    "duration": "00:12:47",
+    "published": "2026-12-31T19:50:56Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep078.chapters.json",
+    "transcript": "audio/ep078.transcript.html",
+    "vtt": "audio/ep078.vtt",
+    "link": "https://chinai.substack.com/p/chinai-385-the-rigorous-case-against",
+    "cover": "covers/ep078.jpg"
   }
 ]
