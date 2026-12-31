@@ -1,0 +1,25 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Introduction"
+    },
+    {
+      "startTime": 86.41,
+      "title": "The current system"
+    },
+    {
+      "startTime": 171.995,
+      "title": "The proposals"
+    },
+    {
+      "startTime": 288.105,
+      "title": "How the debate unfolded"
+    },
+    {
+      "startTime": 337.665,
+      "title": "Reaction"
+    }
+  ]
+}

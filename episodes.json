@@ -1254,5 +1254,23 @@
     "vtt": "audio/ep085.vtt",
     "link": "https://ourworldindata.org/no-matter-how-you-ask-more-americans-are-negative-than-positive-about-ai",
     "cover": "covers/ep085.jpg"
+  },
+  {
+    "no": 86,
+    "guid": "listen-later-ep086",
+    "date": "2026-12-31",
+    "title": "New BBC \u00a3150 licence fee plan for every household set out by culture secretary",
+    "summary": "Culture Secretary Lisa Nandy has set out a plan to replace the one hundred and eighty pound TV licence with a one hundred and fifty pound national media licence paid by every household from 2028, a plan the opposition parties have condemned.",
+    "file": "audio/ep086.mp3",
+    "bytes": 2573046,
+    "duration": "00:07:04",
+    "published": "2026-12-31T21:05:58Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep086.chapters.json",
+    "transcript": "audio/ep086.transcript.html",
+    "vtt": "audio/ep086.vtt",
+    "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko",
+    "cover": "covers/ep086.jpg"
   }
 ]
