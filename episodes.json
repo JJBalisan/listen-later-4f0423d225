@@ -1290,5 +1290,23 @@
     "vtt": "audio/ep087.vtt",
     "link": "https://florencescordoulis.substack.com/p/bi-pop-goss-messy-love-triangles",
     "cover": "covers/ep087.jpg"
+  },
+  {
+    "no": 88,
+    "guid": "listen-later-ep088",
+    "date": "2026-12-31",
+    "title": "Do scale-dependent algorithms cut against a software intelligence explosion?",
+    "summary": "The author argues that scale-dependent algorithms do cut against a software-only intelligence explosion, but given how AI companies likely measure algorithmic progress, the downward adjustment is small. A bigger uncertainty is inaccessible algorithms, which would not have been useful at smaller compute scales.",
+    "file": "audio/ep088.mp3",
+    "bytes": 5708407,
+    "duration": "00:15:46",
+    "published": "2026-12-31T21:19:16Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep088.chapters.json",
+    "transcript": "audio/ep088.transcript.html",
+    "vtt": "audio/ep088.vtt",
+    "link": "https://newsletter.forethought.org/p/do-scale-dependent-algorithms-cut-against-a-software-intelligence-explosion",
+    "cover": "covers/ep088.jpg"
   }
 ]

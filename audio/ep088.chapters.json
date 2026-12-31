@@ -1,0 +1,33 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Introduction"
+    },
+    {
+      "startTime": 97.81,
+      "title": "The case against an explosion"
+    },
+    {
+      "startTime": 261.019,
+      "title": "How much does it matter"
+    },
+    {
+      "startTime": 469.255,
+      "title": "It depends on the methodology"
+    },
+    {
+      "startTime": 599.615,
+      "title": "Inaccessible algorithms"
+    },
+    {
+      "startTime": 850.7,
+      "title": "Conclusion"
+    },
+    {
+      "startTime": 920.51,
+      "title": "Appendix skipped"
+    }
+  ]
+}

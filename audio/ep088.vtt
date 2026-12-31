@@ -1,0 +1,960 @@
+WEBVTT
+
+00:00:02.720 --> 00:00:05.297
+Tab Closed. Episode eighty-eight.
+
+00:00:05.297 --> 00:00:09.749
+Thursday the thirty-first of
+December, twenty twenty-six.
+
+00:00:09.749 --> 00:00:14.045
+Scale-Dependent Algorithms
+and Intelligence Explosions.
+
+00:00:19.060 --> 00:00:24.223
+Do scale-dependent algorithms cut against
+a software intelligence explosion?
+
+00:00:24.223 --> 00:00:25.785
+Written by Forethought.
+
+00:00:26.435 --> 00:00:30.674
+Many people have discussed the fact
+that many algorithmic innovations are
+
+00:00:30.674 --> 00:00:31.674
+scale-dependent.
+
+00:00:31.674 --> 00:00:36.074
+This means that they have small or
+negative benefits at small compute scales,
+
+00:00:36.074 --> 00:00:39.210
+and their benefit grows as
+training compute increases.
+
+00:00:39.860 --> 00:00:42.204
+Here's an example with made-up numbers:
+
+00:00:42.204 --> 00:00:47.132
+Mixture of Experts might only be a one
+point one times efficiency improvement over
+
+00:00:47.132 --> 00:00:50.498
+dense models at training runs
+of ten to the twenty FLOP,
+
+00:00:50.498 --> 00:00:54.585
+but a four times improvement at runs
+of ten to the twenty-five FLOP.
+
+00:00:55.235 --> 00:01:00.228
+In this post I assess whether scale-dependent
+algorithms cut against there being a
+
+00:01:00.228 --> 00:01:04.185
+software-only intelligence explosion,
+which I will call an SIE.
+
+00:01:04.835 --> 00:01:09.347
+My bottom line is this. First, yes,
+scale-dependent algorithms cut against an SIE.
+
+00:01:09.347 --> 00:01:10.347
+Second,
+
+00:01:10.347 --> 00:01:15.071
+the amount they do so depends on exactly
+how you measure algorithmic progress.
+
+00:01:15.071 --> 00:01:19.674
+Third, given how I guess AI companies
+actually measure algorithmic progress,
+
+00:01:19.674 --> 00:01:24.035
+the effect is small. This is likely
+not a significant drag on the SIE.
+
+00:01:24.035 --> 00:01:28.202
+Fourth, AI companies should publish
+data that I describe in this post,
+
+00:01:28.202 --> 00:01:31.060
+so we can assess whether
+there will be an SIE.
+
+00:01:31.710 --> 00:01:32.710
+Warning:
+
+00:01:32.710 --> 00:01:37.160
+all the specific numbers I use in the
+post are made up for illustrative effect.
+
+00:01:41.770 --> 00:01:43.270
+Some have suggested that,
+
+00:01:43.270 --> 00:01:47.110
+when we learn that much algorithmic
+progress is scale-dependent,
+
+00:01:47.110 --> 00:01:51.370
+we should update against there being
+a software intelligence explosion.
+
+00:01:52.020 --> 00:01:56.670
+Here's the argument. If you're
+impatient, skip to the second diagram.
+
+00:01:57.320 --> 00:02:00.135
+In many models of the
+intelligence explosion,
+
+00:02:00.135 --> 00:02:04.577
+whether there is an SIE depends on
+whether a particular parameter, r,
+
+00:02:04.577 --> 00:02:05.890
+is sufficiently high.
+
+00:02:05.890 --> 00:02:10.270
+The parameter r captures how steep the
+diminishing returns are to improving
+
+00:02:10.270 --> 00:02:11.270
+algorithms.
+
+00:02:11.920 --> 00:02:14.923
+And a common way to
+estimate r is as follows.
+
+00:02:14.923 --> 00:02:18.325
+r equals the growth rate
+of algorithmic efficiency,
+
+00:02:18.325 --> 00:02:21.795
+divided by the growth rate
+in inputs to AIR and D.
+
+00:02:22.445 --> 00:02:25.872
+If this estimate shows that
+r is sufficiently high,
+
+00:02:25.872 --> 00:02:28.895
+the model predicts an
+intelligence explosion.
+
+00:02:29.545 --> 00:02:33.531
+How could scale-dependent algorithms
+undercut this conclusion?
+
+00:02:33.531 --> 00:02:36.295
+By inflating our estimate
+of the numerator:
+
+00:02:36.295 --> 00:02:38.995
+the growth rate of algorithmic efficiency.
+
+00:02:39.645 --> 00:02:42.493
+Let's continue with our
+earlier made-up numbers.
+
+00:02:42.493 --> 00:02:45.816
+Suppose we discover Mixture
+of Experts in twenty twenty,
+
+00:02:45.816 --> 00:02:48.841
+when training runs were ten
+to the twenty-two FLOP.
+
+00:02:48.841 --> 00:02:52.520
+Then we scale up training runs
+to ten to the twenty-five FLOP.
+
+00:02:52.520 --> 00:02:56.782
+We then calculate that the efficiency
+gain from Mixture of Experts is large,
+
+00:02:56.782 --> 00:02:57.782
+four times,
+
+00:02:57.782 --> 00:03:02.257
+and plug this into our overall estimate
+for the growth rate of algorithmic
+
+00:03:02.257 --> 00:03:07.095
+efficiency. We find that r is above the
+threshold for an intelligence explosion!
+
+00:03:07.745 --> 00:03:11.545
+But, the objection goes, we've
+made a critical mistake.
+
+00:03:12.195 --> 00:03:13.195
+In our estimate,
+
+00:03:13.195 --> 00:03:17.828
+we scaled up training compute by a thousand
+times after we discovered Mixture of
+
+00:03:17.828 --> 00:03:20.761
+Experts. This massively
+increased how good it was.
+
+00:03:20.761 --> 00:03:21.935
+But during an SIE,
+
+00:03:21.935 --> 00:03:26.042
+we won't be able to scale up training
+compute anything like that much.
+
+00:03:26.042 --> 00:03:27.978
+Compute will be roughly constant.
+
+00:03:27.978 --> 00:03:32.320
+More precisely, it will grow very slowly
+compared to algorithmic progress.
+
+00:03:32.970 --> 00:03:35.874
+To accurately simulate the
+conditions of an SIE,
+
+00:03:35.874 --> 00:03:40.346
+we'd be better off holding training
+compute fixed after Mixture of Experts is
+
+00:03:40.346 --> 00:03:41.346
+discovered.
+
+00:03:41.346 --> 00:03:45.630
+In which case, the efficiency gain from
+it is much smaller, one point one times.
+
+00:03:45.630 --> 00:03:49.870
+We'll get a lower estimate for the
+growth rate of algorithmic efficiency.
+
+00:03:49.870 --> 00:03:55.145
+And so r is more likely to be below the
+threshold for an intelligence explosion.
+
+00:03:55.795 --> 00:04:00.486
+So naive estimates of r shouldn't be plugged
+into estimates of whether there will be
+
+00:04:00.486 --> 00:04:03.445
+an SIE. They should be
+adjusted downwards somewhat.
+
+00:04:04.095 --> 00:04:08.179
+But by how much? I think this depends
+on the details of two things.
+
+00:04:08.179 --> 00:04:12.324
+First, exactly how AI companies are
+estimating algorithmic progress.
+
+00:04:12.324 --> 00:04:13.324
+Second,
+
+00:04:13.324 --> 00:04:17.749
+how much this estimate would change if the
+company hadn't been increasing training
+
+00:04:17.749 --> 00:04:20.370
+compute. Let me walk
+through some examples.
+
+00:04:24.980 --> 00:04:29.744
+Exactly how much do scale-dependent
+algorithms cut against an SIE?
+
+00:04:29.744 --> 00:04:31.355
+Probably not that much.
+
+00:04:32.005 --> 00:04:37.089
+Let's say that in twenty twenty-five an AI
+company trains a state-of-the-art model
+
+00:04:37.089 --> 00:04:39.135
+with ten to the twenty-five FLOP.
+
+00:04:39.135 --> 00:04:42.855
+They train it with their best
+twenty twenty-five algorithms.
+
+00:04:43.505 --> 00:04:45.201
+Then, in twenty twenty-six,
+
+00:04:45.201 --> 00:04:50.290
+that same company trains a new state-of-the-art
+model with three times ten to the
+
+00:04:50.290 --> 00:04:55.505
+twenty-five FLOP. They train it with new
+and improved twenty twenty-six algorithms.
+
+00:04:56.155 --> 00:05:00.949
+Here's a very natural way for the AI company
+to calculate the algorithmic efficiency
+
+00:05:00.949 --> 00:05:04.830
+gain. First, look at the performance
+of the twenty twenty-six model.
+
+00:05:04.830 --> 00:05:08.939
+Second, look at the scaling curve for
+the twenty twenty-five algorithms,
+
+00:05:08.939 --> 00:05:13.504
+and calculate how much FLOP would be needed
+to match the twenty twenty-six model
+
+00:05:13.504 --> 00:05:15.730
+with the twenty twenty-five algorithms.
+
+00:05:15.730 --> 00:05:18.154
+For example, ten to the twenty-six FLOP.
+
+00:05:18.154 --> 00:05:20.396
+Third, calculate the efficiency gain:
+
+00:05:20.396 --> 00:05:25.487
+how much less FLOP the twenty twenty-six
+algorithms used than the twenty twenty-five
+
+00:05:25.487 --> 00:05:27.245
+algorithms would have needed.
+
+00:05:27.245 --> 00:05:28.245
+For example,
+
+00:05:28.245 --> 00:05:32.305
+ten to the twenty-six divided by three
+times ten to the twenty-five is about three
+
+00:05:32.305 --> 00:05:33.305
+times.
+
+00:05:33.955 --> 00:05:38.913
+When I hear rumours of "ten times per year
+efficiency gains," my guess is that this
+
+00:05:38.913 --> 00:05:42.855
+is how they're calculated. I
+literally mean a guess. I don't know.
+
+00:05:43.505 --> 00:05:45.880
+So why is this biased?
+
+00:05:46.530 --> 00:05:50.009
+As discussed above, it's biased
+because during an SIE,
+
+00:05:50.009 --> 00:05:53.986
+compute remains roughly fixed
+after discovering a new algorithm.
+
+00:05:53.986 --> 00:05:56.036
+If a new algorithm is discovered,
+
+00:05:56.036 --> 00:06:01.255
+it cannot be trained on more compute than
+previous algorithms. Only the same amount.
+
+00:06:01.905 --> 00:06:05.664
+So if we're calculating the
+efficiency gains from new algorithms,
+
+00:06:05.664 --> 00:06:10.059
+and we want to plug this into an estimate
+of whether there will be an SIE,
+
+00:06:10.059 --> 00:06:12.430
+we should hold training compute constant.
+
+00:06:13.080 --> 00:06:17.164
+To adjust for this, the AI company
+should do a different calculation.
+
+00:06:17.164 --> 00:06:18.164
+First,
+
+00:06:18.164 --> 00:06:22.491
+look at the performance of the twenty
+twenty-six algorithms when trained with twenty
+
+00:06:22.491 --> 00:06:24.030
+twenty-five-scale compute.
+
+00:06:24.030 --> 00:06:28.055
+Call this the performance of the
+downscaled twenty twenty-six model.
+
+00:06:28.055 --> 00:06:32.269
+Second, look at the scaling curve for
+the twenty twenty-five algorithms,
+
+00:06:32.269 --> 00:06:36.658
+and calculate how much FLOP would be
+needed to match the performance of the
+
+00:06:36.658 --> 00:06:41.340
+downscaled model. For example, two point
+five times ten to the twenty-five FLOP.
+
+00:06:41.340 --> 00:06:43.505
+Third, calculate the efficiency gain.
+
+00:06:43.505 --> 00:06:48.437
+For example, the twenty twenty-six algorithms
+used twenty twenty-five-scale compute,
+
+00:06:48.437 --> 00:06:51.490
+which in our example is ten
+to the twenty-five FLOP.
+
+00:06:51.490 --> 00:06:56.363
+The twenty twenty-five algorithms would
+have needed two point five times ten to the
+
+00:06:56.363 --> 00:06:58.770
+twenty-five FLOP to get that performance.
+
+00:06:58.770 --> 00:07:01.530
+So the efficiency gain
+is two point five times.
+
+00:07:02.180 --> 00:07:06.468
+The new efficiency multiplier will
+likely be smaller precisely because of
+
+00:07:06.468 --> 00:07:08.055
+scale-dependent algorithms.
+
+00:07:08.055 --> 00:07:11.344
+If the twenty twenty-six
+algorithms are scale-dependent,
+
+00:07:11.344 --> 00:07:16.220
+they'll have bigger benefits at three times
+ten to the twenty-five FLOP than at ten
+
+00:07:16.220 --> 00:07:17.630
+to the twenty-five FLOP.
+
+00:07:18.280 --> 00:07:21.271
+A table in the post summarises this logic,
+
+00:07:21.271 --> 00:07:24.405
+comparing the two
+calculations side by side.
+
+00:07:25.055 --> 00:07:28.144
+So, how big is the downwards
+adjustment likely to be?
+
+00:07:28.144 --> 00:07:30.884
+My guess is that the
+difference isn't that big.
+
+00:07:30.884 --> 00:07:35.255
+Year on year, the scale of training
+compute is not increasing by that much.
+
+00:07:35.255 --> 00:07:39.936
+While it's plausible that the gains from
+Mixture of Experts go from one point one
+
+00:07:39.936 --> 00:07:44.097
+times to four times when you increase
+training FLOP by a thousand times,
+
+00:07:44.097 --> 00:07:48.605
+we likely see smaller jumps when increasing
+training FLOP by just three times.
+
+00:07:52.865 --> 00:07:58.390
+I want to emphasise how much the size of
+the bias depends on the methodology used by
+
+00:07:58.390 --> 00:07:59.390
+the AI company.
+
+00:08:00.040 --> 00:08:04.474
+Here's another methodology that AI
+companies could hypothetically follow.
+
+00:08:04.474 --> 00:08:07.024
+I think it's very unlikely they follow it.
+
+00:08:07.024 --> 00:08:10.790
+First, look at the performance
+of the twenty twenty-six model.
+
+00:08:10.790 --> 00:08:14.703
+Second, look at the scaling curve
+for the twenty twenty algorithms,
+
+00:08:14.703 --> 00:08:19.374
+and calculate how much FLOP would be needed
+to match the twenty twenty-six model
+
+00:08:19.374 --> 00:08:23.754
+with the twenty twenty algorithms. For
+example, ten to the thirty-two FLOP.
+
+00:08:23.754 --> 00:08:25.915
+Third, calculate the efficiency gain.
+
+00:08:25.915 --> 00:08:26.915
+For example,
+
+00:08:26.915 --> 00:08:32.040
+ten to the thirty-two divided by three
+times ten to the twenty-five is about three
+
+00:08:32.040 --> 00:08:33.040
+million times.
+
+00:08:33.690 --> 00:08:38.113
+Here the AI company anchors to their
+twenty twenty algorithms in making the
+
+00:08:38.113 --> 00:08:39.113
+estimate.
+
+00:08:39.113 --> 00:08:43.362
+This means that all scale-dependent
+algorithmic advances since twenty twenty are
+
+00:08:43.362 --> 00:08:47.136
+amplified all the way up to the
+twenty twenty-six compute scale.
+
+00:08:47.136 --> 00:08:52.090
+They estimate a huge algorithmic advance
+from a single scale-dependent breakthrough.
+
+00:08:52.740 --> 00:08:54.696
+This leads to a much bigger bias.
+
+00:08:54.696 --> 00:08:56.177
+To correct for this bias,
+
+00:08:56.177 --> 00:09:00.563
+we'd need to calculate the efficiency
+gain on twenty twenty-scale compute.
+
+00:09:00.563 --> 00:09:04.415
+That would likely be much, much
+smaller, for example three times.
+
+00:09:05.065 --> 00:09:10.390
+The critical question is how frequently the
+AI company recalculates its algorithmic
+
+00:09:10.390 --> 00:09:15.780
+progress multiplier. If it's every year, as
+in the first example, the bias is small.
+
+00:09:15.780 --> 00:09:19.565
+If it's every six years, as in
+the second, the bias is big.
+
+00:09:20.215 --> 00:09:23.798
+Given the methodology that I
+guess AI companies are using,
+
+00:09:23.798 --> 00:09:27.690
+where they calculate algorithmic
+progress at regular intervals,
+
+00:09:27.690 --> 00:09:29.790
+the downwards adjustment is small.
+
+00:09:30.440 --> 00:09:33.756
+In fact, given the blistering
+pace of model releases,
+
+00:09:33.756 --> 00:09:38.886
+I'd guess that AI companies are recalculating
+their algorithmic progress every few
+
+00:09:38.886 --> 00:09:42.390
+months. This will further
+decrease the size of the bias.
+
+00:09:43.040 --> 00:09:47.532
+I actually adjust for something very
+much like this bias in my previous work.
+
+00:09:47.532 --> 00:09:50.507
+I included a haircut to r
+of zero point five times,
+
+00:09:50.507 --> 00:09:53.248
+which I now think was
+likely too big a haircut.
+
+00:09:53.248 --> 00:09:57.623
+So thinking this through has updated
+me upwards on whether there will be an
+
+00:09:57.623 --> 00:09:58.965
+intelligence explosion.
+
+00:10:03.575 --> 00:10:06.250
+So far, I've discussed
+one particular bias:
+
+00:10:06.250 --> 00:10:10.600
+that companies likely anchor to the new
+scale of compute when assessing new
+
+00:10:10.600 --> 00:10:11.600
+algorithms.
+
+00:10:11.600 --> 00:10:15.581
+To avoid this bias, they can anchor
+to the old scale of compute,
+
+00:10:15.581 --> 00:10:16.825
+as I proposed above.
+
+00:10:17.475 --> 00:10:19.800
+But there's a further bias.
+
+00:10:20.450 --> 00:10:21.993
+If compute stayed constant,
+
+00:10:21.993 --> 00:10:26.681
+then many of the scale-dependent algorithms
+just wouldn't have been useful at all.
+
+00:10:26.681 --> 00:10:30.568
+For example, if compute scales had
+remained at twenty twenty levels,
+
+00:10:30.568 --> 00:10:34.055
+Mixture of Experts would have
+harmed performance, not helped.
+
+00:10:34.055 --> 00:10:38.800
+This does mean that many algorithmic advances
+simply wouldn't have been accessible.
+
+00:10:39.450 --> 00:10:41.378
+To try and correct for this bias,
+
+00:10:41.378 --> 00:10:45.878
+an AI company could try to calculate how
+much algorithmic progress would have
+
+00:10:45.878 --> 00:10:49.092
+happened if compute had stayed
+at twenty twenty levels.
+
+00:10:49.092 --> 00:10:51.488
+They could use the following methodology.
+
+00:10:51.488 --> 00:10:52.488
+First,
+
+00:10:52.488 --> 00:10:56.396
+look at the compute used to train the
+state-of-the-art model in twenty twenty.
+
+00:10:56.396 --> 00:10:58.500
+This is twenty twenty-scale compute.
+
+00:10:58.500 --> 00:11:00.329
+For example, ten to the twenty.
+
+00:11:00.329 --> 00:11:01.329
+Second,
+
+00:11:01.329 --> 00:11:05.402
+train the best performing model they can
+using twenty twenty-six algorithms and
+
+00:11:05.402 --> 00:11:08.764
+twenty twenty-scale compute,
+and look at its performance.
+
+00:11:08.764 --> 00:11:09.764
+Third,
+
+00:11:09.764 --> 00:11:14.015
+look at how much more compute would be
+needed to match that performance with twenty
+
+00:11:14.015 --> 00:11:17.200
+twenty algorithms. For example,
+ten to the twenty-two.
+
+00:11:17.200 --> 00:11:20.050
+Fourth, calculate the
+efficiency multiplier.
+
+00:11:20.050 --> 00:11:25.425
+For example, ten to the twenty-two divided
+by ten to the twenty is a hundred times.
+
+00:11:26.075 --> 00:11:31.025
+This estimate is more informative if you're
+forecasting large software intelligence
+
+00:11:31.025 --> 00:11:35.975
+explosions, with more than six years of
+algorithmic progress happening in one year.
+
+00:11:36.625 --> 00:11:40.091
+Evidence from Gundlach and
+colleagues, and from Dwarkesh,
+
+00:11:40.091 --> 00:11:44.956
+suggests the pace of progress is maybe
+fifty percent lower at very small scales,
+
+00:11:44.956 --> 00:11:47.753
+around ten to the nineteen
+FLOP training runs.
+
+00:11:47.753 --> 00:11:52.375
+That suggests this is a notable downwards
+adjustment, but not a massive one.
+
+00:11:53.025 --> 00:11:54.986
+A footnote explains the details.
+
+00:11:54.986 --> 00:11:59.642
+Dwarkesh Patel and Jerry Han trained
+public recipes and datasets from twenty
+
+00:11:59.642 --> 00:12:03.625
+nineteen to twenty twenty-five at
+up to ten to the nineteen FLOP.
+
+00:12:03.625 --> 00:12:08.466
+They found combined algorithm and data
+efficiency gains of about one point five
+
+00:12:08.466 --> 00:12:13.000
+seven times per year, roughly zero
+point two orders of magnitude per year.
+
+00:12:13.000 --> 00:12:17.084
+Ho and colleagues' frontier estimate
+is about three times per year,
+
+00:12:17.084 --> 00:12:20.680
+roughly zero point four eight
+orders of magnitude per year.
+
+00:12:20.680 --> 00:12:24.825
+So the small-scale rate is about
+forty percent of the frontier rate.
+
+00:12:24.825 --> 00:12:29.568
+Gundlach and colleagues can account for
+less than a hundred times of efficiency
+
+00:12:29.568 --> 00:12:32.450
+gains over twenty twelve
+to twenty twenty-three,
+
+00:12:32.450 --> 00:12:35.813
+using small-scale experiments
+plus literature estimates,
+
+00:12:35.813 --> 00:12:39.175
+about zero point one eight
+orders of magnitude per year.
+
+00:12:39.175 --> 00:12:43.752
+The previous estimate for that period
+was about twenty-two thousand times,
+
+00:12:43.752 --> 00:12:47.092
+or zero point three nine
+orders of magnitude per year.
+
+00:12:47.092 --> 00:12:49.875
+That is about forty-five
+percent of the rate.
+
+00:12:49.875 --> 00:12:53.933
+These are lower bounds on small-scale
+progress in some respects:
+
+00:12:53.933 --> 00:12:57.040
+they use public rather
+than frontier-lab recipes,
+
+00:12:57.040 --> 00:13:01.606
+exclude some innovations such as
+tokenizers and inference optimizations,
+
+00:13:01.606 --> 00:13:03.825
+and use relatively easy benchmarks.
+
+00:13:03.825 --> 00:13:08.801
+And ten to the nineteen FLOP is about four
+orders of magnitude below even twenty
+
+00:13:08.801 --> 00:13:14.025
+twenty frontier training runs, so the gap
+at near-frontier scales is likely smaller.
+
+00:13:14.675 --> 00:13:17.664
+AI companies can and
+should do this experiment.
+
+00:13:17.664 --> 00:13:21.225
+It wouldn't be costly, and it
+would be very informative.
+
+00:13:21.875 --> 00:13:26.673
+But I do think that interpreting this
+result naively would underestimate the
+
+00:13:26.673 --> 00:13:28.125
+potential for an SIE.
+
+00:13:28.775 --> 00:13:33.291
+AI companies have been actively looking
+for scale-dependent algorithms because
+
+00:13:33.291 --> 00:13:36.013
+they've been increasing
+their training compute.
+
+00:13:36.013 --> 00:13:38.618
+An algorithm that scales
+well is a gold mine!
+
+00:13:38.618 --> 00:13:41.050
+All the effort has gone into finding them.
+
+00:13:41.700 --> 00:13:43.918
+During an SIE, the incentives shift.
+
+00:13:43.918 --> 00:13:47.361
+No one cares about whether
+algorithms improve with compute.
+
+00:13:47.361 --> 00:13:51.972
+They just care about whether they work
+well with the current levels of compute.
+
+00:13:51.972 --> 00:13:56.699
+So we'll find fewer scale-dependent
+algorithms and more algorithms that just work
+
+00:13:56.699 --> 00:13:58.275
+well with existing compute.
+
+00:13:58.925 --> 00:13:59.925
+In other words,
+
+00:13:59.925 --> 00:14:03.821
+we haven't been trying to find algorithms
+that work well at twenty twenty levels of
+
+00:14:03.821 --> 00:14:04.821
+compute.
+
+00:14:04.821 --> 00:14:09.050
+So it's unsurprising if the above experiment
+suggests that we haven't made much
+
+00:14:09.050 --> 00:14:10.050
+progress on it.
+
+00:14:14.660 --> 00:14:18.866
+Having thought more carefully about
+how AI companies are likely to measure
+
+00:14:18.866 --> 00:14:20.059
+algorithmic progress,
+
+00:14:20.059 --> 00:14:24.151
+I don't think scale-dependent algorithms
+mean that they're significantly
+
+00:14:24.151 --> 00:14:26.879
+overestimating the pace
+of algorithmic progress.
+
+00:14:26.879 --> 00:14:28.754
+They likely measure it regularly,
+
+00:14:28.754 --> 00:14:33.187
+and so the benefit of scale-dependent
+algorithms is only measured over a small
+
+00:14:33.187 --> 00:14:34.210
+increase of scale.
+
+00:14:34.210 --> 00:14:37.860
+This is likely a small downwards
+adjustment on an estimate for r,
+
+00:14:37.860 --> 00:14:41.060
+the parameter determining
+whether there will be an SIE.
+
+00:14:41.710 --> 00:14:42.710
+That said,
+
+00:14:42.710 --> 00:14:47.610
+a big additional uncertainty is the
+importance of inaccessible algorithms.
+
+00:14:48.260 --> 00:14:52.429
+AI companies should publish their
+estimates of algorithmic progress,
+
+00:14:52.429 --> 00:14:55.372
+including the adjusted
+estimates I've suggested,
+
+00:14:55.372 --> 00:14:58.560
+so the public can understand
+this critical question.
+
+00:14:59.210 --> 00:15:03.074
+I'm more confused on how to think
+about inaccessible algorithms.
+
+00:15:03.074 --> 00:15:06.274
+This could potentially be a
+big downwards adjustment,
+
+00:15:06.274 --> 00:15:10.560
+if an SIE hopes to make more than
+five years of algorithmic progress.
+
+00:15:10.560 --> 00:15:11.613
+On the other hand,
+
+00:15:11.613 --> 00:15:16.351
+maybe companies have seen similar algorithmic
+progress even at much lower compute
+
+00:15:16.351 --> 00:15:19.860
+scales, or maybe they would have
+done if they'd been trying.
+
+00:15:24.470 --> 00:15:26.408
+The piece ends with an appendix,
+
+00:15:26.408 --> 00:15:30.949
+on whether Epoch's eight month doubling
+time methodology has a bigger bias,
+
+00:15:30.949 --> 00:15:32.220
+which I have skipped.
+
+00:15:33.870 --> 00:15:36.470
+Thank you for listening. Goodbye.
