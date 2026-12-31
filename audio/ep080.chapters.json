@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Introduction"
+    },
+    {
+      "startTime": 168.66,
+      "title": "Analytic Biases"
+    },
+    {
+      "startTime": 319.97,
+      "title": "Policy Paralysis"
+    },
+    {
+      "startTime": 476.855,
+      "title": "The Unrealized Playbook"
+    },
+    {
+      "startTime": 703.765,
+      "title": "Preparing for the Inevitable"
+    },
+    {
+      "startTime": 784.325,
+      "title": "Post Strategy"
+    }
+  ]
+}

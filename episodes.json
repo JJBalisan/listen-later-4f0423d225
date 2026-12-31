@@ -1146,5 +1146,23 @@
     "vtt": "audio/ep079.vtt",
     "link": "https://www.clearerthinking.org/post/a-nuanced-take-on-nuance",
     "cover": "covers/ep079.jpg"
+  },
+  {
+    "no": 80,
+    "guid": "listen-later-ep080",
+    "date": "2026-12-31",
+    "title": "On Succession",
+    "summary": "A former White House Africa director argues that U.S. policy toward long-ruling African leaders is hampered by analytic bias and policy paralysis around succession, and that the United States should stop predicting transitions and instead prepare detailed playbooks for them.",
+    "file": "audio/ep080.mp3",
+    "bytes": 5120968,
+    "duration": "00:14:09",
+    "published": "2026-12-31T20:17:27Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep080.chapters.json",
+    "transcript": "audio/ep080.transcript.html",
+    "vtt": "audio/ep080.vtt",
+    "link": "https://poststrategy.substack.com/p/on-succession",
+    "cover": "covers/ep080.jpg"
   }
 ]
