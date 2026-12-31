@@ -1092,5 +1092,23 @@
     "vtt": "audio/ep076.vtt",
     "link": "https://apartresearch.com/research/harmful-manipulation",
     "cover": "covers/ep076.jpg"
+  },
+  {
+    "no": 77,
+    "guid": "listen-later-ep077",
+    "date": "2026-12-31",
+    "title": "Unmonitorable AI, California's Frontier AI Rules, and LawAI Fellowships | LawAI December 2026 Newsletter",
+    "summary": "The Institute for Law and AI's December 2026 newsletter highlights work on oversight of frontier AI, including an article on unmonitorable AI and a discussion of California's frontier AI rules. It also announces open summer fellowship applications, new staff, and external events and jobs.",
+    "file": "audio/ep077.mp3",
+    "bytes": 2734931,
+    "duration": "00:07:31",
+    "published": "2026-12-31T19:47:59Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep077.chapters.json",
+    "transcript": "audio/ep077.transcript.html",
+    "vtt": "audio/ep077.vtt",
+    "link": "https://mailchi.mp/law-ai/open-roles-at-lawai-research-strategy-and-operations-14196580?e=e7770c5ab2",
+    "cover": "covers/ep077.jpg"
   }
 ]

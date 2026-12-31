@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
     <description>Pages, articles and papers JJ saved to hear later, cleaned up for listening and read aloud by a synthetic voice.</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 31 Dec 2026 19:45:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:47:59 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/listen-later-4f0423d225/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -21,6 +21,22 @@
     <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg</url><title>Tab Closed</title><link>https://jjbalisan.github.io/listen-later-4f0423d225/</link></image>
     <itunes:category text="Education"/>
+    <item>
+      <title>Unmonitorable AI, California's Frontier AI Rules, and LawAI Fellowships | LawAI December 2026 Newsletter</title>
+      <description>The Institute for Law and AI's December 2026 newsletter highlights work on oversight of frontier AI, including an article on unmonitorable AI and a discussion of California's frontier AI rules. It also announces open summer fellowship applications, new staff, and external events and jobs. Music: “Hop” by Monplaisir (CC0).</description>
+      <itunes:summary>The Institute for Law and AI's December 2026 newsletter highlights work on oversight of frontier AI, including an article on unmonitorable AI and a discussion of California's frontier AI rules. It also announces open summer fellowship applications, new staff, and external events and jobs. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 19:47:59 +0000</pubDate>
+      <guid isPermaLink="false">listen-later-ep077</guid>
+      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep077.mp3" length="2734931" type="audio/mpeg"/>
+      <itunes:duration>00:07:31</itunes:duration>
+      <itunes:episode>77</itunes:episode>
+      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep077.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://mailchi.mp/law-ai/open-roles-at-lawai-research-strategy-and-operations-14196580?e=e7770c5ab2</link>
+      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep077.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep077.transcript.html" type="text/html"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep077.vtt" type="text/vtt"/>
+    </item>
     <item>
       <title>Evaluating AI for manipulative behaviors</title>
       <description>Apart staff summarize a report for the European Commission that sets out ten risk scenarios for harmful AI manipulation and tests three current models against them. Rates of manipulative behavior differed widely between models, with Gemini highest, and the authors argue better evaluations are needed before broad claims can be made. Music: “Hop” by Monplaisir (CC0).</description>

@@ -1,0 +1,373 @@
+WEBVTT
+
+00:00:02.720 --> 00:00:05.479
+Tab Closed. Episode seventy-seven.
+
+00:00:05.479 --> 00:00:12.295
+Thursday the thirty-first of December, twenty
+twenty-six. LawAI December Newsletter.
+
+00:00:19.060 --> 00:00:24.010
+The Institute for Law and AI,
+December 2026 newsletter.
+
+00:00:24.660 --> 00:00:26.475
+Dear friends and supporters.
+
+00:00:26.475 --> 00:00:31.920
+Lawmakers across the United States are
+increasingly focused on frontier AI companies
+
+00:00:31.920 --> 00:00:34.319
+and the risks their technology poses.
+
+00:00:34.319 --> 00:00:38.079
+Much of our work this past
+month has focused on oversight,
+
+00:00:38.079 --> 00:00:43.135
+regulating frontier AI development, and
+keeping AI reasoning open to scrutiny.
+
+00:00:43.785 --> 00:00:48.926
+This newsletter's highlights include a
+new Lawfare article by Cullen O'Keefe and
+
+00:00:48.926 --> 00:00:51.304
+Christoph Winter on unmonitorable AI.
+
+00:00:51.304 --> 00:00:54.839
+Mackenzie Arnold's appearance
+on the show AI in the AM,
+
+00:00:54.839 --> 00:00:57.538
+to discuss California's frontier AI rules.
+
+00:00:57.538 --> 00:01:02.550
+And open applications for LawAI's Summer
+Fellowships across US Law and Policy,
+
+00:01:02.550 --> 00:01:05.635
+EU Law, and Legal Frontiers
+Research and Policy.
+
+00:01:10.245 --> 00:01:14.329
+Suspicious Minds: Unmonitorable
+AI Undermines Accountability.
+
+00:01:14.329 --> 00:01:19.820
+By Cullen O'Keefe and Christoph Winter, in
+Lawfare, on the eighteenth of November.
+
+00:01:19.820 --> 00:01:25.015
+The public is increasingly relying on AI
+systems with unknowable motivations to
+
+00:01:25.015 --> 00:01:27.580
+carry out high-stakes roles in society,
+
+00:01:27.580 --> 00:01:32.973
+but accountability for these systems is
+undermined as their reasoning becomes more
+
+00:01:32.973 --> 00:01:34.420
+inscrutable over time.
+
+00:01:35.070 --> 00:01:38.706
+Emerging International Best
+Practices for AI Model Specs.
+
+00:01:38.706 --> 00:01:44.065
+By Edward Kembery, Nathan Lambert, Robert
+McCarthy, Jinge Wang, Peng Xu, and others,
+
+00:01:44.065 --> 00:01:47.127
+for the Safe AI Forum, on
+the ninth of November.
+
+00:01:47.127 --> 00:01:50.125
+Co-authors, including
+LawAI's Christoph Winter,
+
+00:01:50.125 --> 00:01:53.570
+share independent guidance
+for publishing model specs.
+
+00:01:53.570 --> 00:01:58.862
+These are documents that describe how AI
+models are intended to act, communicate,
+
+00:01:58.862 --> 00:02:01.345
+and navigate conflicting instructions.
+
+00:02:01.995 --> 00:02:06.781
+FraudBench: A Legal Evaluation of AI
+Deception. By Kevin L. Wei, Sumaya N.
+
+00:02:06.781 --> 00:02:11.309
+Adan, Stephan Llerena, Mark Gitau,
+Jakob Merane, and others, on arXiv,
+
+00:02:11.309 --> 00:02:12.926
+on the ninth of November.
+
+00:02:12.926 --> 00:02:18.100
+Researchers introduce FraudBench and
+empirically evaluate large language models'
+
+00:02:18.100 --> 00:02:23.145
+propensity to recommend, assist with, or
+take fraudulent actions under US law.
+
+00:02:23.795 --> 00:02:27.979
+Instead of Nationalizing AI, Give
+the Government a Pause Button.
+
+00:02:27.979 --> 00:02:31.117
+By Yonathan Arbel, Simon
+Goldstein, and Peter N.
+
+00:02:31.117 --> 00:02:34.320
+Salib, in AI Frontiers,
+on the sixth of November.
+
+00:02:34.320 --> 00:02:39.343
+Despite calls for nationalization coming
+from across the political spectrum,
+
+00:02:39.343 --> 00:02:42.912
+risks around economic
+inequality, commercial monopoly,
+
+00:02:42.912 --> 00:02:47.795
+and national security are better handled
+by the law of taxation, antitrust,
+
+00:02:47.795 --> 00:02:48.795
+and contracts.
+
+00:02:49.445 --> 00:02:53.625
+Anthropic IPO's Disclosure Risks
+Are Due Diligence in Safety.
+
+00:02:53.625 --> 00:02:58.080
+By Bahrad Sokhansanj, in Bloomberg
+Law, on the fifth of November.
+
+00:02:58.080 --> 00:03:03.631
+Anthropic's S-1 form raised eyebrows for
+disclosing risks of catastrophic harm to
+
+00:03:03.631 --> 00:03:05.070
+humanity posed by AI.
+
+00:03:09.680 --> 00:03:15.029
+Mackenzie Arnold appeared on AI in the AM
+to discuss California's frontier AI rules.
+
+00:03:15.029 --> 00:03:20.251
+Work from Mackenzie Arnold and Stephan
+Llerena was cited in Gavin Newsom's report,
+
+00:03:20.251 --> 00:03:25.219
+"AI Safety in 2026 and Beyond." Bahrad
+Sokhansanj was cited in The Dispatch on
+
+00:03:25.219 --> 00:03:26.238
+Anthropic's IPO,
+
+00:03:26.238 --> 00:03:31.205
+and Charlie Bullock was cited in TechCrunch
+on Anthropic's pre-training delay.
+
+00:03:35.815 --> 00:03:40.297
+Applications for our three Summer Fellowships
+close on the twenty-ninth of January,
+
+00:03:40.297 --> 00:03:41.297
+2027.
+
+00:03:41.297 --> 00:03:46.093
+Each of these paid programs involves
+collaborating with a mentor to work on a
+
+00:03:46.093 --> 00:03:50.640
+project tailored to your skills and
+interests, such as drafting a report,
+
+00:03:50.640 --> 00:03:54.440
+authoring a law review article,
+and or advising policymakers.
+
+00:03:54.440 --> 00:03:56.526
+Graduate students, professionals,
+
+00:03:56.526 --> 00:04:01.215
+and academics with a strong understanding
+of law and public policy are encouraged to
+
+00:04:01.215 --> 00:04:02.215
+apply.
+
+00:04:02.865 --> 00:04:08.272
+The Summer Fellowship for the US runs from
+the fourteenth of June to the twentieth
+
+00:04:08.272 --> 00:04:10.580
+of August, 2027, in Washington, DC.
+
+00:04:10.580 --> 00:04:15.790
+It pays two thousand dollars per week,
+plus ten thousand dollars if relocating.
+
+00:04:16.440 --> 00:04:22.007
+The Summer Research Fellowship in EU Law
+runs from the twenty-eighth of June to the
+
+00:04:22.007 --> 00:04:24.891
+third of September,
+2027, in Cambridge, UK.
+
+00:04:24.891 --> 00:04:30.190
+It pays one thousand pounds per week,
+plus seven thousand pounds if relocating.
+
+00:04:30.840 --> 00:04:36.237
+The Summer Research Fellowship in Legal
+Frontiers runs from the fourteenth of June
+
+00:04:36.237 --> 00:04:41.502
+to the twentieth of August, 2027, in
+Cambridge, UK, Washington, DC, or remotely.
+
+00:04:41.502 --> 00:04:46.240
+The subsidy is based on location, and
+is comparable to the other tracks.
+
+00:04:50.850 --> 00:04:55.387
+Please join us in welcoming the
+newest additions to the LawAI team.
+
+00:04:55.387 --> 00:04:57.825
+Sunayana Rane is an Academic Fellow.
+
+00:04:57.825 --> 00:05:02.700
+Tanisha Rayamajhi is Executive Assistant
+for EU Law and Legal Frontiers.
+
+00:05:07.310 --> 00:05:08.310
+First, events.
+
+00:05:08.310 --> 00:05:12.697
+The Fordham Law ACTech Challenge, at
+Fordham University School of Law.
+
+00:05:12.697 --> 00:05:17.570
+Fordham University School of Law and
+the Atlantic Council's Cyber Statecraft
+
+00:05:17.570 --> 00:05:21.610
+Initiative have opened applications
+to the inaugural challenge.
+
+00:05:21.610 --> 00:05:26.925
+This competition is designed for graduate
+students in law, technology, policy,
+
+00:05:26.925 --> 00:05:32.309
+or business to play the role of senior
+advisors during a fast-moving technology
+
+00:05:32.309 --> 00:05:37.760
+crisis. Apply by the twenty-eighth of
+December, 2026, at five p.m. Eastern Time.
+
+00:05:38.410 --> 00:05:44.608
+The Technical Innovations for AI Policy
+Brussels Conference 2027, hosted by FAR.AI.
+
+00:05:44.608 --> 00:05:50.581
+FAR.AI is hosting the first European
+edition of the Technical Innovations for AI
+
+00:05:50.581 --> 00:05:55.360
+Policy workshop, known as TIAP,
+on the fourth of February, 2027.
+
+00:05:55.360 --> 00:06:00.219
+The workshop aims to build working relationships
+between the European AI Office and
+
+00:06:00.219 --> 00:06:02.678
+leading independent technical researchers,
+
+00:06:02.678 --> 00:06:05.957
+and translate technical insights
+into actionable policy.
+
+00:06:05.957 --> 00:06:09.060
+You can express your interest
+through the newsletter.
+
+00:06:09.710 --> 00:06:10.710
+Now, careers.
+
+00:06:10.710 --> 00:06:16.133
+Encode AI is hiring a Policy Counsel or
+Associate Policy Counsel to work on policy
+
+00:06:16.133 --> 00:06:18.364
+to reduce risks from advanced AI,
+
+00:06:18.364 --> 00:06:22.894
+reporting to its Director of Policy
+Development and Senior Counsel.
+
+00:06:22.894 --> 00:06:28.235
+Applicants must have a law degree, and
+the position is based in Washington, DC.
+
+00:06:28.885 --> 00:06:32.677
+LawZero is hiring a Senior
+Counsel for Corporate Governance.
+
+00:06:32.677 --> 00:06:37.797
+LawZero is a Montréal-based non-profit
+advancing safe-by-design AI research under
+
+00:06:37.797 --> 00:06:41.084
+the scientific direction of
+Professor Yoshua Bengio.
+
+00:06:41.084 --> 00:06:45.445
+The role supports LawZero's global
+portfolio of corporate governance,
+
+00:06:45.445 --> 00:06:50.185
+entity and intercompany matters, as
+well as compliance and risk management.
+
+00:06:50.185 --> 00:06:55.465
+Applicants must have six to ten years of
+relevant experience and eligibility to
+
+00:06:55.465 --> 00:06:56.735
+practise in Québec.
+
+00:07:01.345 --> 00:07:05.909
+Follow LawAI on LinkedIn, X, and YouTube
+for regular updates on their research,
+
+00:07:05.909 --> 00:07:07.295
+fellowships, and events.
+
+00:07:07.295 --> 00:07:12.033
+They encourage you to share this newsletter
+with anyone you think could be a great
+
+00:07:12.033 --> 00:07:16.770
+fit for their work. If this newsletter was
+forwarded to you, consider subscribing.
+
+00:07:18.420 --> 00:07:21.020
+Thank you for listening. Goodbye.

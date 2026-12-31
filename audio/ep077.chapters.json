@@ -1,0 +1,33 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Introduction"
+    },
+    {
+      "startTime": 66.285,
+      "title": "Research and policy"
+    },
+    {
+      "startTime": 185.72,
+      "title": "In the media"
+    },
+    {
+      "startTime": 211.855,
+      "title": "Fellowships"
+    },
+    {
+      "startTime": 286.89,
+      "title": "New at LawAI"
+    },
+    {
+      "startTime": 303.35,
+      "title": "External opportunities"
+    },
+    {
+      "startTime": 417.385,
+      "title": "Keep in touch"
+    }
+  ]
+}
