@@ -1,0 +1,49 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Introduction"
+    },
+    {
+      "startTime": 25.485,
+      "title": "Introduction"
+    },
+    {
+      "startTime": 151.795,
+      "title": "Revenue to date"
+    },
+    {
+      "startTime": 229.205,
+      "title": "Explaining the unlocks"
+    },
+    {
+      "startTime": 476.94,
+      "title": "Possible future scenarios"
+    },
+    {
+      "startTime": 536.375,
+      "title": "Scenario one: baseline"
+    },
+    {
+      "startTime": 568.985,
+      "title": "Scenario two: a similar unlock"
+    },
+    {
+      "startTime": 609.845,
+      "title": "Scenario three: a larger unlock"
+    },
+    {
+      "startTime": 634.705,
+      "title": "Capabilities in the next unlock"
+    },
+    {
+      "startTime": 713.59,
+      "title": "Can infrastructure keep up?"
+    },
+    {
+      "startTime": 825.975,
+      "title": "These scenarios aren't guaranteed"
+    }
+  ]
+}

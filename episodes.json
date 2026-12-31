@@ -966,5 +966,23 @@
     "vtt": "audio/ep069.vtt",
     "link": "https://www.bbc.co.uk/news/articles/ckz6ql639x0qo",
     "cover": "covers/ep069.jpg"
+  },
+  {
+    "no": 70,
+    "guid": "listen-later-ep070",
+    "date": "2026-12-31",
+    "title": "What happens if AI revenue growth doesn't slow?",
+    "summary": "The piece models combined OpenAI and Anthropic revenue as a steady ten percent monthly baseline interrupted by temporary adoption surges called unlocks, and projects roughly five hundred billion to one trillion dollars of annualized revenue by December 2027. It argues compute supply could plausibly support all three scenarios, leaving revenue-side uncertainty as the main question.",
+    "file": "audio/ep070.mp3",
+    "bytes": 5562167,
+    "duration": "00:15:22",
+    "published": "2026-12-31T19:17:05Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep070.chapters.json",
+    "transcript": "audio/ep070.transcript.html",
+    "vtt": "audio/ep070.vtt",
+    "link": "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth",
+    "cover": "covers/ep070.jpg"
   }
 ]

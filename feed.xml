@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
     <description>Pages, articles and papers JJ saved to hear later, cleaned up for listening and read aloud by a synthetic voice.</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 31 Dec 2026 19:11:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:17:05 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/listen-later-4f0423d225/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -21,6 +21,22 @@
     <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg</url><title>Tab Closed</title><link>https://jjbalisan.github.io/listen-later-4f0423d225/</link></image>
     <itunes:category text="Education"/>
+    <item>
+      <title>What happens if AI revenue growth doesn't slow?</title>
+      <description>The piece models combined OpenAI and Anthropic revenue as a steady ten percent monthly baseline interrupted by temporary adoption surges called unlocks, and projects roughly five hundred billion to one trillion dollars of annualized revenue by December 2027. It argues compute supply could plausibly support all three scenarios, leaving revenue-side uncertainty as the main question. Music: “Hop” by Monplaisir (CC0).</description>
+      <itunes:summary>The piece models combined OpenAI and Anthropic revenue as a steady ten percent monthly baseline interrupted by temporary adoption surges called unlocks, and projects roughly five hundred billion to one trillion dollars of annualized revenue by December 2027. It argues compute supply could plausibly support all three scenarios, leaving revenue-side uncertainty as the main question. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 19:17:05 +0000</pubDate>
+      <guid isPermaLink="false">listen-later-ep070</guid>
+      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep070.mp3" length="5562167" type="audio/mpeg"/>
+      <itunes:duration>00:15:22</itunes:duration>
+      <itunes:episode>70</itunes:episode>
+      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep070.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://epochai.substack.com/p/what-happens-if-ai-revenue-growth</link>
+      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep070.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep070.transcript.html" type="text/html"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep070.vtt" type="text/vtt"/>
+    </item>
     <item>
       <title>Autistic woman starts Urdu YouTube channel to explain condition</title>
       <description>Hina Shaikh, diagnosed as autistic at forty-two, has started a YouTube channel in Urdu to explain autism positively to the South Asian community, which she says is reluctant to recognise it. She also discusses late diagnosis, rising diagnosis rates, and the label Asperger's. Music: “Hop” by Monplaisir (CC0).</description>
