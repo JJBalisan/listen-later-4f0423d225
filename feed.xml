@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
     <description>Pages, articles and papers JJ saved to hear later, cleaned up for listening and read aloud by a synthetic voice.</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:20:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:11:00 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/listen-later-4f0423d225/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -21,6 +21,22 @@
     <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg</url><title>Tab Closed</title><link>https://jjbalisan.github.io/listen-later-4f0423d225/</link></image>
     <itunes:category text="Education"/>
+    <item>
+      <title>Autistic woman starts Urdu YouTube channel to explain condition</title>
+      <description>Hina Shaikh, diagnosed as autistic at forty-two, has started a YouTube channel in Urdu to explain autism positively to the South Asian community, which she says is reluctant to recognise it. She also discusses late diagnosis, rising diagnosis rates, and the label Asperger's. Music: “Hop” by Monplaisir (CC0).</description>
+      <itunes:summary>Hina Shaikh, diagnosed as autistic at forty-two, has started a YouTube channel in Urdu to explain autism positively to the South Asian community, which she says is reluctant to recognise it. She also discusses late diagnosis, rising diagnosis rates, and the label Asperger's. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 19:11:00 +0000</pubDate>
+      <guid isPermaLink="false">listen-later-ep069</guid>
+      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep069.mp3" length="2777039" type="audio/mpeg"/>
+      <itunes:duration>00:07:38</itunes:duration>
+      <itunes:episode>69</itunes:episode>
+      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep069.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://www.bbc.co.uk/news/articles/ckz6ql639x0qo</link>
+      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep069.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep069.transcript.html" type="text/html"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep069.vtt" type="text/vtt"/>
+    </item>
     <item>
       <title>The Death of the Academic Conference</title>
       <description>The essay argues that cheap AI-assisted research is flooding academic conferences with papers, breaking peer review as a quality signal and threatening newcomers' chances of being recognized. The authors propose rewarding researchers for their best work rather than their volume, tapping informal expert verification, and sharply cutting acceptance rates. Music: “Hop” by Monplaisir (CC0).</description>

@@ -948,5 +948,23 @@
     "vtt": "audio/ep068.vtt",
     "link": "https://blog.cosmos-institute.org/p/the-death-of-the-academic-conference",
     "cover": "covers/ep068.jpg"
+  },
+  {
+    "no": 69,
+    "guid": "listen-later-ep069",
+    "date": "2026-12-31",
+    "title": "Autistic woman starts Urdu YouTube channel to explain condition",
+    "summary": "Hina Shaikh, diagnosed as autistic at forty-two, has started a YouTube channel in Urdu to explain autism positively to the South Asian community, which she says is reluctant to recognise it. She also discusses late diagnosis, rising diagnosis rates, and the label Asperger's.",
+    "file": "audio/ep069.mp3",
+    "bytes": 2777039,
+    "duration": "00:07:38",
+    "published": "2026-12-31T19:11:00Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep069.chapters.json",
+    "transcript": "audio/ep069.transcript.html",
+    "vtt": "audio/ep069.vtt",
+    "link": "https://www.bbc.co.uk/news/articles/ckz6ql639x0qo",
+    "cover": "covers/ep069.jpg"
   }
 ]
