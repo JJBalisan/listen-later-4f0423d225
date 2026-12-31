@@ -1218,5 +1218,23 @@
     "vtt": "audio/ep083.vtt",
     "link": "https://www.astralcodexten.com/p/paradoxes-of-prescriptivism",
     "cover": "covers/ep083.jpg"
+  },
+  {
+    "no": 84,
+    "guid": "listen-later-ep084",
+    "date": "2026-12-31",
+    "title": "What\u2019s a \u201csoftware factory\u201d anyway?",
+    "summary": "The piece traces the \"software factory\" idea from its 1968 origins and failed 1970s attempts through Ralph loops and today's agentic tooling at companies like OpenAI and Ramp. It asks whether the term describes anything beyond improved developer tooling and good engineering.",
+    "file": "audio/ep084.mp3",
+    "bytes": 7480357,
+    "duration": "00:20:42",
+    "published": "2026-12-31T21:00:25Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep084.chapters.json",
+    "transcript": "audio/ep084.transcript.html",
+    "vtt": "audio/ep084.vtt",
+    "link": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+    "cover": "covers/ep084.jpg"
   }
 ]

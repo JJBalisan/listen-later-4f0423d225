@@ -1,0 +1,33 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Introduction"
+    },
+    {
+      "startTime": 197.185,
+      "title": "Software factories before 2020"
+    },
+    {
+      "startTime": 365.17,
+      "title": "Attempts in Japan and the US"
+    },
+    {
+      "startTime": 666.88,
+      "title": "Software production grows up"
+    },
+    {
+      "startTime": 786.765,
+      "title": "Ralph loops and loop engineering"
+    },
+    {
+      "startTime": 982.775,
+      "title": "Software factories since mid-year"
+    },
+    {
+      "startTime": 1215.01,
+      "title": "Vendors start selling software factories"
+    }
+  ]
+}

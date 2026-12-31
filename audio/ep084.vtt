@@ -1,0 +1,1227 @@
+WEBVTT
+
+00:00:02.720 --> 00:00:05.189
+Tab Closed. Episode eighty-four.
+
+00:00:05.189 --> 00:00:09.587
+Thursday the thirty-first of
+December, twenty twenty-six.
+
+00:00:09.587 --> 00:00:11.670
+What's a Software Factory?.
+
+00:00:19.060 --> 00:00:23.485
+What’s a “software factory” anyway?
+From The Pragmatic Engineer.
+
+00:00:24.135 --> 00:00:27.464
+If I nominated a software
+engineering phrase of the year,
+
+00:00:27.464 --> 00:00:30.969
+in twenty twenty-six it would
+have to be “software factory”.
+
+00:00:30.969 --> 00:00:33.889
+It’s a term I’d hardly ever
+heard until this year,
+
+00:00:33.889 --> 00:00:37.510
+but since the summer it has
+seemingly been getting everywhere.
+
+00:00:37.510 --> 00:00:41.545
+I used it in my piece on OpenAI’s
+agentic software factory,
+
+00:00:41.545 --> 00:00:46.469
+and also discussed it on the Pragmatic
+Engineer podcast with Dex Horthy,
+
+00:00:46.469 --> 00:00:49.410
+Addy Osmani, and most
+recently Harjot Gill.
+
+00:00:50.060 --> 00:00:54.984
+But what is a software factory, what does
+a pragmatic software factory look like,
+
+00:00:54.984 --> 00:00:58.144
+and crucially, do teams and
+companies even need one?
+
+00:00:58.144 --> 00:01:02.460
+Today, I tackle these topics, and
+also reach out to ask for your input.
+
+00:01:03.110 --> 00:01:05.735
+Today we cover seven things.
+
+00:01:06.385 --> 00:01:10.117
+One. Software factories, nineteen
+sixties to twenty twenty.
+
+00:01:10.117 --> 00:01:14.987
+The idea of building a “reliable machine”
+to produce software in predictable,
+
+00:01:14.987 --> 00:01:17.897
+cost-effective ways has
+been tried many times.
+
+00:01:17.897 --> 00:01:22.210
+The world’s first “Software Factory”
+was built and abandoned in nineteen
+
+00:01:22.210 --> 00:01:23.210
+seventy-six.
+
+00:01:23.210 --> 00:01:24.695
+By the twenty twenties,
+
+00:01:24.695 --> 00:01:30.119
+modern C I slash C D and testing systems
+were pretty close to the “software factory”
+
+00:01:30.119 --> 00:01:32.185
+goals of the nineteen seventies.
+
+00:01:32.835 --> 00:01:36.822
+Two. Early twenty twenty-six:
+Ralph loops and loop engineering.
+
+00:01:36.822 --> 00:01:39.987
+AI agents became competent
+coders early this year,
+
+00:01:39.987 --> 00:01:44.734
+and the focus was on long-running loops
+and “loop engineering,” which was a
+
+00:01:44.734 --> 00:01:45.810
+short-lived term.
+
+00:01:46.460 --> 00:01:50.802
+Three. Everywhere at once: software
+factories since mid twenty twenty-six.
+
+00:01:50.802 --> 00:01:55.026
+Since the middle of the year, companies
+like OpenAI, Ramp, Stripe, Uber,
+
+00:01:55.026 --> 00:01:59.720
+and many others have built and shared
+details of their own “software factories”,
+
+00:01:59.720 --> 00:02:04.235
+all of which have added agentic systems in
+various parts of the software development
+
+00:02:04.235 --> 00:02:05.235
+lifecycle.
+
+00:02:05.885 --> 00:02:08.744
+Four. Vendors start selling
+software factories.
+
+00:02:08.744 --> 00:02:12.029
+Vendors like Factory and Warp
+are selling opinionated,
+
+00:02:12.029 --> 00:02:16.652
+configurable “software factories.” Teams
+adopting them need to do a bunch of
+
+00:02:16.652 --> 00:02:19.085
+customization before they’re good to go.
+
+00:02:19.085 --> 00:02:23.919
+Version control and C I slash C D are
+also part of any “software factory”,
+
+00:02:23.919 --> 00:02:29.144
+so source control and C I slash C D vendors
+will surely start offering “software
+
+00:02:29.144 --> 00:02:32.410
+factory” components, like
+Entire does with Trails.
+
+00:02:33.060 --> 00:02:34.060
+Five.
+
+00:02:34.060 --> 00:02:36.453
+What if there is no “software
+factory?” Lauren Tan,
+
+00:02:36.453 --> 00:02:38.998
+the most prolific contributor to Grok Bot,
+
+00:02:38.998 --> 00:02:42.998
+explains how her team got to ten
+thousand pull requests per month.
+
+00:02:42.998 --> 00:02:47.906
+It was with engineering rigor, static
+analysis, verification, and formal methods.
+
+00:02:47.906 --> 00:02:51.360
+She says the “software factory”
+phrase should be retired.
+
+00:02:52.010 --> 00:02:54.558
+Six. Should you build a software factory?
+
+00:02:54.558 --> 00:02:59.466
+A good way to get automation to do things
+like generating bugfixes is by adding
+
+00:02:59.466 --> 00:03:02.635
+“dark loops,” instead of
+building a “dark factory.”
+
+00:03:03.285 --> 00:03:06.762
+Seven. Ignore the “factory”
+and focus on good engineering?
+
+00:03:06.762 --> 00:03:11.499
+The “software factory” fell out of fashion
+in the nineteen seventies when focus
+
+00:03:11.499 --> 00:03:16.535
+shifted onto good engineering practices.
+Something similar could happen again today.
+
+00:03:21.145 --> 00:03:24.198
+As a phrase, “software
+factory” is not so novel.
+
+00:03:24.198 --> 00:03:29.095
+It’s existed for decades, although it
+was never so high profile as right now.
+
+00:03:29.745 --> 00:03:34.524
+The earliest known mention of “software
+factory” dates from nineteen sixty-eight,
+
+00:03:34.524 --> 00:03:36.706
+and the computer scientist Bob Bemer,
+
+00:03:36.706 --> 00:03:41.370
+who wrote the paper “The economics of
+software production” in which he coined the
+
+00:03:41.370 --> 00:03:42.370
+term. He wrote:
+
+00:03:43.020 --> 00:03:47.846
+“A software factory should be a programming
+environment residing upon and controlled
+
+00:03:47.846 --> 00:03:48.846
+by a computer.
+
+00:03:48.846 --> 00:03:50.095
+Program construction,
+
+00:03:50.095 --> 00:03:54.078
+checkout and usage should be done
+entirely within this environment,
+
+00:03:54.078 --> 00:03:57.170
+and by using the tools
+contained in the environment.
+
+00:03:57.820 --> 00:04:01.966
+A factory has measures and controls
+for productivity and quality.
+
+00:04:01.966 --> 00:04:05.410
+Financial records are kept
+for costing and scheduling.
+
+00:04:05.410 --> 00:04:09.045
+Thus, management is able to
+estimate from previous data.”
+
+00:04:09.695 --> 00:04:12.691
+Bemer suggested his
+employer, General Electric,
+
+00:04:12.691 --> 00:04:17.409
+develop a software factory to reduce
+the variability of human programmers.
+
+00:04:17.409 --> 00:04:21.808
+He recommended building standardized
+tools and controls; for example,
+
+00:04:21.808 --> 00:04:26.909
+collecting data about efficiency and using
+historical data to estimate costs and
+
+00:04:26.909 --> 00:04:28.120
+scheduling details.
+
+00:04:28.120 --> 00:04:32.949
+Basically, Bemer advocated for better
+tools for both programmers and managers,
+
+00:04:32.949 --> 00:04:35.921
+and a more standardized
+way to develop software.
+
+00:04:35.921 --> 00:04:40.008
+General Electric exited the computer
+business in nineteen seventy,
+
+00:04:40.008 --> 00:04:42.670
+so Bemer’s vision never
+came to pass there.
+
+00:04:43.320 --> 00:04:48.018
+A few months after Bemer’s mention of
+“software factories,” Douglas McIlroy,
+
+00:04:48.018 --> 00:04:49.872
+a programmer and Unix pioneer,
+
+00:04:49.872 --> 00:04:54.508
+gave a talk at the NATO Software
+Engineering Conference in October nineteen
+
+00:04:54.508 --> 00:04:57.970
+sixty-eight, titled “Mass-Produced
+Software Components”.
+
+00:04:57.970 --> 00:05:02.678
+He took inspiration from the construction
+industry to suggest dividing software
+
+00:05:02.678 --> 00:05:06.672
+programs into modules, then offering
+the modules as final products.
+
+00:05:06.672 --> 00:05:09.532
+He suggested having a
+“factory” produce modules,
+
+00:05:09.532 --> 00:05:12.870
+which were building blocks to
+be used to build programs.
+
+00:05:12.870 --> 00:05:17.786
+McIlroy suggested that companies producing
+modules could sell them to customers who
+
+00:05:17.786 --> 00:05:20.215
+picked and chose the modules they wanted.
+
+00:05:20.215 --> 00:05:24.420
+The reception to McIlroy’s idea was
+mixed, and it encountered pushback.
+
+00:05:25.070 --> 00:05:26.770
+First, reusability concerns.
+
+00:05:26.770 --> 00:05:31.444
+It looked tricky to create program modules
+that would be easy to reuse across
+
+00:05:31.444 --> 00:05:35.268
+different mainframe computers
+without constraining programmers.
+
+00:05:35.268 --> 00:05:40.245
+Remember, this was nineteen sixty-eight,
+long before microprocessors were a thing.
+
+00:05:40.895 --> 00:05:43.172
+Second, a lack of abstraction layers.
+
+00:05:43.172 --> 00:05:48.278
+In nineteen sixty-eight, most software was
+built in machine-specific Assembly code,
+
+00:05:48.278 --> 00:05:51.970
+and depended on the specific
+characteristics of the machine.
+
+00:05:52.620 --> 00:05:57.221
+In nineteen sixty-eight, the software
+factory was an idea far from reality,
+
+00:05:57.221 --> 00:06:00.717
+but that changed by the middle
+of the nineteen seventies,
+
+00:06:00.717 --> 00:06:04.520
+with the first “software factories”
+built in Japan and the US.
+
+00:06:09.130 --> 00:06:14.168
+The Japanese company Hitachi built the
+first-ever “software factory” and it worked
+
+00:06:14.168 --> 00:06:19.205
+surprisingly well, when the focus was on
+development practices and not automation.
+
+00:06:19.205 --> 00:06:22.963
+Hitachi wanted to create a software
+factory for a few reasons:
+
+00:06:22.963 --> 00:06:27.569
+a shortage of programmers in Japan,
+customer complaints about software bugs,
+
+00:06:27.569 --> 00:06:31.630
+and corporate bureaucrats seeking
+more control over software costs.
+
+00:06:32.280 --> 00:06:37.188
+Hitachi went ahead with a series of
+standardizations in how to design programs,
+
+00:06:37.188 --> 00:06:40.480
+and introduced training for
+programmers and managers.
+
+00:06:41.130 --> 00:06:45.919
+Training up programmers to follow “standard”
+practices worked surprisingly well.
+
+00:06:45.919 --> 00:06:50.589
+By nineteen seventy-four, only seven
+percent of projects were behind schedule,
+
+00:06:50.589 --> 00:06:53.762
+compared to seventy-four
+percent in nineteen seventy.
+
+00:06:53.762 --> 00:06:56.815
+That is a circa ten times
+improvement, if you will.
+
+00:06:56.815 --> 00:06:59.030
+All without much focus on automation.
+
+00:06:59.680 --> 00:07:04.243
+Then, in the late seventies, Hitachi
+started to invest in tools for design,
+
+00:07:04.243 --> 00:07:06.616
+documentation, and production controls.
+
+00:07:06.616 --> 00:07:10.448
+Interestingly, this investment
+did not decrease project delays.
+
+00:07:10.448 --> 00:07:13.734
+Between nineteen seventy-six
+and nineteen eighty-five,
+
+00:07:13.734 --> 00:07:17.905
+the rate of late projects consistently
+hovered at around thirteen to nineteen
+
+00:07:17.905 --> 00:07:18.905
+percent.
+
+00:07:18.905 --> 00:07:23.513
+That is still a considerable improvement
+from the seventy-four percent in nineteen
+
+00:07:23.513 --> 00:07:28.120
+seventy, but not as good as the seven
+percent delay rate in nineteen seventy-four.
+
+00:07:28.120 --> 00:07:32.784
+It feels like Hitachi got close to “cracking”
+the truism that software projects are
+
+00:07:32.784 --> 00:07:37.055
+always late, mostly by training up its
+programming and management workforce.
+
+00:07:37.705 --> 00:07:41.232
+The first “software factory”
+in the US was built at SDC.
+
+00:07:41.232 --> 00:07:46.036
+System Development Corporation was a
+government contractor which went public in
+
+00:07:46.036 --> 00:07:47.070
+nineteen seventy,
+
+00:07:47.070 --> 00:07:51.813
+and it created and copyrighted the
+“Software Factory.” From the paper “Factory
+
+00:07:51.813 --> 00:07:56.130
+Concepts and Practices in Software
+Development” by Michael A. Cusumano:
+
+00:07:56.780 --> 00:08:01.556
+“SDC engineers constructed a detailed
+factory plan that consisted of three
+
+00:08:01.556 --> 00:08:03.881
+elements: an integrated set of tools;
+
+00:08:03.881 --> 00:08:08.280
+standardized procedures and management
+policies for program design and
+
+00:08:08.280 --> 00:08:13.244
+implementation; and a matrix organization,
+separating high-level system design,
+
+00:08:13.244 --> 00:08:17.580
+at customer sites, from program
+development, at the Software Factory.
+
+00:08:18.230 --> 00:08:21.085
+The first site to utilize
+the factory system,
+
+00:08:21.085 --> 00:08:26.161
+which SDC copyrighted under the name
+“The Software Factory,” was a facility of
+
+00:08:26.161 --> 00:08:29.905
+about two hundred programmers
+in Santa Monica, California.”
+
+00:08:30.555 --> 00:08:34.729
+This “Software Factory” was built
+from nineteen seventy-six to nineteen
+
+00:08:34.729 --> 00:08:37.256
+seventy-eight and was
+initially successful.
+
+00:08:37.256 --> 00:08:41.077
+Ten projects went through this
+factory and nine finished on time.
+
+00:08:41.077 --> 00:08:43.605
+But the tenth “broke”
+the software factory.
+
+00:08:44.255 --> 00:08:48.844
+The Los Angeles Police Department arrived
+with very different requirements.
+
+00:08:48.844 --> 00:08:53.922
+Engineers had little police-domain knowledge,
+and the project ran into scope creep,
+
+00:08:53.922 --> 00:08:56.430
+rendering the “Software Factory” useless.
+
+00:08:56.430 --> 00:09:00.694
+The requirements analysis alone of
+the police project took two years,
+
+00:09:00.694 --> 00:09:03.599
+and by the time the
+specification was complete,
+
+00:09:03.599 --> 00:09:06.380
+the Software Factory’s
+hardware was outdated.
+
+00:09:07.030 --> 00:09:12.172
+SDC retired the “centralized Software
+Factory” idea and went back to dedicated
+
+00:09:12.172 --> 00:09:14.421
+engineering teams solving problems.
+
+00:09:14.421 --> 00:09:18.855
+This is how it shipped the project
+that broke its “Software Factory”.
+
+00:09:18.855 --> 00:09:20.655
+Again from Cusumano’s paper:
+
+00:09:21.305 --> 00:09:23.167
+“To complete the police system,
+
+00:09:23.167 --> 00:09:28.212
+SDC reverted to its former job-shop
+structure and created a dedicated project team
+
+00:09:28.212 --> 00:09:29.954
+of the best people available.
+
+00:09:29.954 --> 00:09:34.758
+This group finished the specifications as
+well as built and tested the software.
+
+00:09:34.758 --> 00:09:37.701
+Future jobs also went back
+to the project system,
+
+00:09:37.701 --> 00:09:41.605
+rather than using the factory
+structure for program development.”
+
+00:09:42.255 --> 00:09:47.145
+Until the nineteen nineties, “software
+factory” systems struggled to deliver,
+
+00:09:47.145 --> 00:09:52.162
+and what worked best was using sensible
+engineering practices to ship software.
+
+00:09:52.162 --> 00:09:55.655
+Cusumano summarized his
+research on software factories:
+
+00:09:56.305 --> 00:10:01.030
+“Every firm attempting to introduce
+factory concepts and practices encountered
+
+00:10:01.030 --> 00:10:02.030
+problems.
+
+00:10:02.680 --> 00:10:07.731
+IBM found it difficult both to coordinate
+and standardize programming centers
+
+00:10:07.731 --> 00:10:09.458
+dispersed around the world,
+
+00:10:09.458 --> 00:10:14.190
+as well as to manage large facilities
+with thousands of software personnel
+
+00:10:14.190 --> 00:10:15.980
+centralized in one location.
+
+00:10:16.630 --> 00:10:21.657
+SDC disbanded its software factories
+after systems engineers had difficulty
+
+00:10:21.657 --> 00:10:25.247
+specifying the requirements
+of unfamiliar applications.
+
+00:10:25.247 --> 00:10:29.164
+Instead, it moved its systems
+engineers closer to customers,
+
+00:10:29.164 --> 00:10:31.580
+so they could understand them better.
+
+00:10:32.230 --> 00:10:34.322
+In the early nineteen seventies,
+
+00:10:34.322 --> 00:10:39.553
+Hitachi failed to reuse components or
+introduce one standard methodology for all
+
+00:10:39.553 --> 00:10:40.730
+types of software.
+
+00:10:41.380 --> 00:10:44.717
+Other Japanese companies
+had similar experiences.
+
+00:10:44.717 --> 00:10:50.233
+Fujitsu gradually modified its applications
+factory organization to allow factory
+
+00:10:50.233 --> 00:10:52.480
+personnel to do more design work.
+
+00:10:52.480 --> 00:10:53.480
+Even Toshiba,
+
+00:10:53.480 --> 00:10:58.373
+which located process research and development
+for software next to its factory and
+
+00:10:58.373 --> 00:11:01.381
+focused on a relatively
+narrow range of products,
+
+00:11:01.381 --> 00:11:06.230
+had to tolerate variations in practices
+and needs among different departments.”
+
+00:11:10.490 --> 00:11:12.156
+Fast forward a few decades,
+
+00:11:12.156 --> 00:11:16.168
+and software production had finally
+“grown up.” By twenty twenty,
+
+00:11:16.168 --> 00:11:21.105
+things like automated testing, continuous
+integration and continuous deployment,
+
+00:11:21.105 --> 00:11:25.240
+and many other techniques were
+common across Big Tech and startups.
+
+00:11:25.240 --> 00:11:30.440
+A twenty eighteen report by the US
+Department of Defense analyzed the state of
+
+00:11:30.440 --> 00:11:32.640
+“software factories” at the time:
+
+00:11:33.290 --> 00:11:37.682
+“Modern commercial software development
+best practices use software factories,
+
+00:11:37.682 --> 00:11:41.905
+which are a set of software tools that
+programmers use to write their code,
+
+00:11:41.905 --> 00:11:44.496
+confirm it meets style
+and other requirements,
+
+00:11:44.496 --> 00:11:49.000
+collaborate with other members of the
+programming team, and automatically build,
+
+00:11:49.000 --> 00:11:50.915
+test, and document their progress.
+
+00:11:50.915 --> 00:11:55.990
+This allows teams of programmers to do
+iterative development with frequent feedback
+
+00:11:55.990 --> 00:11:56.990
+from users.
+
+00:11:56.990 --> 00:11:57.990
+Additionally,
+
+00:11:57.990 --> 00:12:02.301
+a number of new tools and techniques are
+being utilized by the commercial sector,
+
+00:12:02.301 --> 00:12:04.053
+including: automation at scale;
+
+00:12:04.053 --> 00:12:07.330
+continuous development throughout
+the life of the product;
+
+00:12:07.330 --> 00:12:12.077
+increased and cheaper computing power;
+static, dynamic, and fuzz testing techniques,
+
+00:12:12.077 --> 00:12:16.315
+which have allowed substantial automated
+software testing; and open source,
+
+00:12:16.315 --> 00:12:20.948
+which leverages a larger community of
+developers to create reusable components and
+
+00:12:20.948 --> 00:12:21.965
+development tools.
+
+00:12:22.615 --> 00:12:27.476
+These advances allow software production
+and sustainment to be done rapidly and
+
+00:12:27.476 --> 00:12:31.537
+continuously, enabling greater
+flexibility as requirements change.
+
+00:12:31.537 --> 00:12:36.460
+Harnessing these techniques and practices
+has yielded results in many commercial
+
+00:12:36.460 --> 00:12:40.890
+areas, from mobile and web technologies
+to banking, finance, and trade.”
+
+00:12:41.540 --> 00:12:42.540
+Personally,
+
+00:12:42.540 --> 00:12:47.298
+I don’t recall anyone working in tech
+referring to C I slash C D and testing as
+
+00:12:47.298 --> 00:12:49.473
+“software factories” at that time.
+
+00:12:49.473 --> 00:12:54.783
+Perhaps the Department of Defense viewed
+the engineering rigor involved in building
+
+00:12:54.783 --> 00:12:57.790
+software as equivalent
+to a “software factory”.
+
+00:12:57.790 --> 00:13:00.607
+Then in around twenty
+twenty-two, AI emerged,
+
+00:13:00.607 --> 00:13:03.110
+and since then the term has spread fast,
+
+00:13:03.110 --> 00:13:06.115
+as AI-powered ways to
+build software were named.
+
+00:13:10.725 --> 00:13:15.183
+I started to encounter “software factory”
+more when AI models got very good at
+
+00:13:15.183 --> 00:13:16.183
+writing code,
+
+00:13:16.183 --> 00:13:20.442
+and devs started to run several
+parallel agents when building software.
+
+00:13:20.442 --> 00:13:25.001
+Suddenly, as an engineer with several
+agents, you felt like their “manager”,
+
+00:13:25.001 --> 00:13:28.000
+and it got difficult to
+keep up with each session.
+
+00:13:28.000 --> 00:13:33.339
+From there, it’s a logical next step to ask
+if agents can verify each other’s work,
+
+00:13:33.339 --> 00:13:38.000
+and do “autonomous” work producing software
+while the human engineer is away or
+
+00:13:38.000 --> 00:13:39.000
+sleeping.
+
+00:13:39.650 --> 00:13:44.722
+The idea of “AI agents building software
+by themselves” started with Ralph loops.
+
+00:13:44.722 --> 00:13:46.349
+In mid twenty twenty-five,
+
+00:13:46.349 --> 00:13:51.546
+software engineer Geoffrey Huntley published
+“Ralph Wiggum as a software engineer”.
+
+00:13:51.546 --> 00:13:53.675
+From my loop engineering deepdive:
+
+00:13:54.325 --> 00:13:59.421
+The “Ralph Wiggum loop” references the
+naive son of the local police chief in The
+
+00:13:59.421 --> 00:14:02.818
+Simpsons, who is extremely
+eager to always be helpful.
+
+00:14:02.818 --> 00:14:03.818
+In engineering,
+
+00:14:03.818 --> 00:14:08.480
+“Ralph” is intended to continuously
+nudge the agent in the right direction.
+
+00:14:08.480 --> 00:14:09.675
+Geoff described it:
+
+00:14:10.325 --> 00:14:14.775
+“Ralph is a technique. In its
+purest form, Ralph is a Bash loop.”
+
+00:14:15.425 --> 00:14:20.100
+That loop simply feeds the same prompt
+file to the coding agent, over and over,
+
+00:14:20.100 --> 00:14:21.100
+forever.
+
+00:14:21.750 --> 00:14:26.084
+“Ralph can replace the majority of
+outsourcing at most companies for greenfield
+
+00:14:26.084 --> 00:14:27.084
+projects.
+
+00:14:27.084 --> 00:14:28.084
+It has defects,
+
+00:14:28.084 --> 00:14:32.600
+but these are identifiable and resolvable
+through various styles of prompts.
+
+00:14:33.250 --> 00:14:35.019
+That’s the beauty of Ralph.
+
+00:14:35.019 --> 00:14:39.475
+The technique is deterministically
+bad in a nondeterministic world.”
+
+00:14:40.125 --> 00:14:43.052
+The article expands on the
+idea of the Ralph loop.
+
+00:14:43.052 --> 00:14:47.266
+Start the agent with a prompt that
+captures the task and defines a goal.
+
+00:14:47.266 --> 00:14:51.831
+Create a plan of work, each item with a
+success criteria. Then start the loop.
+
+00:14:51.831 --> 00:14:56.397
+Take one item per loop. When the agent
+is done, check if the goal is achieved.
+
+00:14:56.397 --> 00:14:59.850
+If not, start the agent again,
+with a clear context window.
+
+00:14:59.850 --> 00:15:04.650
+And start loops if needed, spawning
+subagents as and when necessary.
+
+00:15:05.300 --> 00:15:08.634
+This Ralph method blew up
+at the start of this year,
+
+00:15:08.634 --> 00:15:11.391
+when very capable coding
+AI models arrived,
+
+00:15:11.391 --> 00:15:15.238
+starting with Opus four point
+five and GPT five point two.
+
+00:15:15.238 --> 00:15:19.085
+These made it very easy to give
+AI agents an ambitious task,
+
+00:15:19.085 --> 00:15:24.150
+have a “main” agent make a plan, and then
+let sub-agents implement parts of it.
+
+00:15:24.800 --> 00:15:28.802
+“Loop engineering” was a buzzword
+for a few months earlier this year,
+
+00:15:28.802 --> 00:15:30.195
+and I covered the trend,
+
+00:15:30.195 --> 00:15:33.965
+which may have been kicked off by
+a tweet from Peter Steinberger,
+
+00:15:33.965 --> 00:15:35.125
+creator of OpenClaw.
+
+00:15:35.775 --> 00:15:41.700
+But as quickly as loop engineering emerged,
+it was gone. As I reported a bit later:
+
+00:15:42.350 --> 00:15:46.877
+“The reason “loop engineering” no longer
+matters for most devs is because AI
+
+00:15:46.877 --> 00:15:50.808
+harnesses are very quick in
+“one-shotting” more complex workflows.
+
+00:15:50.808 --> 00:15:51.808
+A year ago,
+
+00:15:51.808 --> 00:15:56.348
+it took a thirty-minute read by Geoffrey
+Huntley to understand the theory of Ralph
+
+00:15:56.348 --> 00:16:00.875
+loops, and devs spent hours putting
+together their own looping environments.
+
+00:16:00.875 --> 00:16:02.575
+Then, Codex, Claude Code,
+
+00:16:02.575 --> 00:16:07.625
+and other AI harnesses built this functionality
+and abstracted it behind a simple
+
+00:16:07.625 --> 00:16:08.625
+command.
+
+00:16:09.275 --> 00:16:11.723
+So now, all complexity has been removed,
+
+00:16:11.723 --> 00:16:16.557
+and most devs no longer need to know much
+about looping or playing with context
+
+00:16:16.557 --> 00:16:18.698
+windows, unless building a harness,
+
+00:16:18.698 --> 00:16:22.125
+or needing to build a similar
+infra piece from scratch.”
+
+00:16:26.735 --> 00:16:28.610
+On the first day of this year,
+
+00:16:28.610 --> 00:16:33.672
+Steve Yegge’s “Gas Town” experiment with
+AI agent orchestration at scale launched
+
+00:16:33.672 --> 00:16:35.485
+and started gaining momentum.
+
+00:16:35.485 --> 00:16:38.860
+It was an early effort to
+make an AI software factory,
+
+00:16:38.860 --> 00:16:42.985
+as he described the “new take on
+the IDE for twenty twenty-six”.
+
+00:16:43.635 --> 00:16:48.785
+From the middle of this year, the “dark
+factory concept” started gaining traction.
+
+00:16:48.785 --> 00:16:49.939
+In July, Dex Horthy,
+
+00:16:49.939 --> 00:16:54.672
+the engineer who coined “context engineering,”
+joined me on the Pragmatic Engineer
+
+00:16:54.672 --> 00:16:56.923
+podcast and discussed “dark factories”,
+
+00:16:56.923 --> 00:17:00.559
+and how he spent much of the
+previous year trying to build one,
+
+00:17:00.559 --> 00:17:05.407
+which had worked for a few months until the
+codebase got so complex that it could no
+
+00:17:05.407 --> 00:17:08.235
+longer be understood and
+bugs could not be fixed.
+
+00:17:08.235 --> 00:17:11.435
+So he threw it away. In Dex’s words:
+
+00:17:12.085 --> 00:17:16.749
+“The dark factory comes from this idea that
+there are factories where everything is
+
+00:17:16.749 --> 00:17:17.873
+automated by robots.
+
+00:17:17.873 --> 00:17:21.806
+You can imagine a car factory where
+it’s all robots building the cars,
+
+00:17:21.806 --> 00:17:24.784
+and they don’t have lights
+because there’s no humans.
+
+00:17:24.784 --> 00:17:25.784
+So,
+
+00:17:25.784 --> 00:17:29.560
+it will be a fully automated software
+factory where there would be no human input.
+
+00:17:30.210 --> 00:17:33.959
+In the micro, you can have many
+loops that are “dark.” For example,
+
+00:17:33.959 --> 00:17:36.812
+if the code review agent
+comes back with a problem,
+
+00:17:36.812 --> 00:17:41.065
+you loop that back to the builder agent,
+and fix it. And that’s a dark loop.
+
+00:17:41.065 --> 00:17:43.135
+You don’t need a human loop for that.
+
+00:17:43.785 --> 00:17:47.635
+But the full dark factory
+where you don’t read any code.
+
+00:17:48.285 --> 00:17:52.504
+Us engineers, we feel pretty threatened
+when someone says “all right,
+
+00:17:52.504 --> 00:17:56.540
+we just want to have zero engineers.”
+If they have zero engineers,
+
+00:17:56.540 --> 00:17:58.435
+neither of us could work there!
+
+00:17:59.085 --> 00:18:02.652
+But the “token smarter” approach
+is to keep humans in the loop:
+
+00:18:02.652 --> 00:18:06.671
+let’s keep adding value and figure
+out which parts are not as relevant.
+
+00:18:06.671 --> 00:18:09.728
+And so one developer can
+probably do more than before.
+
+00:18:09.728 --> 00:18:11.710
+And the lights are on in a factory.
+
+00:18:12.360 --> 00:18:16.479
+AI can write your code, but it can
+also write your specs and P R Ds.
+
+00:18:16.479 --> 00:18:19.265
+But the same rule is
+always slop in, slop out.
+
+00:18:19.265 --> 00:18:22.960
+If you outsource your thinking,
+you’re going to get garbage.”
+
+00:18:23.610 --> 00:18:25.368
+From the middle of this year,
+
+00:18:25.368 --> 00:18:30.401
+several startups and AI labs started building
+their own “software factories.” These
+
+00:18:30.401 --> 00:18:35.494
+were a series of agentic software development
+tools that plugged into their software
+
+00:18:35.494 --> 00:18:40.042
+development processes right next to,
+or even inside of, the coding harness,
+
+00:18:40.042 --> 00:18:42.710
+C I slash C D, and
+observability monitoring.
+
+00:18:42.710 --> 00:18:47.940
+The original article shows diagrams of
+OpenAI’s version and of Ramp’s version,
+
+00:18:47.940 --> 00:18:49.885
+which have many similarities.
+
+00:18:50.535 --> 00:18:53.691
+Many companies have similar
+“software factories”.
+
+00:18:53.691 --> 00:18:58.715
+Uber, Stripe, Monzo and others have built
+systems like cloud coding harnesses,
+
+00:18:58.715 --> 00:19:03.932
+custom AI code review tools, agentic
+production monitoring, and “AI SRE” tools.
+
+00:19:03.932 --> 00:19:09.085
+Dex Horthy also summarized many of these
+software factories in a single diagram.
+
+00:19:09.735 --> 00:19:13.934
+But is it truly a new realization
+of the “software factory” concept,
+
+00:19:13.934 --> 00:19:16.096
+or just improved developer tooling?
+
+00:19:16.096 --> 00:19:20.974
+Looking closely, what I found was superior
+tooling and more automation options.
+
+00:19:20.974 --> 00:19:26.162
+Cloud coding harnesses made it easy for devs
+and agents to make code changes without
+
+00:19:26.162 --> 00:19:27.335
+local environments.
+
+00:19:27.335 --> 00:19:32.068
+AI code review tools offer additional
+“safety nets” with thorough code reviews,
+
+00:19:32.068 --> 00:19:35.123
+although we know code review
+cannot catch all bugs.
+
+00:19:35.123 --> 00:19:39.077
+There are testing improvements,
+like Ramp’s review agent, Inspect,
+
+00:19:39.077 --> 00:19:41.353
+creating narrated videos of U I fixes.
+
+00:19:41.353 --> 00:19:44.289
+There are agentic automations
+for deploying code,
+
+00:19:44.289 --> 00:19:46.685
+and automated rollouts of feature flags.
+
+00:19:46.685 --> 00:19:49.835
+There is agentic monitoring
+of production logs.
+
+00:19:49.835 --> 00:19:52.985
+And there are AI helpers
+for oncall management.
+
+00:19:53.635 --> 00:19:56.203
+What I saw was improved developer tooling,
+
+00:19:56.203 --> 00:20:01.316
+which is impressive in itself and results
+in a lot more code generated by AI agents,
+
+00:20:01.316 --> 00:20:02.316
+and much faster.
+
+00:20:02.316 --> 00:20:05.618
+This means there’s a lot more
+code for devs to review,
+
+00:20:05.618 --> 00:20:08.674
+and makes human code review
+look like it’s doomed.
+
+00:20:08.674 --> 00:20:13.360
+There’s renewed appetite for formal
+verification approaches to verify the output of
+
+00:20:13.360 --> 00:20:14.360
+AI agents.
+
+00:20:18.970 --> 00:20:23.918
+The question of how real or otherwise
+“software factories” are is complicated by the
+
+00:20:23.918 --> 00:20:27.570
+fact that vendors have started
+selling products with the name.
+
+00:20:29.220 --> 00:20:31.820
+Thank you for listening. Goodbye.
