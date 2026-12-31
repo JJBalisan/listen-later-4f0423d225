@@ -1326,5 +1326,23 @@
     "vtt": "audio/ep089.vtt",
     "link": "https://elicit.com/blog/scaling-grantmaking",
     "cover": "covers/ep089.jpg"
+  },
+  {
+    "no": 90,
+    "guid": "listen-later-ep090",
+    "date": "2026-12-31",
+    "title": "Three Experiences I Didn\u2019t Learn Anything From",
+    "summary": "The author argues that travel, psychedelics, and having children, each said to bring deep revelations, taught him little, though each had one small exception. The last exception, about parenting, ends on a Lawrence of Arabia joke.",
+    "file": "audio/ep090.mp3",
+    "bytes": 3433547,
+    "duration": "00:09:27",
+    "published": "2026-12-31T21:30:47Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep090.chapters.json",
+    "transcript": "audio/ep090.transcript.html",
+    "vtt": "audio/ep090.vtt",
+    "link": "https://www.astralcodexten.com/p/three-experiences-i-didnt-learn-anything",
+    "cover": "covers/ep090.jpg"
   }
 ]
