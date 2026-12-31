@@ -1182,5 +1182,23 @@
     "vtt": "audio/ep081.vtt",
     "link": "https://www.astralcodexten.com/p/vox-populi-68-vox-dei",
     "cover": "covers/ep081.jpg"
+  },
+  {
+    "no": 82,
+    "guid": "listen-later-ep082",
+    "date": "2026-12-31",
+    "title": "Feeld Raw 2026: Role Play is our Kink of the Year",
+    "summary": "Feeld's annual data report describes the desires, identities and connections that shaped its members' year, with role play named kink of the year, and predicts that niche interests will move into the mainstream in twenty twenty-seven.",
+    "file": "audio/ep082.mp3",
+    "bytes": 2176988,
+    "duration": "00:05:58",
+    "published": "2026-12-31T20:52:48Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep082.chapters.json",
+    "transcript": "audio/ep082.transcript.html",
+    "vtt": "audio/ep082.vtt",
+    "link": "https://feeld.co/feeld-raw/feeld-raw-2026?abExternalOpen=true",
+    "cover": "covers/ep082.jpg"
   }
 ]

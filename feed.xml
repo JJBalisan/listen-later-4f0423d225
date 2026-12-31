@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
     <description>Pages, articles and papers JJ saved to hear later, cleaned up for listening and read aloud by a synthetic voice.</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:49:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:52:48 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/listen-later-4f0423d225/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -21,6 +21,22 @@
     <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg</url><title>Tab Closed</title><link>https://jjbalisan.github.io/listen-later-4f0423d225/</link></image>
     <itunes:category text="Education"/>
+    <item>
+      <title>Feeld Raw 2026: Role Play is our Kink of the Year</title>
+      <description>Feeld's annual data report describes the desires, identities and connections that shaped its members' year, with role play named kink of the year, and predicts that niche interests will move into the mainstream in twenty twenty-seven. Music: “Hop” by Monplaisir (CC0).</description>
+      <itunes:summary>Feeld's annual data report describes the desires, identities and connections that shaped its members' year, with role play named kink of the year, and predicts that niche interests will move into the mainstream in twenty twenty-seven. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 20:52:48 +0000</pubDate>
+      <guid isPermaLink="false">listen-later-ep082</guid>
+      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep082.mp3" length="2176988" type="audio/mpeg"/>
+      <itunes:duration>00:05:58</itunes:duration>
+      <itunes:episode>82</itunes:episode>
+      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep082.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://feeld.co/feeld-raw/feeld-raw-2026?abExternalOpen=true</link>
+      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep082.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep082.transcript.html" type="text/html"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep082.vtt" type="text/vtt"/>
+    </item>
     <item>
       <title>Vox Populi 68% Vox Dei</title>
       <description>The author tests whether majority opinion is good evidence of truth by checking old Gallup polls against what is now known, finding majorities right more often than chance, and then argues that global opinion on AI undercuts the idea that Americans' negative sentiment is a strong argument against it. Music: “Hop” by Monplaisir (CC0).</description>
