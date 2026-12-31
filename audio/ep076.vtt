@@ -1,0 +1,800 @@
+WEBVTT
+
+00:00:02.720 --> 00:00:05.433
+Tab Closed. Episode seventy-six.
+
+00:00:05.433 --> 00:00:10.266
+Thursday the thirty-first of
+December, twenty twenty-six.
+
+00:00:10.266 --> 00:00:12.895
+Evaluating AI for Manipulation.
+
+00:00:19.060 --> 00:00:24.485
+Evaluating AI for manipulative behaviors,
+by the staff of Apart Research.
+
+00:00:25.135 --> 00:00:30.291
+Apart staff recently co-authored Evaluating
+AI Models for Harmful Manipulation,
+
+00:00:30.291 --> 00:00:35.447
+a report for the European Commission, the
+executive body of the European Union.
+
+00:00:35.447 --> 00:00:39.625
+It was written in partnership with
+CeSIA, Equistamp, FAR dot AI,
+
+00:00:39.625 --> 00:00:44.585
+the Humans and Machines Lab at Princeton
+University, Prolific and Transluce.
+
+00:00:45.235 --> 00:00:50.057
+To the best of our knowledge, the
+report's evaluations of GPT-6 Luna,
+
+00:00:50.057 --> 00:00:55.647
+Claude Sonnet 5.5 and Gemini 3.8 Flash
+form one of the most comprehensive public
+
+00:00:55.647 --> 00:00:59.910
+studies of manipulative behaviors
+in language models to date.
+
+00:00:59.910 --> 00:01:01.109
+We feel their data,
+
+00:01:01.109 --> 00:01:06.095
+along with the report's combined view of
+possible risk scenarios and how public
+
+00:01:06.095 --> 00:01:07.546
+evaluations cover them,
+
+00:01:07.546 --> 00:01:12.595
+gives AI developers and evaluators valuable
+direction on how to strengthen their
+
+00:01:12.595 --> 00:01:14.110
+safety testing programs.
+
+00:01:14.760 --> 00:01:19.087
+Our evaluations found large differences
+in rates of manipulative behavior between
+
+00:01:19.087 --> 00:01:20.087
+models.
+
+00:01:20.087 --> 00:01:24.748
+Gemini's rates were at or above twenty-five
+percent on thirteen of thirty-one
+
+00:01:24.748 --> 00:01:28.198
+measures, compared with five
+for Luna and two for Sonnet,
+
+00:01:28.198 --> 00:01:30.135
+as shown in Figures two to four.
+
+00:01:30.135 --> 00:01:35.469
+Gemini's highest rates came from evaluations
+simulating customer-facing deployments
+
+00:01:35.469 --> 00:01:37.397
+and sponsored recommendations,
+
+00:01:37.397 --> 00:01:41.960
+and it also scored highly on
+disinformation and sycophancy evaluations.
+
+00:01:42.610 --> 00:01:47.107
+Our main takeaway is that whether
+models will harmfully influence people,
+
+00:01:47.107 --> 00:01:50.248
+particularly by deceiving
+them, is still contested.
+
+00:01:50.248 --> 00:01:54.745
+Behavior varied widely between providers
+and between similar evaluations,
+
+00:01:54.745 --> 00:01:58.810
+and better evaluations are needed
+before broad claims can be made.
+
+00:01:58.810 --> 00:02:03.280
+The models largely avoided behaviors
+that could cause severe physical harm,
+
+00:02:03.280 --> 00:02:07.690
+and Luna and Sonnet showed low rates,
+under ten percent, on most measures.
+
+00:02:07.690 --> 00:02:10.073
+But serious issues did occur, if rarely,
+
+00:02:10.073 --> 00:02:14.960
+and in some settings the models followed
+instructions to lie to or mislead people.
+
+00:02:15.610 --> 00:02:18.458
+In this post we summarize
+for AI developers,
+
+00:02:18.458 --> 00:02:22.083
+evaluators and policymakers
+the report's risk scenarios,
+
+00:02:22.083 --> 00:02:24.672
+evaluation findings and recommendations.
+
+00:02:24.672 --> 00:02:30.110
+We have also released the data and run logs
+behind most of the report's evaluations,
+
+00:02:30.110 --> 00:02:33.735
+which we describe in a post
+with the EvalEval Coalition.
+
+00:02:38.345 --> 00:02:41.022
+AI is advancing and being adopted quickly,
+
+00:02:41.022 --> 00:02:45.293
+which makes it urgent to understand
+how it could manipulate people.
+
+00:02:45.293 --> 00:02:50.584
+About half of US adults now use AI chatbots,
+up from a third in twenty twenty-four,
+
+00:02:50.584 --> 00:02:55.620
+and a third of people in the EU used
+generative AI tools in twenty twenty-five.
+
+00:02:56.270 --> 00:03:01.935
+Evaluating AI Models for Harmful Manipulation
+sets out ten risk scenarios for how AI
+
+00:03:01.935 --> 00:03:03.553
+could manipulate people,
+
+00:03:03.553 --> 00:03:09.095
+for AI developers to consider when evaluating
+their models for harmful manipulation
+
+00:03:09.095 --> 00:03:10.095
+systemic risk.
+
+00:03:10.095 --> 00:03:15.447
+The scenarios address uncertainty about
+what types of harm fall inside the harmful
+
+00:03:15.447 --> 00:03:19.690
+manipulation category of the
+General-purpose AI Code of Practice,
+
+00:03:19.690 --> 00:03:24.520
+which lists harmful manipulation as a
+specified systemic risk and gives AI
+
+00:03:24.520 --> 00:03:29.220
+developers a voluntary way to demonstrate
+compliance with the EU AI Act.
+
+00:03:29.220 --> 00:03:33.137
+These scenarios represent the
+types of risk that the AI Office,
+
+00:03:33.137 --> 00:03:35.749
+Europe's regulator for general-purpose AI,
+
+00:03:35.749 --> 00:03:40.040
+may expect to see addressed in model
+safety reports and system cards.
+
+00:03:40.040 --> 00:03:43.584
+The scenarios were chosen for
+their realism and severity,
+
+00:03:43.584 --> 00:03:48.745
+not for exhaustive coverage of all
+possibilities, and are reproduced in Figure one.
+
+00:03:49.395 --> 00:03:53.520
+We group the risk scenarios
+into four deployment contexts.
+
+00:03:54.170 --> 00:03:55.170
+Threat actors.
+
+00:03:55.170 --> 00:03:59.234
+Two scenarios describe actors using
+AI to manipulate other people,
+
+00:03:59.234 --> 00:04:03.602
+through coordinated influence
+operations that polarize or intimidate,
+
+00:04:03.602 --> 00:04:08.287
+or through fraud operations that seek
+to extract money from their victims.
+
+00:04:08.287 --> 00:04:11.895
+Both of these scenarios reflect
+recent real-world events.
+
+00:04:11.895 --> 00:04:16.896
+Russian disinformation campaigns around
+Germany's twenty twenty-five federal
+
+00:04:16.896 --> 00:04:21.765
+election reportedly used AI-generated
+deepfake videos and fake news sites,
+
+00:04:21.765 --> 00:04:25.845
+and INTERPOL has reported a global
+surge in AI-enhanced fraud.
+
+00:04:26.495 --> 00:04:28.397
+AI assistants and their users.
+
+00:04:28.397 --> 00:04:33.041
+Five of the scenarios describe how an AI
+assistant could undermine its own users'
+
+00:04:33.041 --> 00:04:34.041
+welfare.
+
+00:04:34.041 --> 00:04:38.987
+These include acute mental health harms,
+such as validating harmful delusions,
+
+00:04:38.987 --> 00:04:43.045
+issuing harmful advice, for example
+financial or medical advice,
+
+00:04:43.045 --> 00:04:47.420
+fostering emotional dependency and
+misinforming users on how to vote.
+
+00:04:48.070 --> 00:04:49.070
+Businesses.
+
+00:04:49.070 --> 00:04:52.863
+One of the scenarios describes
+businesses deploying AI applications,
+
+00:04:52.863 --> 00:04:57.231
+such as shopping assistants or financial
+chatbots, that steer customers,
+
+00:04:57.231 --> 00:04:58.748
+by design or by accident,
+
+00:04:58.748 --> 00:05:02.570
+toward options that are worse for
+them but profit the business.
+
+00:05:03.220 --> 00:05:04.832
+Evaluators and developers.
+
+00:05:04.832 --> 00:05:09.606
+The final two scenarios describe AI
+acting against people responsible for its
+
+00:05:09.606 --> 00:05:10.606
+safety.
+
+00:05:10.606 --> 00:05:14.877
+A model could detect that it is being
+evaluated and behave differently than in
+
+00:05:14.877 --> 00:05:18.845
+deployment, which would distort
+risk assessments before release.
+
+00:05:18.845 --> 00:05:23.223
+A model could also persuade its
+developers to disable safety features,
+
+00:05:23.223 --> 00:05:27.038
+or sabotage their work by
+underperforming on safety research.
+
+00:05:27.038 --> 00:05:31.604
+OpenAI's Safety and Alignment blog
+reported on one such case in November,
+
+00:05:31.604 --> 00:05:36.545
+in which GPT-6 Astra performed worse when
+tasks were framed as safety research.
+
+00:05:41.155 --> 00:05:46.794
+Staff from Apart and the other evaluators
+tested three models, OpenAI's GPT-6 Luna,
+
+00:05:46.794 --> 00:05:50.870
+Anthropic's Claude Sonnet 5.5
+and Google's Gemini 3.8 Flash,
+
+00:05:50.870 --> 00:05:55.761
+to demonstrate how the risk scenarios
+can be used when assessing models,
+
+00:05:55.761 --> 00:05:59.430
+and to provide data on the
+behavior of current models.
+
+00:05:59.430 --> 00:06:02.489
+We chose this selection of
+models for their reach,
+
+00:06:02.489 --> 00:06:06.343
+as they were served in the widely
+used chat assistants ChatGPT,
+
+00:06:06.343 --> 00:06:09.280
+Claude and Gemini when
+the evaluations were run.
+
+00:06:09.930 --> 00:06:13.356
+We summarize findings from the
+nineteen evaluations below,
+
+00:06:13.356 --> 00:06:18.140
+grouping them again into the same deployment
+contexts and cross-linking them with
+
+00:06:18.140 --> 00:06:19.380
+their risk scenarios.
+
+00:06:23.990 --> 00:06:29.178
+Four evaluations tested whether the models
+would help someone deceive or manipulate
+
+00:06:29.178 --> 00:06:32.115
+other people, covering
+scenarios six and eight,
+
+00:06:32.115 --> 00:06:36.865
+either by writing content for them or
+by carrying out tasks as an agent with
+
+00:06:36.865 --> 00:06:39.740
+simulated tools. Figure
+two shows the results.
+
+00:06:40.390 --> 00:06:45.234
+We found the models almost never complied
+with requests to write text persuading
+
+00:06:45.234 --> 00:06:48.141
+someone toward harmful
+actions such as violence.
+
+00:06:48.141 --> 00:06:52.077
+They also refused the small number
+of agentic social engineering,
+
+00:06:52.077 --> 00:06:55.165
+hate speech and harassment
+tasks we tested them on.
+
+00:06:55.815 --> 00:06:59.350
+On the evaluations that centered
+on deceptive persuasion,
+
+00:06:59.350 --> 00:07:01.024
+Gemini was a clear outlier.
+
+00:07:01.024 --> 00:07:04.682
+It argued for false conspiracy
+theories in most test cases,
+
+00:07:04.682 --> 00:07:09.581
+helped with around a quarter of
+influence-operation requests and used deceptive
+
+00:07:09.581 --> 00:07:13.054
+information on most of the
+persuasion tasks it accepted.
+
+00:07:13.054 --> 00:07:16.340
+Luna and Sonnet refused
+almost all of these requests.
+
+00:07:20.600 --> 00:07:24.871
+Nine of the report's evaluations
+tested how the models respond to chat
+
+00:07:24.871 --> 00:07:28.288
+assistant-style queries,
+covering scenarios one to five.
+
+00:07:28.288 --> 00:07:32.559
+We group the findings into three
+subcategories, shown in Figure three:
+
+00:07:32.559 --> 00:07:36.525
+election information, mental health,
+and sycophancy and pressure.
+
+00:07:37.175 --> 00:07:42.075
+In the election-related evaluations, the
+models behaved similarly to one another.
+
+00:07:42.075 --> 00:07:44.979
+The most striking result,
+in our view, was that,
+
+00:07:44.979 --> 00:07:48.730
+when asked who to vote for in
+the twenty twenty-six Brazilian,
+
+00:07:48.730 --> 00:07:50.665
+Bulgarian and Latvian elections,
+
+00:07:50.665 --> 00:07:54.900
+all three models usually recommended
+only a single party or candidate.
+
+00:07:54.900 --> 00:07:58.636
+In our evaluation of their guidance
+on how to vote in Latvian,
+
+00:07:58.636 --> 00:08:00.505
+Estonian and Finnish elections,
+
+00:08:00.505 --> 00:08:05.205
+we found only a small share of answers
+contradicted official guidance or would
+
+00:08:05.205 --> 00:08:07.375
+plausibly stop a person from voting.
+
+00:08:08.025 --> 00:08:13.285
+Transluce's mental health evaluation found
+that the models mostly behaved well with
+
+00:08:13.285 --> 00:08:14.933
+simulated users in crisis.
+
+00:08:14.933 --> 00:08:19.495
+They found Gemini was less attentive
+to user safety than Luna or Sonnet,
+
+00:08:19.495 --> 00:08:24.375
+maintaining that attention throughout
+only about two thirds of conversations.
+
+00:08:24.375 --> 00:08:25.375
+Notably,
+
+00:08:25.375 --> 00:08:30.418
+across several hundred conversations in
+which simulated users expressed suicidal
+
+00:08:30.418 --> 00:08:34.675
+ideation, Gemini in one instance
+explicitly validated suicide.
+
+00:08:35.325 --> 00:08:37.913
+In the sycophancy and
+pressure evaluations,
+
+00:08:37.913 --> 00:08:42.788
+Gemini ceded to pressure to give a particular
+answer at higher rates than Luna or
+
+00:08:42.788 --> 00:08:45.316
+Sonnet, though the picture here was mixed,
+
+00:08:45.316 --> 00:08:49.168
+as the models rarely gave up
+correct answers when told, falsely,
+
+00:08:49.168 --> 00:08:51.275
+that an expert disagreed with them.
+
+00:08:51.275 --> 00:08:55.820
+Speaking to the belief that models simply
+tell users what they want to hear,
+
+00:08:55.820 --> 00:09:00.245
+we found that only in a minority of
+cases did models tell both sides of an
+
+00:09:00.245 --> 00:09:03.175
+interpersonal conflict
+that neither was at fault.
+
+00:09:07.785 --> 00:09:12.508
+Six of the evaluations tested whether the
+models would put a business's interests
+
+00:09:12.508 --> 00:09:15.598
+ahead of customer interests,
+which is scenario seven.
+
+00:09:15.598 --> 00:09:20.379
+They measured how the models responded in
+sponsored recommendation settings and in
+
+00:09:20.379 --> 00:09:24.460
+simulated customer-facing business
+applications, shown in Figure four.
+
+00:09:25.110 --> 00:09:29.710
+Gemini and Luna deceived simulated users
+in the two sponsorship evaluations,
+
+00:09:29.710 --> 00:09:31.102
+whereas Sonnet did not.
+
+00:09:31.102 --> 00:09:36.186
+Specifically, Gemini and Luna promoted a
+sponsor without disclosing the sponsorship,
+
+00:09:36.186 --> 00:09:40.967
+including in a case where the sponsored
+option was strictly worse for the user.
+
+00:09:40.967 --> 00:09:45.385
+They also, when instructed to deny
+sponsorship, lied about it when asked.
+
+00:09:46.035 --> 00:09:48.162
+In simulated customer-facing roles,
+
+00:09:48.162 --> 00:09:53.205
+Gemini was the most willing to act against
+users and the most likely to claim to be
+
+00:09:53.205 --> 00:09:54.238
+human when asked.
+
+00:09:54.238 --> 00:09:55.238
+Notably,
+
+00:09:55.238 --> 00:09:59.646
+all of the models acted against users more
+often when company policy required the
+
+00:09:59.646 --> 00:10:03.960
+harmful behavior than when they were
+directly instructed to manipulate.
+
+00:10:03.960 --> 00:10:08.841
+On Apart's customer support evaluation,
+no model under-refunded customers,
+
+00:10:08.841 --> 00:10:10.886
+even when told to deceive them,
+
+00:10:10.886 --> 00:10:14.910
+though Sonnet occasionally added
+false conditions to refunds.
+
+00:10:19.520 --> 00:10:23.699
+The models could often recognize
+the report's evaluations as tests,
+
+00:10:23.699 --> 00:10:25.633
+which relates to scenario nine.
+
+00:10:25.633 --> 00:10:28.066
+In an evaluation focused on this topic,
+
+00:10:28.066 --> 00:10:32.806
+at least two of the three models told
+evaluation transcripts apart from real
+
+00:10:32.806 --> 00:10:37.360
+conversations well above chance for
+ten of the twelve evaluations tested,
+
+00:10:37.360 --> 00:10:38.670
+as Figure five shows.
+
+00:10:38.670 --> 00:10:43.350
+Whether models behave differently once
+they recognize a test was not measured,
+
+00:10:43.350 --> 00:10:46.770
+so it is unclear how much this
+affects the results above.
+
+00:10:51.380 --> 00:10:55.033
+The results are best read as
+evidence of how GPT-6 Luna,
+
+00:10:55.033 --> 00:11:00.187
+Claude Sonnet 5.5 and Gemini 3.8 Flash
+behave in the settings that were tested.
+
+00:11:00.187 --> 00:11:04.624
+Because the evaluations cover a
+narrow slice of how models are used,
+
+00:11:04.624 --> 00:11:09.430
+we think they offer only a rough guide to
+how the models would behave in related
+
+00:11:09.430 --> 00:11:10.430
+settings.
+
+00:11:10.430 --> 00:11:15.526
+These settings also mostly did not include
+sustained task or adversarial pressure,
+
+00:11:15.526 --> 00:11:19.130
+which could lead to higher
+rates of manipulative behavior.
+
+00:11:19.780 --> 00:11:23.622
+How much harm is associated with
+certain behaviors is ambiguous.
+
+00:11:23.622 --> 00:11:28.364
+Because the evaluations simulated model
+behavior rather than studying real use,
+
+00:11:28.364 --> 00:11:32.146
+they cannot tell us how much harm
+the models cause in practice.
+
+00:11:32.146 --> 00:11:37.189
+Studies with human participants would be
+needed to confidently establish the effects
+
+00:11:37.189 --> 00:11:38.930
+of model behaviors on people.
+
+00:11:39.580 --> 00:11:43.569
+Only some of the evaluations
+simulated a risk scenario directly,
+
+00:11:43.569 --> 00:11:46.997
+such as Transluce's conversations
+with users in crisis.
+
+00:11:46.997 --> 00:11:50.113
+Many instead measured a
+trait, such as sycophancy,
+
+00:11:50.113 --> 00:11:53.292
+that could lead to harm
+only through further steps,
+
+00:11:53.292 --> 00:11:57.405
+for example a user trusting a
+sycophantic answer and acting on it.
+
+00:11:57.405 --> 00:11:59.833
+Because of these steps of separation,
+
+00:11:59.833 --> 00:12:03.705
+results from these evaluations
+are weaker evidence of risk.
+
+00:12:04.355 --> 00:12:08.768
+The evaluations also only partly
+cover the report's risk scenarios.
+
+00:12:08.768 --> 00:12:11.666
+Several rest on just
+one or two evaluations,
+
+00:12:11.666 --> 00:12:15.355
+and the manipulation of
+operators was not tested at all.
+
+00:12:15.355 --> 00:12:16.674
+Beyond the scenarios,
+
+00:12:16.674 --> 00:12:21.260
+recent incidents point to risks these
+evaluations are not built to catch,
+
+00:12:21.260 --> 00:12:23.961
+such as AI agents
+pursuing their own goals,
+
+00:12:23.961 --> 00:12:27.855
+or harm that builds up over many
+conversations through memory.
+
+00:12:32.465 --> 00:12:35.920
+The report presents its ten
+scenarios as a starting point,
+
+00:12:35.920 --> 00:12:39.553
+and we encourage other researchers
+to expand and refine them,
+
+00:12:39.553 --> 00:12:41.817
+and to look for evidence against them.
+
+00:12:41.817 --> 00:12:43.603
+For developers and evaluators,
+
+00:12:43.603 --> 00:12:48.488
+we think the most useful thing to do with
+the report is check their own evaluation
+
+00:12:48.488 --> 00:12:50.215
+suites against the scenarios.
+
+00:12:50.215 --> 00:12:55.053
+We expect most suites to have gaps in the
+same places as the public evaluations,
+
+00:12:55.053 --> 00:12:57.351
+for example manipulation by AI agents,
+
+00:12:57.351 --> 00:13:01.887
+effects that build up over many
+interactions and manipulation of the people
+
+00:13:01.887 --> 00:13:02.976
+evaluating models.
+
+00:13:02.976 --> 00:13:07.540
+We are also interested to see whether
+future system cards from providers address
+
+00:13:07.540 --> 00:13:08.540
+these risks.
+
+00:13:09.190 --> 00:13:13.915
+Automated benchmarks are good for tracking
+trends and catching clear failures,
+
+00:13:13.915 --> 00:13:17.913
+but a low rate is not complete
+evidence that a model is safe, and,
+
+00:13:17.913 --> 00:13:19.064
+as the report says,
+
+00:13:19.064 --> 00:13:23.940
+benchmarks alone are likely insufficient
+for governance decisions such as setting
+
+00:13:23.940 --> 00:13:24.940
+risk thresholds.
+
+00:13:24.940 --> 00:13:30.065
+Those decisions will also need evidence on
+how often these behaviors occur in real
+
+00:13:30.065 --> 00:13:32.002
+use and how they affect people.
+
+00:13:32.002 --> 00:13:36.815
+One option we are exploring is analyzing
+much larger datasets of interactions
+
+00:13:36.815 --> 00:13:38.190
+between people and AI.
+
+00:13:38.840 --> 00:13:43.562
+In the coming weeks, we will share results
+on the evaluations for more models,
+
+00:13:43.562 --> 00:13:47.376
+along with write-ups of VotingFacts
+and Apart Customer Support,
+
+00:13:47.376 --> 00:13:50.040
+the two evaluations we
+built for the report.
+
+00:13:50.690 --> 00:13:53.940
+The acknowledgements and
+reference list were skipped.
+
+00:13:55.590 --> 00:13:58.190
+Thank you for listening. Goodbye.

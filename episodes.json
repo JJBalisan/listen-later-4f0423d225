@@ -1074,5 +1074,23 @@
     "vtt": "audio/ep075.vtt",
     "link": "https://blog.cosmos-institute.org/p/from-personal-agents-to-community",
     "cover": "covers/ep075.jpg"
+  },
+  {
+    "no": 76,
+    "guid": "listen-later-ep076",
+    "date": "2026-12-31",
+    "title": "Evaluating AI for manipulative behaviors",
+    "summary": "Apart staff summarize a report for the European Commission that sets out ten risk scenarios for harmful AI manipulation and tests three current models against them. Rates of manipulative behavior differed widely between models, with Gemini highest, and the authors argue better evaluations are needed before broad claims can be made.",
+    "file": "audio/ep076.mp3",
+    "bytes": 5118574,
+    "duration": "00:14:08",
+    "published": "2026-12-31T19:45:59Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep076.chapters.json",
+    "transcript": "audio/ep076.transcript.html",
+    "vtt": "audio/ep076.vtt",
+    "link": "https://apartresearch.com/research/harmful-manipulation",
+    "cover": "covers/ep076.jpg"
   }
 ]

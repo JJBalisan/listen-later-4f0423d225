@@ -1,0 +1,41 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Introduction"
+    },
+    {
+      "startTime": 154.385,
+      "title": "What is harmful manipulation?"
+    },
+    {
+      "startTime": 337.195,
+      "title": "How did current AI models behave?"
+    },
+    {
+      "startTime": 380.03,
+      "title": "Instructed by a threat actor"
+    },
+    {
+      "startTime": 436.99,
+      "title": "Chat assistant-style queries"
+    },
+    {
+      "startTime": 543.825,
+      "title": "Commercial instructions and business applications"
+    },
+    {
+      "startTime": 615.56,
+      "title": "Recognizing evaluations"
+    },
+    {
+      "startTime": 647.42,
+      "title": "Limitations"
+    },
+    {
+      "startTime": 748.505,
+      "title": "Recommendations and further work"
+    }
+  ]
+}
