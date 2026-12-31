@@ -1272,5 +1272,23 @@
     "vtt": "audio/ep086.vtt",
     "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko",
     "cover": "covers/ep086.jpg"
+  },
+  {
+    "no": 87,
+    "guid": "listen-later-ep087",
+    "date": "2026-12-31",
+    "title": "Bi Pop Goss: Messy Love Triangles, Y2K Drama and Holiday Fever",
+    "summary": "A roundup of bi and queer entertainment news from autumn, covering TV representation figures, Grammy nominations, the Netflix show The Body and the biphobia around it, coming-out stories, new books, and upcoming screen projects.",
+    "file": "audio/ep087.mp3",
+    "bytes": 3203231,
+    "duration": "00:08:49",
+    "published": "2026-12-31T21:12:35Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep087.chapters.json",
+    "transcript": "audio/ep087.transcript.html",
+    "vtt": "audio/ep087.vtt",
+    "link": "https://florencescordoulis.substack.com/p/bi-pop-goss-messy-love-triangles",
+    "cover": "covers/ep087.jpg"
   }
 ]

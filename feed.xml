@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
     <description>Pages, articles and papers JJ saved to hear later, cleaned up for listening and read aloud by a synthetic voice.</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:05:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:12:35 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/listen-later-4f0423d225/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -21,6 +21,22 @@
     <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg</url><title>Tab Closed</title><link>https://jjbalisan.github.io/listen-later-4f0423d225/</link></image>
     <itunes:category text="Education"/>
+    <item>
+      <title>Bi Pop Goss: Messy Love Triangles, Y2K Drama and Holiday Fever</title>
+      <description>A roundup of bi and queer entertainment news from autumn, covering TV representation figures, Grammy nominations, the Netflix show The Body and the biphobia around it, coming-out stories, new books, and upcoming screen projects. Music: “Hop” by Monplaisir (CC0).</description>
+      <itunes:summary>A roundup of bi and queer entertainment news from autumn, covering TV representation figures, Grammy nominations, the Netflix show The Body and the biphobia around it, coming-out stories, new books, and upcoming screen projects. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 21:12:35 +0000</pubDate>
+      <guid isPermaLink="false">listen-later-ep087</guid>
+      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep087.mp3" length="3203231" type="audio/mpeg"/>
+      <itunes:duration>00:08:49</itunes:duration>
+      <itunes:episode>87</itunes:episode>
+      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep087.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://florencescordoulis.substack.com/p/bi-pop-goss-messy-love-triangles</link>
+      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep087.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep087.transcript.html" type="text/html"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep087.vtt" type="text/vtt"/>
+    </item>
     <item>
       <title>New BBC £150 licence fee plan for every household set out by culture secretary</title>
       <description>Culture Secretary Lisa Nandy has set out a plan to replace the one hundred and eighty pound TV licence with a one hundred and fifty pound national media licence paid by every household from 2028, a plan the opposition parties have condemned. Music: “Hop” by Monplaisir (CC0).</description>
