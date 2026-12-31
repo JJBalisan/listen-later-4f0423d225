@@ -1344,5 +1344,23 @@
     "vtt": "audio/ep090.vtt",
     "link": "https://www.astralcodexten.com/p/three-experiences-i-didnt-learn-anything",
     "cover": "covers/ep090.jpg"
+  },
+  {
+    "no": 91,
+    "guid": "listen-later-ep091",
+    "date": "2026-12-31",
+    "title": "Some incredible wins for animals to round off the year",
+    "summary": "A year-end Good News Roundup covering new animal protections and shifts away from animal products, including Bulgaria's fur farming ban, setbacks for British salmon farming, Boots dropping krill oil, a huge Los Angeles wildlife crossing, and Australia's plant-friendly draft dietary guidelines.",
+    "file": "audio/ep091.mp3",
+    "bytes": 2658615,
+    "duration": "00:07:18",
+    "published": "2026-12-31T21:32:45Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep091.chapters.json",
+    "transcript": "audio/ep091.transcript.html",
+    "vtt": "audio/ep091.vtt",
+    "link": "https://earthlinged.substack.com/p/some-incredible-wins-for-animals",
+    "cover": "covers/ep091.jpg"
   }
 ]

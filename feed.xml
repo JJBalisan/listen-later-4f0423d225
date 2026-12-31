@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
     <description>Pages, articles and papers JJ saved to hear later, cleaned up for listening and read aloud by a synthetic voice.</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:30:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:32:45 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/listen-later-4f0423d225/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -21,6 +21,22 @@
     <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg</url><title>Tab Closed</title><link>https://jjbalisan.github.io/listen-later-4f0423d225/</link></image>
     <itunes:category text="Education"/>
+    <item>
+      <title>Some incredible wins for animals to round off the year</title>
+      <description>A year-end Good News Roundup covering new animal protections and shifts away from animal products, including Bulgaria's fur farming ban, setbacks for British salmon farming, Boots dropping krill oil, a huge Los Angeles wildlife crossing, and Australia's plant-friendly draft dietary guidelines. Music: “Hop” by Monplaisir (CC0).</description>
+      <itunes:summary>A year-end Good News Roundup covering new animal protections and shifts away from animal products, including Bulgaria's fur farming ban, setbacks for British salmon farming, Boots dropping krill oil, a huge Los Angeles wildlife crossing, and Australia's plant-friendly draft dietary guidelines. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 21:32:45 +0000</pubDate>
+      <guid isPermaLink="false">listen-later-ep091</guid>
+      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep091.mp3" length="2658615" type="audio/mpeg"/>
+      <itunes:duration>00:07:18</itunes:duration>
+      <itunes:episode>91</itunes:episode>
+      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep091.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://earthlinged.substack.com/p/some-incredible-wins-for-animals</link>
+      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep091.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep091.transcript.html" type="text/html"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep091.vtt" type="text/vtt"/>
+    </item>
     <item>
       <title>Three Experiences I Didn’t Learn Anything From</title>
       <description>The author argues that travel, psychedelics, and having children, each said to bring deep revelations, taught him little, though each had one small exception. The last exception, about parenting, ends on a Lawrence of Arabia joke. Music: “Hop” by Monplaisir (CC0).</description>
