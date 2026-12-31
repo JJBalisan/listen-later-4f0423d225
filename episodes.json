@@ -1128,5 +1128,23 @@
     "vtt": "audio/ep078.vtt",
     "link": "https://chinai.substack.com/p/chinai-385-the-rigorous-case-against",
     "cover": "covers/ep078.jpg"
+  },
+  {
+    "no": 79,
+    "guid": "listen-later-ep079",
+    "date": "2026-12-31",
+    "title": "A nuanced take on nuance",
+    "summary": "The piece argues that nuance brings real benefits for mental health, cooperation, peace and truth-seeking, but that calls for more nuance can also undermine abstraction, become empty performance, or lead us away from the truth when an issue really is simple.",
+    "file": "audio/ep079.mp3",
+    "bytes": 7789747,
+    "duration": "00:21:33",
+    "published": "2026-12-31T19:55:08Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep079.chapters.json",
+    "transcript": "audio/ep079.transcript.html",
+    "vtt": "audio/ep079.vtt",
+    "link": "https://www.clearerthinking.org/post/a-nuanced-take-on-nuance",
+    "cover": "covers/ep079.jpg"
   }
 ]
