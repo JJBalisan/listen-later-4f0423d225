@@ -1398,5 +1398,23 @@
     "vtt": "audio/ep093.vtt",
     "link": "https://metaculus.substack.com/p/odds-this-week-chips-finland-hezbollah-ebola",
     "cover": "covers/ep093.jpg"
+  },
+  {
+    "no": 94,
+    "guid": "listen-later-ep094",
+    "date": "2027-01-01",
+    "title": "Washington Is Already Using Invisible Rules to Regulate AI",
+    "summary": "Satya Thallam argues that the US already regulates AI heavily through invisible means: obscure footnote statutes, guidance documents, old laws repurposed, and executive orders. He says this opaque arrangement is worse than a visible regime that Congress would openly debate and pass.",
+    "file": "audio/ep094.mp3",
+    "bytes": 5367747,
+    "duration": "00:14:50",
+    "published": "2027-01-01T20:34:08Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep094.chapters.json",
+    "transcript": "audio/ep094.transcript.html",
+    "vtt": "audio/ep094.vtt",
+    "link": "https://newsletter.ai-frontiers.org/p/washington-is-already-using-invisible",
+    "cover": "covers/ep094.jpg"
   }
 ]

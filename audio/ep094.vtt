@@ -1,0 +1,837 @@
+WEBVTT
+
+00:00:02.720 --> 00:00:09.287
+Tab Closed. Episode ninety-four. Friday
+the first of January, twenty twenty-seven.
+
+00:00:09.287 --> 00:00:12.170
+Washington's Invisible Rules for AI.
+
+00:00:19.060 --> 00:00:24.685
+Washington Is Already Using Invisible
+Rules to Regulate AI, by Satya Thallam.
+
+00:00:25.335 --> 00:00:28.231
+We understand our world
+by what we can observe,
+
+00:00:28.231 --> 00:00:30.572
+but most of the universe is invisible.
+
+00:00:30.572 --> 00:00:34.762
+Some ninety-five percent of its
+content must be detected indirectly,
+
+00:00:34.762 --> 00:00:37.535
+by its effect on the
+five percent we can see.
+
+00:00:38.185 --> 00:00:42.894
+When we consider public AI governance, by
+which I mean the statutes, regulations,
+
+00:00:42.894 --> 00:00:46.266
+and policy directives emanating
+from government authority,
+
+00:00:46.266 --> 00:00:47.836
+the same asymmetry applies:
+
+00:00:47.836 --> 00:00:52.428
+"There is not enough visible matter to
+account for the gravitational force that
+
+00:00:52.428 --> 00:00:57.195
+shapes the universe." Whereas only a small
+observable mass of public policy exists
+
+00:00:57.195 --> 00:00:58.649
+to explicitly address AI,
+
+00:00:58.649 --> 00:01:02.253
+there's a much larger effect
+owing to an invisible phenomenon,
+
+00:01:02.253 --> 00:01:05.160
+which I here refer to as
+"regulatory dark energy."
+
+00:01:05.810 --> 00:01:10.462
+This dark energy manifests in three
+ways: one, invisible by form; two,
+
+00:01:10.462 --> 00:01:13.985
+invisible by purpose; and
+three, invisible by design.
+
+00:01:13.985 --> 00:01:19.235
+To be clear, there has always been some
+degree of this kind of sub rosa policy.
+
+00:01:19.235 --> 00:01:21.672
+But as a matter of democratic principle,
+
+00:01:21.672 --> 00:01:26.790
+beyond the fact that AI is likely the most
+consequential technology of our lifetime,
+
+00:01:26.790 --> 00:01:31.725
+it is reasonable to demand that fundamental
+questions about social risk tradeoffs
+
+00:01:31.725 --> 00:01:34.710
+and obligations are resolved
+in full public view.
+
+00:01:35.360 --> 00:01:40.261
+The US already has a remarkably weighty
+mass of AI governance at the federal level.
+
+00:01:40.261 --> 00:01:44.690
+Just one that, by its nature, is
+indiscernible and difficult to understand.
+
+00:01:44.690 --> 00:01:48.710
+We usually perceive it only when its
+effects stumble into our limited field of
+
+00:01:48.710 --> 00:01:49.710
+vision.
+
+00:01:50.360 --> 00:01:52.920
+Perhaps the most salient example is how,
+
+00:01:52.920 --> 00:01:56.440
+despite no recognizable legal
+authority to that effect,
+
+00:01:56.440 --> 00:02:01.304
+the current administration has managed
+to effectuate what one expert calls a
+
+00:02:01.304 --> 00:02:03.160
+frontier model "kill switch."
+
+00:02:03.810 --> 00:02:07.241
+There is nothing inevitable
+about the current arrangement;
+
+00:02:07.241 --> 00:02:11.855
+Congress could choose to exercise its
+legislative prerogative by undertaking a
+
+00:02:11.855 --> 00:02:15.226
+meaningful, and explicitly
+visible, AI governance regime.
+
+00:02:15.226 --> 00:02:20.195
+Here I don't take a position on what that
+ought to look like, whether safety gating,
+
+00:02:20.195 --> 00:02:23.685
+deployment lags, liability
+regime, compute caps, and so on.
+
+00:02:23.685 --> 00:02:27.085
+But Congress has addressed
+new technologies before,
+
+00:02:27.085 --> 00:02:32.685
+even granting AI may be more complicated
+and subject to more uncertainty than radio,
+
+00:02:32.685 --> 00:02:35.485
+space travel, nuclear energy, or aviation.
+
+00:02:35.485 --> 00:02:37.837
+In the absence of congressional action,
+
+00:02:37.837 --> 00:02:42.722
+the executive branch will continue to set
+de facto rules and policies in the ways
+
+00:02:42.722 --> 00:02:45.556
+outlined below, which are
+decidedly suboptimal,
+
+00:02:45.556 --> 00:02:50.260
+not to mention opaque and poorly understood
+even under the best of conditions.
+
+00:02:54.870 --> 00:02:59.323
+The two most comprehensive federal
+AI laws are, literally, footnotes.
+
+00:02:59.323 --> 00:03:04.356
+The AI in Government Act of twenty twenty
+and the Advancing American AI Act of
+
+00:03:04.356 --> 00:03:08.292
+twenty twenty-two each passed
+as small sections inside other,
+
+00:03:08.292 --> 00:03:10.809
+much larger and mostly unrelated bills.
+
+00:03:10.809 --> 00:03:14.745
+So Congress's codifiers, per
+protocol, set them out as notes.
+
+00:03:14.745 --> 00:03:19.514
+Being footnotes does not "affect the
+provision's meaning or validity," but in
+
+00:03:19.514 --> 00:03:22.920
+descriptive terms, they are
+at best obscurely situated.
+
+00:03:23.570 --> 00:03:26.398
+And they don't really do
+anything on their own,
+
+00:03:26.398 --> 00:03:30.849
+because their execution depends on the
+myriad policy vehicles constituting
+
+00:03:30.849 --> 00:03:35.662
+"regulatory dark matter." Regulatory expert
+Clyde Wayne Crews coined the term to
+
+00:03:35.662 --> 00:03:40.114
+refer to the uncountable assemblage of
+"agency and presidential memoranda,
+
+00:03:40.114 --> 00:03:44.626
+guidance documents, notices, bulletins,
+directives, news releases, letters,
+
+00:03:44.626 --> 00:03:47.995
+and even blog posts that may
+enact or influence policy."
+
+00:03:48.645 --> 00:03:53.058
+This dark matter exists in all government
+policy spheres, from "buy now,
+
+00:03:53.058 --> 00:03:56.061
+pay later" offerings, to
+college campus assaults,
+
+00:03:56.061 --> 00:03:58.268
+to the hunting of African elephants.
+
+00:03:58.268 --> 00:04:03.355
+No one actually knows its full scope because
+the mass of these various guidances is
+
+00:04:03.355 --> 00:04:07.645
+nowhere comprehensively inventoried,
+much less in a searchable manner.
+
+00:04:07.645 --> 00:04:12.217
+That's why it's welcome news that Congress
+just this month passed the Guidance Out
+
+00:04:12.217 --> 00:04:15.786
+of Darkness Act, which is an
+attempt to address this deficiency.
+
+00:04:15.786 --> 00:04:20.470
+I authored the original version of that bill
+in the one hundred fourteenth Congress.
+
+00:04:21.120 --> 00:04:22.322
+In the AI context,
+
+00:04:22.322 --> 00:04:27.662
+this dark matter includes intra-government
+guidance documents from the Office of
+
+00:04:27.662 --> 00:04:32.935
+Management and Budget, or OMB, like
+OMB memo M twenty-five dash twenty-one,
+
+00:04:32.935 --> 00:04:38.275
+dated April third, twenty twenty-five;
+OMB memo M twenty-five dash twenty-two,
+
+00:04:38.275 --> 00:04:43.682
+also dated April third, twenty twenty-five;
+OMB memo M twenty-six dash oh four,
+
+00:04:43.682 --> 00:04:46.619
+dated December eleventh,
+twenty twenty-five;
+
+00:04:46.619 --> 00:04:51.292
+and the National Security Presidential
+Memorandum NSPM dash eleven,
+
+00:04:51.292 --> 00:04:53.695
+dated June fifth, twenty twenty-six.
+
+00:04:53.695 --> 00:04:56.544
+As the AI in Government
+Act's name implies,
+
+00:04:56.544 --> 00:05:02.044
+this is all aimed at internal federal
+government practice: how agencies acquire AI,
+
+00:05:02.044 --> 00:05:04.695
+deploy it, and use it to make decisions.
+
+00:05:05.345 --> 00:05:10.194
+One could reasonably conclude that none
+of this concerns the broader economy,
+
+00:05:10.194 --> 00:05:13.153
+including tech companies
+like frontier AI labs.
+
+00:05:13.153 --> 00:05:17.120
+But it does affect the wider AI
+ecosystem in at least two ways.
+
+00:05:17.770 --> 00:05:21.954
+First, the government must acquire
+goods and services from somewhere.
+
+00:05:21.954 --> 00:05:26.744
+Policies like these govern the allowable
+characteristics of those acquisitions,
+
+00:05:26.744 --> 00:05:29.170
+such as design specs and certifications.
+
+00:05:29.170 --> 00:05:34.222
+Given that the US government is the single
+"largest buyer of goods and services in
+
+00:05:34.222 --> 00:05:38.844
+the world," it's no stretch to imagine
+that its acquisition policies have a
+
+00:05:38.844 --> 00:05:43.095
+significant upstream effect on private
+decisions about what to build.
+
+00:05:43.095 --> 00:05:47.610
+This effect is particularly acute in
+markets where there are a small number of
+
+00:05:47.610 --> 00:05:50.620
+providers or where the
+government is the only buyer.
+
+00:05:51.270 --> 00:05:54.882
+Second, these rules can impose
+obligations on third parties.
+
+00:05:54.882 --> 00:05:59.820
+When the government contracts directly with
+a company supplying goods or services,
+
+00:05:59.820 --> 00:06:04.696
+the terms of the contract can still reach
+subcontractors and companies further up
+
+00:06:04.696 --> 00:06:05.720
+the supply chain.
+
+00:06:05.720 --> 00:06:10.547
+An office supply vendor to Lockheed Martin
+might think it has nothing to do with
+
+00:06:10.547 --> 00:06:11.633
+national security,
+
+00:06:11.633 --> 00:06:16.400
+until it learns that some of the phone
+equipment it sells is subject to federal
+
+00:06:16.400 --> 00:06:20.985
+procurement rules because of its potential
+to serve as a "systemic espionage
+
+00:06:20.985 --> 00:06:24.545
+platform." That's de facto
+regulation any way you slice it.
+
+00:06:25.195 --> 00:06:29.739
+These de facto regulations often receive
+very little public scrutiny before taking
+
+00:06:29.739 --> 00:06:30.739
+effect.
+
+00:06:30.739 --> 00:06:35.848
+What most people think of as "federal
+regulation" comes from a specific delegation
+
+00:06:35.848 --> 00:06:39.337
+of authority from Congress to
+executive branch agencies,
+
+00:06:39.337 --> 00:06:44.445
+who then issue binding rules through what's
+known as a notice-and-comment process.
+
+00:06:44.445 --> 00:06:48.073
+They propose a policy, invite
+the public to give feedback,
+
+00:06:48.073 --> 00:06:52.890
+and then revise and finalize the policy
+in response to the public's feedback.
+
+00:06:52.890 --> 00:06:57.831
+Crews's regulatory dark matter is not
+typically subject to any of that process,
+
+00:06:57.831 --> 00:06:59.520
+nor to congressional votes.
+
+00:07:03.780 --> 00:07:08.882
+The phone equipment example comes from
+implementation of Section eight eighty-nine
+
+00:07:08.882 --> 00:07:14.109
+of the National Defense Authorization Act,
+or NDAA, for fiscal year twenty nineteen,
+
+00:07:14.109 --> 00:07:18.526
+which passed in response to findings
+from US intelligence agencies that
+
+00:07:18.526 --> 00:07:23.628
+Chinese-originated telecom equipment was
+pervasive in the military-industrial base
+
+00:07:23.628 --> 00:07:26.055
+and may include surveillance backdoors.
+
+00:07:26.055 --> 00:07:30.918
+I worked on implementing this provision
+as a White House official at the time.
+
+00:07:30.918 --> 00:07:34.160
+An NDAA, like any other duly
+passed federal statute,
+
+00:07:34.160 --> 00:07:36.405
+is enacted in the full light of day.
+
+00:07:36.405 --> 00:07:41.455
+What's invisible are all the potential
+long-term applications of its authorities.
+
+00:07:42.105 --> 00:07:46.366
+Laws that were enacted for other
+purposes are now being applied to AI.
+
+00:07:46.366 --> 00:07:48.741
+Federal procurement law is one example.
+
+00:07:48.741 --> 00:07:53.733
+Others may be familiar to readers from
+recent high-profile congressional hearings,
+
+00:07:53.733 --> 00:07:57.203
+such as the Entity List, the
+foreign direct product rule,
+
+00:07:57.203 --> 00:07:59.455
+and other export control authorities.
+
+00:07:59.455 --> 00:08:04.691
+These laws were nowhere and at no time
+explicitly aimed at AI technologies when they
+
+00:08:04.691 --> 00:08:08.930
+passed, but they have a significant
+impact on the AI industry today.
+
+00:08:09.580 --> 00:08:13.183
+So when we ask, "Where are the
+AI regulations?" here they are.
+
+00:08:13.183 --> 00:08:17.715
+They weren't designed to govern AI, but
+that's exactly how they're being used.
+
+00:08:17.715 --> 00:08:20.330
+In other words, they're
+invisible by purpose.
+
+00:08:20.980 --> 00:08:23.959
+If you want proof of their
+dark energy effects,
+
+00:08:23.959 --> 00:08:26.431
+just look at what happened this summer.
+
+00:08:26.431 --> 00:08:31.627
+Export control authority was the ostensible
+legal basis for a full global takedown
+
+00:08:31.627 --> 00:08:35.050
+of two frontier AI models,
+Fable five and Mythos five,
+
+00:08:35.050 --> 00:08:39.930
+and arguably a government pre-release
+review for another, GPT five point six.
+
+00:08:39.930 --> 00:08:44.497
+Taken together, they constitute what
+Adam Conner, writing in Lawfare,
+
+00:08:44.497 --> 00:08:46.880
+calls a "de facto licensing system."
+
+00:08:51.490 --> 00:08:55.709
+An executive order, or E O, is, by
+design, anything but invisible.
+
+00:08:55.709 --> 00:09:00.887
+Its very arrival is often announced at a
+decidedly public signing ceremony at the
+
+00:09:00.887 --> 00:09:05.490
+White House or amidst a press corps
+pool spray. Much like a federal law.
+
+00:09:05.490 --> 00:09:10.540
+But as I find myself repeatedly reminding
+people, executive orders are not law.
+
+00:09:10.540 --> 00:09:15.154
+They're better thought of as an
+administration's public statement of policy
+
+00:09:15.154 --> 00:09:16.154
+prioritization,
+
+00:09:16.154 --> 00:09:20.814
+with the real function to direct staff
+capacity and deliberations internally.
+
+00:09:20.814 --> 00:09:24.136
+But to the degree they have
+any material legal effect,
+
+00:09:24.136 --> 00:09:28.319
+it's by leveraging existing statutory
+or constitutional authorities,
+
+00:09:28.319 --> 00:09:30.165
+whether stated as such or not.
+
+00:09:30.815 --> 00:09:35.153
+For example, in executive order fourteen
+four oh nine, dated June second,
+
+00:09:35.153 --> 00:09:36.223
+twenty twenty-six,
+
+00:09:36.223 --> 00:09:41.214
+"it is hereby ordered" that various agencies
+and offices of the government "design a
+
+00:09:41.214 --> 00:09:46.146
+voluntary framework with AI developers" for
+pre-release review of "covered frontier
+
+00:09:46.146 --> 00:09:50.959
+models." No plausibly enforceable authority
+is cited as the basis for this review
+
+00:09:50.959 --> 00:09:53.990
+and the order betrays little
+for a court to review.
+
+00:09:53.990 --> 00:09:55.363
+And why would there be?
+
+00:09:55.363 --> 00:09:57.572
+The review is "voluntary," after all,
+
+00:09:57.572 --> 00:10:02.065
+and the only "orders" toward this end are
+directed internally at federal government
+
+00:10:02.065 --> 00:10:03.065
+entities.
+
+00:10:03.715 --> 00:10:05.947
+The framework, the basis for review,
+
+00:10:05.947 --> 00:10:09.977
+and even the definition of a covered
+model are largely invisible.
+
+00:10:09.977 --> 00:10:12.581
+The details are withheld from public view,
+
+00:10:12.581 --> 00:10:17.665
+and perhaps even concealed from AI model
+developers broadly, outside a select few.
+
+00:10:17.665 --> 00:10:19.650
+Shortly after issuing the order,
+
+00:10:19.650 --> 00:10:24.736
+the White House reportedly told the Center
+for AI Standards and Innovation to stop
+
+00:10:24.736 --> 00:10:29.327
+sharing model evaluation results with
+the public while the order was being
+
+00:10:29.327 --> 00:10:32.490
+implemented, further obscuring
+the policy universe.
+
+00:10:33.140 --> 00:10:37.040
+Nonetheless, the order's
+gravitational effects are visible.
+
+00:10:37.040 --> 00:10:42.031
+The influence of the hidden model review
+regime was evident in the model takedowns
+
+00:10:42.031 --> 00:10:45.440
+mentioned earlier, but also
+in the October announcement,
+
+00:10:45.440 --> 00:10:50.492
+apparently via the Super Intelligence Force,
+about which the less said, the better,
+
+00:10:50.492 --> 00:10:55.240
+of an AI incident "notification and
+remediation process that is not optional."
+
+00:10:55.890 --> 00:11:00.988
+Leading security law expert Elizabeth
+Goitein of the Brennan Center for Justice
+
+00:11:00.988 --> 00:11:06.150
+characterizes arrangements like this as
+"secret law." It is law in all but name,
+
+00:11:06.150 --> 00:11:10.215
+known only by its gravitational
+pull on companies in its orbit.
+
+00:11:10.215 --> 00:11:14.767
+Secret law is highly resistant to
+monitoring and measuring with available
+
+00:11:14.767 --> 00:11:15.767
+instruments,
+
+00:11:15.767 --> 00:11:20.315
+including in this case Congress's oversight
+authority and Freedom of Information Act
+
+00:11:20.315 --> 00:11:21.315
+requests.
+
+00:11:25.925 --> 00:11:30.738
+Congress's most ambitious attempt at AI
+governance was its aborted attempt at
+
+00:11:30.738 --> 00:11:33.738
+federal preemption in
+summer twenty twenty-five.
+
+00:11:33.738 --> 00:11:37.488
+Preemption would've amounted to
+a federal policy black hole,
+
+00:11:37.488 --> 00:11:42.300
+sucking in and eliminating much of the
+growing body of state-level AI policy.
+
+00:11:42.300 --> 00:11:46.920
+In light of its eventual ninety-nine to
+one Senate defeat and the most recent
+
+00:11:46.920 --> 00:11:51.900
+midterm election results, I'll go ahead and
+say that bill is not coming back again.
+
+00:11:52.550 --> 00:11:55.110
+Perhaps the new Congress will try again,
+
+00:11:55.110 --> 00:11:59.333
+this time pairing preemption with
+a serious federal policy regime.
+
+00:11:59.333 --> 00:12:00.485
+But if it doesn't,
+
+00:12:00.485 --> 00:12:04.900
+how might today's invisible rules
+for frontier AI continue to evolve?
+
+00:12:05.550 --> 00:12:08.084
+Courts can reshape the policy topography.
+
+00:12:08.084 --> 00:12:12.039
+Several state attorneys general
+are already pursuing that route,
+
+00:12:12.039 --> 00:12:14.202
+both individually and collectively.
+
+00:12:14.202 --> 00:12:15.202
+Over time,
+
+00:12:15.202 --> 00:12:19.331
+US courts could develop a body of case
+law that effectively amounts to AI
+
+00:12:19.331 --> 00:12:21.556
+regulation, category: non-invisible.
+
+00:12:21.556 --> 00:12:26.500
+But courts are notoriously slow, and the
+development of case law can be chaotic.
+
+00:12:26.500 --> 00:12:30.858
+Early AI cases have yet to cohere
+into clear and binding precedent.
+
+00:12:30.858 --> 00:12:32.680
+Though keep in mind on, say,
+
+00:12:32.680 --> 00:12:37.038
+questions of voluntary obligations
+emanating from executive orders,
+
+00:12:37.038 --> 00:12:39.900
+many of those are not
+reviewable by a court.
+
+00:12:40.550 --> 00:12:45.075
+By default, expect the prevailing
+regime to continue expanding.
+
+00:12:45.075 --> 00:12:46.426
+To wit, just last week,
+
+00:12:46.426 --> 00:12:51.183
+the White House reportedly tasked a dozen
+agencies with enforcing AI "guardrails"
+
+00:12:51.183 --> 00:12:53.121
+through longstanding authorities,
+
+00:12:53.121 --> 00:12:57.115
+including the Restore Online Shoppers'
+Confidence Act of twenty ten,
+
+00:12:57.115 --> 00:13:00.111
+the Gramm-Leach-Bliley Act
+of nineteen ninety-nine,
+
+00:13:00.111 --> 00:13:04.222
+the Children's Online Privacy Protection
+Act of nineteen ninety-eight,
+
+00:13:04.222 --> 00:13:07.100
+and the False Claims Act
+of eighteen sixty-three.
+
+00:13:07.750 --> 00:13:08.832
+Given enough time,
+
+00:13:08.832 --> 00:13:13.160
+invisible governance could harden into
+what's perceived as codified law.
+
+00:13:13.160 --> 00:13:14.160
+That is,
+
+00:13:14.160 --> 00:13:18.050
+unless Congress does what it's wont to do
+and gives longstanding practice the force
+
+00:13:18.050 --> 00:13:19.050
+of law.
+
+00:13:23.660 --> 00:13:27.903
+Current debates about whether to
+regulate AI are merited. And urgent.
+
+00:13:27.903 --> 00:13:32.760
+But whether we acknowledge it or not,
+we're hardly starting from a blank slate.
+
+00:13:33.410 --> 00:13:38.592
+Contra accelerationists who argue that
+capital-R regulation leads to regulatory
+
+00:13:38.592 --> 00:13:40.691
+capture and incumbent advantage,
+
+00:13:40.691 --> 00:13:45.660
+it's actually the current "nonregulatory"
+regime that appears more likely to create
+
+00:13:45.660 --> 00:13:46.660
+lock-in.
+
+00:13:46.660 --> 00:13:51.073
+I'm unsure whether such advocates are
+aware of their mistaken assumption,
+
+00:13:51.073 --> 00:13:55.909
+but I am more and more inclined to believe
+that former White House AI czar David
+
+00:13:55.909 --> 00:13:57.299
+Sacks is just an idiot.
+
+00:13:57.299 --> 00:14:01.410
+To be fair, no one really understands
+what regulatory capture means.
+
+00:14:02.060 --> 00:14:06.818
+In the opposing camp, Bay Area AI safety
+advocates, the Golden State Worriers,
+
+00:14:06.818 --> 00:14:07.818
+if you will,
+
+00:14:07.818 --> 00:14:12.809
+should be wary of misreading the status
+quo and undermining their policy aims.
+
+00:14:12.809 --> 00:14:17.735
+AI is not "unregulated" as such, but
+that does not mean it is regulated well.
+
+00:14:18.385 --> 00:14:23.603
+Neither safety advocates nor accelerationists
+should favor invisible AI governance.
+
+00:14:23.603 --> 00:14:25.803
+As one congressional expert put it,
+
+00:14:25.803 --> 00:14:29.638
+speaking of a much broader problem
+of legislative abnegation,
+
+00:14:29.638 --> 00:14:34.291
+"Congress must be the place where
+policymaking happens." But, he concedes,
+
+00:14:34.291 --> 00:14:35.485
+"it is a hard ask."
+
+00:14:37.135 --> 00:14:39.735
+Thank you for listening. Goodbye.

@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
     <description>Pages, articles and papers JJ saved to hear later, cleaned up for listening and read aloud by a synthetic voice.</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 01 Jan 2027 20:30:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:34:08 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/listen-later-4f0423d225/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -21,6 +21,22 @@
     <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg</url><title>Tab Closed</title><link>https://jjbalisan.github.io/listen-later-4f0423d225/</link></image>
     <itunes:category text="Education"/>
+    <item>
+      <title>Washington Is Already Using Invisible Rules to Regulate AI</title>
+      <description>Satya Thallam argues that the US already regulates AI heavily through invisible means: obscure footnote statutes, guidance documents, old laws repurposed, and executive orders. He says this opaque arrangement is worse than a visible regime that Congress would openly debate and pass. Music: “Hop” by Monplaisir (CC0).</description>
+      <itunes:summary>Satya Thallam argues that the US already regulates AI heavily through invisible means: obscure footnote statutes, guidance documents, old laws repurposed, and executive orders. He says this opaque arrangement is worse than a visible regime that Congress would openly debate and pass. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
+      <pubDate>Fri, 01 Jan 2027 20:34:08 +0000</pubDate>
+      <guid isPermaLink="false">listen-later-ep094</guid>
+      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep094.mp3" length="5367747" type="audio/mpeg"/>
+      <itunes:duration>00:14:50</itunes:duration>
+      <itunes:episode>94</itunes:episode>
+      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep094.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://newsletter.ai-frontiers.org/p/washington-is-already-using-invisible</link>
+      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep094.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep094.transcript.html" type="text/html"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep094.vtt" type="text/vtt"/>
+    </item>
     <item>
       <title>The Odds This Week: Chips, Finland, Hezbollah, and Ebola</title>
       <description>A weekly roundup of four major stories: Congress restricting AI chip exports to China, Finland shooting down a likely Russian cruise missile, Israel killing Hezbollah's military chief, and Congo's growing Ebola outbreak. Each comes with forecaster commentary on what may happen next. Music: “Hop” by Monplaisir (CC0).</description>
