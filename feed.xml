@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
     <description>Pages, articles and papers JJ saved to hear later, cleaned up for listening and read aloud by a synthetic voice.</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 01 Jan 2027 20:19:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:30:22 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/listen-later-4f0423d225/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -21,6 +21,22 @@
     <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg</url><title>Tab Closed</title><link>https://jjbalisan.github.io/listen-later-4f0423d225/</link></image>
     <itunes:category text="Education"/>
+    <item>
+      <title>The Odds This Week: Chips, Finland, Hezbollah, and Ebola</title>
+      <description>A weekly roundup of four major stories: Congress restricting AI chip exports to China, Finland shooting down a likely Russian cruise missile, Israel killing Hezbollah's military chief, and Congo's growing Ebola outbreak. Each comes with forecaster commentary on what may happen next. Music: “Hop” by Monplaisir (CC0).</description>
+      <itunes:summary>A weekly roundup of four major stories: Congress restricting AI chip exports to China, Finland shooting down a likely Russian cruise missile, Israel killing Hezbollah's military chief, and Congo's growing Ebola outbreak. Each comes with forecaster commentary on what may happen next. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
+      <pubDate>Fri, 01 Jan 2027 20:30:22 +0000</pubDate>
+      <guid isPermaLink="false">listen-later-ep093</guid>
+      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep093.mp3" length="2598263" type="audio/mpeg"/>
+      <itunes:duration>00:07:08</itunes:duration>
+      <itunes:episode>93</itunes:episode>
+      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep093.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://metaculus.substack.com/p/odds-this-week-chips-finland-hezbollah-ebola</link>
+      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep093.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep093.transcript.html" type="text/html"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep093.vtt" type="text/vtt"/>
+    </item>
     <item>
       <title>A tale of 4 funds: what the Animal Welfare Fund got right</title>
       <description>The author compares the four EA Funds launched in 2017 and argues that the Animal Welfare Fund became the clear success because its leader invested time, decentralized decisions, hired dedicated staff, and offered differentiated value. He sees this as an example of a fieldshaping approach. Music: “Hop” by Monplaisir (CC0).</description>

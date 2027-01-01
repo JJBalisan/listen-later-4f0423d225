@@ -1380,5 +1380,23 @@
     "vtt": "audio/ep092.vtt",
     "link": "https://measuredlife.substack.com/p/a-tale-of-4-funds-what-the-animal",
     "cover": "covers/ep092.jpg"
+  },
+  {
+    "no": 93,
+    "guid": "listen-later-ep093",
+    "date": "2027-01-01",
+    "title": "The Odds This Week: Chips, Finland, Hezbollah, and Ebola",
+    "summary": "A weekly roundup of four major stories: Congress restricting AI chip exports to China, Finland shooting down a likely Russian cruise missile, Israel killing Hezbollah's military chief, and Congo's growing Ebola outbreak. Each comes with forecaster commentary on what may happen next.",
+    "file": "audio/ep093.mp3",
+    "bytes": 2598263,
+    "duration": "00:07:08",
+    "published": "2027-01-01T20:30:22Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep093.chapters.json",
+    "transcript": "audio/ep093.transcript.html",
+    "vtt": "audio/ep093.vtt",
+    "link": "https://metaculus.substack.com/p/odds-this-week-chips-finland-hezbollah-ebola",
+    "cover": "covers/ep093.jpg"
   }
 ]
