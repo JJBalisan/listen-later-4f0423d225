@@ -1,0 +1,33 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Introduction"
+    },
+    {
+      "startTime": 43.935,
+      "title": "The four launches"
+    },
+    {
+      "startTime": 90.97,
+      "title": "The first year"
+    },
+    {
+      "startTime": 196.13,
+      "title": "Growth and change"
+    },
+    {
+      "startTime": 292.44,
+      "title": "Where we are today"
+    },
+    {
+      "startTime": 375.95,
+      "title": "The diagnosis"
+    },
+    {
+      "startTime": 452.91,
+      "title": "Why not every fund"
+    }
+  ]
+}

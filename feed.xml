@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/listen-later-4f0423d225/</link>
     <description>Pages, articles and papers JJ saved to hear later, cleaned up for listening and read aloud by a synthetic voice.</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:32:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:19:19 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/listen-later-4f0423d225/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -21,6 +21,22 @@
     <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/listen-later-4f0423d225/cover.jpg</url><title>Tab Closed</title><link>https://jjbalisan.github.io/listen-later-4f0423d225/</link></image>
     <itunes:category text="Education"/>
+    <item>
+      <title>A tale of 4 funds: what the Animal Welfare Fund got right</title>
+      <description>The author compares the four EA Funds launched in 2017 and argues that the Animal Welfare Fund became the clear success because its leader invested time, decentralized decisions, hired dedicated staff, and offered differentiated value. He sees this as an example of a fieldshaping approach. Music: “Hop” by Monplaisir (CC0).</description>
+      <itunes:summary>The author compares the four EA Funds launched in 2017 and argues that the Animal Welfare Fund became the clear success because its leader invested time, decentralized decisions, hired dedicated staff, and offered differentiated value. He sees this as an example of a fieldshaping approach. Music: “Hop” by Monplaisir (CC0).</itunes:summary>
+      <pubDate>Fri, 01 Jan 2027 20:19:19 +0000</pubDate>
+      <guid isPermaLink="false">listen-later-ep092</guid>
+      <enclosure url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep092.mp3" length="3470609" type="audio/mpeg"/>
+      <itunes:duration>00:09:34</itunes:duration>
+      <itunes:episode>92</itunes:episode>
+      <itunes:image href="https://jjbalisan.github.io/listen-later-4f0423d225/covers/ep092.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://measuredlife.substack.com/p/a-tale-of-4-funds-what-the-animal</link>
+      <podcast:chapters url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep092.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep092.transcript.html" type="text/html"/>
+      <podcast:transcript url="https://jjbalisan.github.io/listen-later-4f0423d225/audio/ep092.vtt" type="text/vtt"/>
+    </item>
     <item>
       <title>Some incredible wins for animals to round off the year</title>
       <description>A year-end Good News Roundup covering new animal protections and shifts away from animal products, including Bulgaria's fur farming ban, setbacks for British salmon farming, Boots dropping krill oil, a huge Los Angeles wildlife crossing, and Australia's plant-friendly draft dietary guidelines. Music: “Hop” by Monplaisir (CC0).</description>

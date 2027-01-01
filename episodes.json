@@ -1362,5 +1362,23 @@
     "vtt": "audio/ep091.vtt",
     "link": "https://earthlinged.substack.com/p/some-incredible-wins-for-animals",
     "cover": "covers/ep091.jpg"
+  },
+  {
+    "no": 92,
+    "guid": "listen-later-ep092",
+    "date": "2027-01-01",
+    "title": "A tale of 4 funds: what the Animal Welfare Fund got right",
+    "summary": "The author compares the four EA Funds launched in 2017 and argues that the Animal Welfare Fund became the clear success because its leader invested time, decentralized decisions, hired dedicated staff, and offered differentiated value. He sees this as an example of a fieldshaping approach.",
+    "file": "audio/ep092.mp3",
+    "bytes": 3470609,
+    "duration": "00:09:34",
+    "published": "2027-01-01T20:19:19Z",
+    "music": true,
+    "music_credit": "Music: \u201cHop\u201d by Monplaisir (CC0).",
+    "chapters": "audio/ep092.chapters.json",
+    "transcript": "audio/ep092.transcript.html",
+    "vtt": "audio/ep092.vtt",
+    "link": "https://measuredlife.substack.com/p/a-tale-of-4-funds-what-the-animal",
+    "cover": "covers/ep092.jpg"
   }
 ]
